@@ -1,3 +1,9 @@
+## Web Reader v1.5.2 — desktop presentation update
+
+- Responsive reading layout for all 63 existing guides, including sticky section outline on wide screens, side-by-side worked examples and comparison, more readable rule and vocabulary typography.
+- Versioned asset URLs and 16 PNG README previews.
+- Core API and all learning data remain at v1.5.0; Android build unchanged.
+
 # Changelog
 ## 0.1.1 — Phase 1 continuation
 - Retain v0.1.0 pronunciation CSV, raw CMUdict and baseline report.
