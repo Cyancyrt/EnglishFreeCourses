@@ -1,0 +1,10 @@
+Open English WordNet 2025 (core), Open English Wordnet Community.
+Source: https://en-word.net/static/english-wordnet-2025.xml.gz
+Project: https://github.com/globalwordnet/english-wordnet
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Derived from Princeton WordNet; see the project's license and attribution:
+https://github.com/globalwordnet/english-wordnet/blob/main/LICENSE.md
+https://github.com/globalwordnet/english-wordnet/blob/main/WNDB_License.txt
+Citation: John P. McCrae, Alexandre Rademaker, Francis Bond, Ewa Rudnicka and Christiane Fellbaum (2019), English WordNet 2019 – An Open-Source WordNet for English.
+Modifications in EnglishPro: normalize lemma spelling for search, retain synset IDs, index into SQLite and expose a limited list of related synonyms and examples. No claim that EnglishPro is endorsed by OEWN. WordNet is not bundled in the small ZIP; downloaded at build time. Imported lexical content is preview-only.

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+runtime/
+.venv/
+.pytest_cache/
+# Generated local data; keep learning_sources.tar.xz and its manifest.
+/data/
+/output/
+/.compact-build-*/
+/.compact_install.lock

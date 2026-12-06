@@ -1,0 +1,18 @@
+Generating listening audio from original transcripts...
+Audio: 178 generated, 178 byte-identical to original; engine espeak.
+Rebuilding linguistic database and application content...
+  cmudict: 135,166 records
+  textblob_pos: 94,118 records
+Database and audio verified; content ready.
+Installation complete. Run run_app.bat (Windows) or python run_app.py --preview.
+1021 offline pronunciation files verified.
+{
+  "words": 153745,
+  "defined_words": 0,
+  "senses": 0,
+  "status": "local_forms_only",
+  "source": "Bundled CMUdict and TextBlob POS lexicon",
+  "source_url": "",
+  "xml_sha256": ""
+}
+Website setup complete. LIMITED dictionary preview (local forms only).

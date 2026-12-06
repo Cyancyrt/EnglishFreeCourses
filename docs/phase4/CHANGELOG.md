@@ -1,0 +1,41 @@
+# Changelog
+## 0.1.1 — Phase 1 continuation
+- Retain v0.1.0 pronunciation CSV, raw CMUdict and baseline report.
+- Add TextBlob POS raw lexicon, parser and source notices.
+- Validate documented EnglishCue CSV headers and required key fields; reject duplicate headers and conflicting record IDs; enable SQLite foreign keys. Preserve source attribution at dataset page level.
+- Add manual official-download import directory; preserve raw files/checksums; all remote attempts remain failed due to DNS.
+- Add indexed normalized learning catalog, quality flags, explicit review gating and starter word selection.
+- Add separately labeled original draft content to support subsequent app module implementation.
+- Add 13 new tests (7 fixture/unit and 6 actual database checks), 19 total passing.
+
+## 0.2.0 — Phase 1 engineering handoff
+- Reimport both local sources; preserve raw record contents and IDs exactly. Add acquisition history and staged remote/manual refresh, checksum snapshots, decompression/record limits and XML entity rejection.
+- Append-only local review event history by versioned fingerprint with separate rights and pedagogy decisions; preserve approvals across unchanged rebuilds, invalidate changed content/metadata/stimulus dependencies, reject restricted raw licenses. Old `status` fields are not authority.
+- Add operator-supplied mixed-rights text/WAV import with source and rights evidence; separate media attribution and hash.
+- Expand original draft content to 423 objects, candidate vocabulary to 1,000, and generate 30 synthetic WAVs. Correct ambiguous baseline grammar item. Preserve old source and draft snapshots.
+- Add approved-only and explicitly draft-only development export with server-private answers/transcripts and media verification. No frontend or production authentication in this phase.
+- 41 tests pass; external attempts still fail DNS; zero approved content. See final audit and state.
+
+## 0.3.0 — Phase 2 Core Application Foundation
+- Keep Phase 1 source code, data, notices, reports and exact content database bytes unchanged. Archive previous handoff documentation under docs/phase1/.
+- Add FastAPI modular application, SQLite user database schema migration v1, responsive local HTML/CSS/JavaScript frontend (no npm build), and explicit preview/approved launch modes.
+- Add username/password registration and login, salted scrypt hashes, expiring hashed session tokens, CSRF and same-origin controls, account/profile settings, password rotation, role management, account deactivation and audit log.
+- Add dashboard, track routes, live content library with filters, vocabulary lookup, saved items and completion progress, authenticated audio and starter objective practice with server-only keys.
+- Add admin source registry, user administration and separate rights/pedagogical reviewers, revision checks and immediate approval/revocation in live catalog. Do not auto-approve content.
+- Optimize approved raw catalog by selecting reviewed IDs instead of scanning the full staging corpus when no raw decisions exist. Browser UI includes responsive navigation and explicit draft labels.
+- 62 unit/API/regression tests passed (41 baseline + 21 new). Ten Chromium offline UI/API bridge workflows passed. Live browser localhost navigation was blocked by the execution environment; live script included for user-side verification. No production deployment or independent content approval.
+
+## 0.4.0 — Phase 3 Learning & Question Engine
+- Preserve 423 baseline draft items, 229,284 raw and catalog rows, 1,000 candidate words, all original data files and Phase 1 scripts; extend rebuild to keep Phase 3 author drafts.
+- Add 12 original draft lessons, 54 typed exercises, 12 curriculum units across six skills and track-aware filtering. New kind `exercise` keeps legacy MCQ APIs compatible.
+- Add persistent revision-aware sessions with validated auto-save, resume, objective feedback, writing/speaking self-review, history and response deletion; schema migration v2.
+- Add optional local-only microphone capture/playback/download/discard; no recording upload or automated subjective score.
+- Add admin content studio, structured JSON templates, author-input MCQ generator, create/edit/archive, append-only revision history and stale-edit rejection. Keep independent review roles and require stimulus approval for new exercises.
+- Keep answer keys private in API and exports; add separate structured-learning summary to dashboard. Expand tests and responsive UI. 81 automated tests and 16 offline browser workflows pass; live browser HTTP remains blocked and actual microphone not verified. All 489 objects are drafts.
+
+## 0.5.0 — Phase 4 TOEFL Integration
+- Verify official ETS ITP L1/L2 and optional Speaking structure; iBT format effective 2026-01-21 (12 task families, reference counts/times and 1–6 score scale). No copied official question content.
+- Add 84 original pending objects: 59 exercises (45 objective, 14 subjective), 6 guides, 4 passages, 15 short single-voice synthetic audio files. Preserve all previous dataset rows/files and IDs.
+- Add TOEFL practice center, 4 versioned profiles, 21 groups, section and task drills with server-enforced deadline, save/clear/resume, finish/expiry, review, history and raw objective accuracy. No adaptive or full-length simulation, no official scaled score.
+- Add schema v3 migration and owner/mode isolation, live content/asset validation, revision checking, transactional save and idempotent finish, abandon stale attempts. Extend Content Studio to edit/archive TOEFL lesson/exercise drafts without changing task identity.
+- Preserve Phase 4 seeds on normalization rebuild; idempotent upgrade_phase4.py; regenerated preview/approved exports; archived Phase 3 docs and screenshots. 98/98 automated tests, 21/21 offline browser workflows. Live HTTP and actual audio/microphone still unverified.

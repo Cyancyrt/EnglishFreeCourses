@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "files": {
+    "content.sqlite": {
+      "sha256": "942e4f7b02bff6144117ea142655cb344460258a870c13b186bbdb069c3565d6",
+      "bytes": 302161920
+    },
+    "quality_report.json": {
+      "sha256": "8c7b44b7f017c84494b9aaab623e51a649cebaa0b45ca2750a156118e1e33d57",
+      "bytes": 479
+    },
+    "final_audit.json": {
+      "sha256": "ce8ec3d21edc5c985f29842caeafeebeddcc1ea90f01c8ab3b1e8a0ef5d03422",
+      "bytes": 892
+    },
+    "external_acquisition_v020.json": {
+      "sha256": "852e87e5305ffa004e84d30a218ba6ce3487d426c98c105c4934aafee0a211eb",
+      "bytes": 2005
+    },
+    "local_acquisition_v020.json": {
+      "sha256": "50d6748103d196fb3c8724451b28d6a32ecf3d5f405de1fddeb60810befe5223",
+      "bytes": 698
+    },
+    "preview/learner.json": {
+      "sha256": "6aa15432f98c7b424062f56a5900e16b0b624bfa1ea73ab559390314255c6fce",
+      "bytes": 358872
+    },
+    "preview/server_private.json": {
+      "sha256": "dbe0dd73cc2948a751529e3b6016c529b471d3362c72ba66da818cfad25dfecf",
+      "bytes": 44591
+    },
+    "approved/learner.json": {
+      "sha256": "90ec697de03c7e3443e6e885ce8407d6d70b7d60e387531b30df4624c2cf58a0",
+      "bytes": 124
+    },
+    "approved/server_private.json": {
+      "sha256": "d2616c6810cee657a9725eabb91619b177a16fc6576d8fc947e9137cae1e190d",
+      "bytes": 90
+    }
+  }
+}

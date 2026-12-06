@@ -1,0 +1,23 @@
+# Phase 2 data contract (v1)
+
+Development uses `output/content.sqlite`. Preserve `content`, `learning_catalog`, `draft_items`, `starter_words`, `review_events`, `acquisition_history`, source registry and media hashes. `content.id` and draft IDs are stable strings, not numeric primary keys. `reviewed_content` and `reviewed_drafts` are the only approved views; legacy `status` fields are compatibility metadata, not authority. Rights and pedagogy are independent, latest decision for exact content fingerprint wins. An approved question also requires its linked stimulus to be approved, including audio metadata for transcripts. A changed stimulus changes question fingerprint. Approval history survives removal and rebuild; exact prior versions can retain their previous decisions. Implement authenticated roles and immutable server audit logging in Phase 2.
+
+## Exports
+- `python export_app.py` → `output/approved/learner.json` + `server_private.json`; default production-gated data (currently empty).
+- `python export_app.py --preview` → `output/preview/learner.json` + `server_private.json`; explicit offline development only; 423 draft objects, 1,000 candidates. Never expose preview as real verified learning data.
+- `learner.json`: `{schema_version, mode, official_exam, items[], vocabulary_candidates[]}`. Each item has ID, kind, skill, exam_scope, payload and review_status. Approved imported items include license, attribution, source_url. Questions omit answer_index and explanation; listening items omit transcript text. Media references paths under data/audio or data/imported_media, plus SHA-256. Server must allowlist and serve only needed approved media.
+- `server_private.json`: answers keyed by question ID (zero-based answer_index, explanation) and transcripts keyed by ID. Keep server-only; only return feedback after attempt submission. Static files do not enforce access. Exports are snapshots: regenerate after any decision, revocation or content change; replace active export atomically at deployment.
+- CEFR null unless supplied by verified source, not inferred from dictionary. Exam_scope is broad practice family, not test specification. Original authored learning objects are fictional, uncalibrated, and not official questions.
+
+## Module mapping
+| Module | Input |
+|---|---|
+| Pronunciation | `content` pronunciation + catalog normalized lookup, CMUdict ARPAbet |
+| Vocabulary | `starter_words` pending candidates, future EnglishCue/WordNet |
+| Grammar | POS lookup, original lessons/questions |
+| Reading | Passage + linked question stimulus_id |
+| Listening | Transcript + audio media hash + linked questions |
+| Writing / speaking | Original prompts and generic formative rubric |
+| Governance | Source registry, acquisition history, review events and approved views |
+
+Phase 2 may implement React/FastAPI and SQLite development with PostgreSQL migration later, as per blueprint. Suggested API: `/catalog`, `/lessons/{id}`, `/practice/{id}`, `/attempts/{id}/submit`, protected `/admin/sources` and `/admin/review`. Enforce role checks, no answer leakage and source attribution. Add frontend mode indicator and disable production enrollment until independent approval. Phase 2 does not need another Phase 1 prompt to proceed; external dataset acquisition can resume via collector when network permits.

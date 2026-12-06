@@ -1,0 +1,9 @@
+cmudict imported 135166
+englishcue_collocation failed 
+englishcue_idiom failed 
+englishcue_phrasal_verb failed 
+englishcue_confused_word failed 
+englishcue_verb_form failed 
+englishcue_vocabulary failed 
+tatoeba_cc0 failed 
+oewn failed 

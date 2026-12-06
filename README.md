@@ -4,35 +4,35 @@
 
 > Local Preview Release — original draft learning materials; no official exam affiliation, independent approval, or calibrated proficiency scores. See [limitations](#limitations).
 
-![EnglishPro dashboard](docs/previews/dashboard.webp)
+![EnglishPro dashboard](docs/previews/dashboard.png)
 
 ## Page previews
 
-Screenshots from Chromium running the actual v1.5.0 interface against an isolated real ASGI backend using fixture accounts. They show the local-index dictionary preview, not a completed WordNet import. Desktop: 1440 × 1000; mobile: 390 × 844. Images are compressed WebP for the compact download.
+Screenshots from Chromium running the actual v1.5.0 interface against an isolated real ASGI backend using fixture accounts. They show the local-index dictionary preview, not a completed WordNet import. Desktop: 1440 × 1000; mobile: 390 × 844. Preview images use optimized PNG for broad compatibility.
 
 ### Desktop — learning and examinations
 
 | Learning material | Dictionary |
 | --- | --- |
-| [![Lesson](docs/previews/lesson.webp)](docs/previews/lesson.webp) | [![Dictionary](docs/previews/dictionary.webp)](docs/previews/dictionary.webp) |
+| [![Lesson](docs/previews/lesson.png)](docs/previews/lesson.png) | [![Dictionary](docs/previews/dictionary.png)](docs/previews/dictionary.png) |
 
 | TOEFL | IELTS | TOEIC |
 | --- | --- | --- |
-| [![TOEFL](docs/previews/toefl.webp)](docs/previews/toefl.webp) | [![IELTS](docs/previews/ielts.webp)](docs/previews/ielts.webp) | [![TOEIC](docs/previews/toeic.webp)](docs/previews/toeic.webp) |
+| [![TOEFL](docs/previews/toefl.png)](docs/previews/toefl.png) | [![IELTS](docs/previews/ielts.png)](docs/previews/ielts.png) | [![TOEIC](docs/previews/toeic.png)](docs/previews/toeic.png) |
 
 | Mock examination | Learning analytics |
 | --- | --- |
-| [![Mock exam](docs/previews/mock.webp)](docs/previews/mock.webp) | [![Learning analytics](docs/previews/analytics.webp)](docs/previews/analytics.webp) |
+| [![Mock exam](docs/previews/mock.png)](docs/previews/mock.png) | [![Learning analytics](docs/previews/analytics.png)](docs/previews/analytics.png) |
 
 ### Mobile — study and review
 
 | Lesson | Vocabulary | Essay |
 | --- | --- | --- |
-| ![Mobile lesson](docs/previews/mobile-lesson.webp) | ![Mobile vocabulary](docs/previews/mobile-vocabulary.webp) | ![Essay auto-save](docs/previews/mobile-essay.webp) |
+| ![Mobile lesson](docs/previews/mobile-lesson.png) | ![Mobile vocabulary](docs/previews/mobile-vocabulary.png) | ![Essay auto-save](docs/previews/mobile-essay.png) |
 
 | Ragu / unsure | Result review | Rule layout |
 | --- | --- | --- |
-| ![Ragu marker](docs/previews/mobile-unsure.webp) | ![Result review](docs/previews/mobile-results.webp) | ![Lesson rules](docs/previews/mobile-rules.webp) |
+| ![Ragu marker](docs/previews/mobile-unsure.png) | ![Result review](docs/previews/mobile-results.png) | ![Lesson rules](docs/previews/mobile-rules.png) |
 
 ## Features
 
@@ -80,4 +80,3 @@ The Android and web editions share the same v1.5.0 application code and learning
 ## Limitations
 
 The app is bound to localhost, not deployed to the internet. Public deployment requires separate security, licensing, operational and pedagogical review. No content is independently approved; all 1,445 learning objects are drafts. Full WordNet import remains unverified in this build environment. Audio is synthetic (Windows voices may differ from eSpeak). Writing and speaking are self-review rather than calibrated scoring; iBT mock practice is fixed-form rather than adaptive. Browser microphone access and pronunciation fallback depend on the device. Android Back handling and native TTS belong to the separate APK build. Account data is not included in the ZIP or shared automatically across devices. Do not publish runtime databases, generated data, or private answer keys. Preserve the source/license notices under `licenses/`.
-"# EnglishFreeCourses" 

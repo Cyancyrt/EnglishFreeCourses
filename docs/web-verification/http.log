@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "HTML served over real loopback HTTP",
+    "Static assets and health",
+    "Registration and session cookie",
+    "Server-side answer grading",
+    "Authenticated WAV byte-range response",
+    "Private paths and logout"
+  ],
+  "error": null,
+  "transport": "HTTP via Uvicorn / httpx",
+  "passed": 6
+}

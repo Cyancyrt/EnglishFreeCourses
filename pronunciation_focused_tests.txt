@@ -1,0 +1,1 @@
+PASS: auth back / root; real audio decoding & button dispatch; clean mobile previews; active timed Back persists response without finishing; no JS errors

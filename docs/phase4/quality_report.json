@@ -1,0 +1,25 @@
+{
+  "integrity": "ok",
+  "foreign_key_violations": 0,
+  "staging_by_source": {
+    "cmudict": 135166,
+    "textblob_pos": 94118
+  },
+  "catalog_rows": 229284,
+  "approved": 0,
+  "draft_counts": {
+    "exercise": 113,
+    "lesson": 48,
+    "passage": 34,
+    "prompt": 30,
+    "question": 303,
+    "transcript": 45
+  },
+  "starter_words": 1000,
+  "starter_with_pronunciation": 999,
+  "starter_with_pos": 998,
+  "quality_flags": {
+    "nonstandard_word_shape": 3401,
+    "unverified_cefr": 229284
+  }
+}

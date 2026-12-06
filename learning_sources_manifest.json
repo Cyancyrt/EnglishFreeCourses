@@ -1,0 +1,23 @@
+{
+  "archive_sha256": "3206eb57236fcd1116cb4f7b58cdd8a5f0145946b68f2c9b54e2ed0b541c1591",
+  "files": {
+    "data/cmudict.dict": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+    "data/draft_items.json": "f2f873a4083881d21908419e004abded9f5368850a99cebe450cec674560d681",
+    "data/draft_items_v011.json": "900f48c9cc5b30ca8d1b0a7d575df943e14f22cd3b465ecc67fb22e24dd98ff7",
+    "data/ielts_tasks.json": "3a0116f3ffb77aeab0b5d87eaad666867fa8e689f7ba95dc7971ba6c9e840457",
+    "data/local_manifest.json": "a432706255670ce8f2c0490e4a88e731ae9f2ef3e12bc942306dcca487da67d0",
+    "data/mock_tasks.json": "7a784e22f669513c2ef9bfa6df79ea784a57531714699562520e25ff7862ee2f",
+    "data/phase3_items.json": "649e607831fb4840eacc829589875f26b2de37a5b072a92bee8d2870c762107b",
+    "data/phase4_items.json": "5597da2b90fa4f1f150a75ca86326b64462f8a6b58ac741ce64ad7b1c1a79b64",
+    "data/phase5_items.json": "f065b4f5384759ddf8bf49d9428380be4cf64d18216e8f1a407eaf9ce716d81d",
+    "data/phase6_items.json": "1bbf3ef549f4a13ab992524c8f30ce5ef91920ad815336d9f2f655a1fa32f719",
+    "data/phase7_items.json": "d0f3c8c624439368d50cc56ed1ef317dccd9a864c04a49661d1aea0cda0047f6",
+    "data/starter_word_provenance.json": "6d2361c7e8308f5f8716ef1111d48ef8d7a5d8b027afc984f072b2c166053c9d",
+    "data/starter_words.csv": "da3f06c6ba28bca3f3661cc31342f55cb8cedf1a825d08ff275dea44a4be3ccf",
+    "data/starter_words_v011.csv": "06da6a53fbdfd4a5fff8e838ef02f1240567aecb0a5cd01600bbfd42d039e015",
+    "data/textblob_lexicon.txt": "9545c71faf16e4461d0bff1d9948fe92b2cf94766af118a6c69c37b43363d5d2",
+    "data/toefl_tasks.json": "84d40d5efeb2374725dccde5bd343f94d0f28e2cba85dfeab04d60e1f9f1998a",
+    "data/toeic_tasks.json": "ee5b85a2db6a389de5825035c6ce0db1ae4bea9c8469e896392f69227f6d052b"
+  },
+  "generated_pronunciation_csv_sha256": "b60101ce91a40e670318d83d4321bef6ccd39f0a493b22e660f69702c4589284"
+}
