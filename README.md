@@ -1,10 +1,25 @@
-# EnglishPro — Quiz Feedback & Guided Review v1.5.3
+# EnglishPro — Personal Learning Path v1.6.0
 
 **An offline-first English study workspace for TOEFL, IELTS, and TOEIC.** Built with FastAPI, SQLite, and responsive HTML/CSS/JavaScript. This is the full local website, not a static demo or a reduced Android port.
 
 > Local Preview Release — original draft learning materials; no official exam affiliation, independent approval, or calibrated proficiency scores. See [limitations](#limitations).
 
 ![EnglishPro dashboard](docs/previews/dashboard.png)
+
+## Personalised learning — v1.6.0
+
+On first sign-in, learners can take a 24-item placement screening, resume it later, or postpone it. The four objective skill estimates guide a live learning queue that links to lessons and exercises. Writing and speaking remain formative self-review. Results are internal instructional estimates, not certified CEFR/exam scores. [Design and validation](PLACEMENT_PATH.md).
+
+| Onboarding | Placement question | Skill results |
+|---|---|---|
+| ![Onboarding](docs/previews/placement-onboarding.png) | ![Placement question](docs/previews/placement-question.png) | ![Placement results](docs/previews/placement-result.png) |
+
+### Personal learning path — desktop
+![Personalised path](docs/previews/placement-path-desktop.png)
+
+### Personal learning path — mobile
+![Mobile personalised path](docs/previews/placement-path-mobile.png)
+
 
 ## Page previews
 
@@ -91,7 +106,7 @@ If you want an explicitly limited preview without the external definitions, use 
 
 ## Verification and documentation
 
-The Android and web editions share the v1.5.3 application core and unchanged learning sources. All v1.5.2 reader changes are retained in both editions. See [QUIZ_FEEDBACK.md](QUIZ_FEEDBACK.md) for the new completion and review flow, and `docs/quiz-feedback/` for verification. Android release build kit is provided separately; actual APK compilation is not verified here. Web packaging also includes a cross-platform pronunciation build, repeatable installer and this preview gallery. See [WEB_READER_UPDATE.md](WEB_READER_UPDATE.md). See [EXAM_REVIEW.md](EXAM_REVIEW.md), [PRONUNCIATION_UPGRADE.md](PRONUNCIATION_UPGRADE.md), [MOBILE_READING.md](MOBILE_READING.md), [LESSON_STUDY_PLUS.md](LESSON_STUDY_PLUS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [PROJECT_STATE.md](PROJECT_STATE.md), [RELEASE_GUIDE.md](RELEASE_GUIDE.md) and [CHANGELOG.md](CHANGELOG.md). Prior reports are retained as historical evidence; [WEB_RELEASE.md](WEB_RELEASE.md) describes this specific package. To rerun Python regression tests use `run_tests.bat` or `python -m unittest discover -s tests -v` after setup. The screenshot-producing `scripts/browser_smoke.py` and `scripts/web_reader_preview.py` require Playwright with Chromium installed separately.
+The Android and web editions share the v1.6.0 application core and unchanged learning sources. All v1.5.2 reader changes are retained in both editions. See [QUIZ_FEEDBACK.md](QUIZ_FEEDBACK.md) for the new completion and review flow, and `docs/quiz-feedback/` for verification. Android release build kit is provided separately; actual APK compilation is not verified here. Web packaging also includes a cross-platform pronunciation build, repeatable installer and this preview gallery. See [WEB_READER_UPDATE.md](WEB_READER_UPDATE.md). See [EXAM_REVIEW.md](EXAM_REVIEW.md), [PRONUNCIATION_UPGRADE.md](PRONUNCIATION_UPGRADE.md), [MOBILE_READING.md](MOBILE_READING.md), [LESSON_STUDY_PLUS.md](LESSON_STUDY_PLUS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [PROJECT_STATE.md](PROJECT_STATE.md), [RELEASE_GUIDE.md](RELEASE_GUIDE.md) and [CHANGELOG.md](CHANGELOG.md). Prior reports are retained as historical evidence; [WEB_RELEASE.md](WEB_RELEASE.md) describes this specific package. To rerun Python regression tests use `run_tests.bat` or `python -m unittest discover -s tests -v` after setup. The screenshot-producing `scripts/browser_smoke.py` and `scripts/web_reader_preview.py` require Playwright with Chromium installed separately.
 
 ## Limitations
 

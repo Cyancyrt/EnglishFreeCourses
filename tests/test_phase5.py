@@ -56,7 +56,7 @@ class IELTSContent(unittest.TestCase):
             with connect(p) as db:
                 uid=create_user(db,'learner','Learner',PASSWORD);db.execute("insert into toefl_attempts(id,user_id,mode,profile,version,section,slots,answers,started_at,deadline,state) values(?,?,?,?,?,?,?,?,?,?,?)",('old',uid,'preview','itp-l1','v','reading','[]','{}',1,2,'active'));db.execute('drop table ielts_attempts');db.execute('pragma user_version=3')
             migrate(p);migrate(p)
-            with connect(p) as db:self.assertEqual(db.execute('pragma user_version').fetchone()[0],7);self.assertEqual(db.execute('select id from toefl_attempts').fetchone()[0],'old');self.assertEqual(db.execute('select count(*) from users').fetchone()[0],1);self.assertEqual(db.execute('pragma foreign_key_check').fetchall(),[])
+            with connect(p) as db:self.assertEqual(db.execute('pragma user_version').fetchone()[0],8);self.assertEqual(db.execute('select id from toefl_attempts').fetchone()[0],'old');self.assertEqual(db.execute('select count(*) from users').fetchone()[0],1);self.assertEqual(db.execute('pragma foreign_key_check').fetchall(),[])
 class IELTSIntegration(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.cdb=Path(self.tmp.name)/'content.sqlite';self.adb=Path(self.tmp.name)/'app.sqlite'

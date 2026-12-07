@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Onboarding opens on registration",
+    "Next saves server-side and advances",
+    "Login resumes first unanswered question",
+    "Authenticated listening media",
+    "Custom finish dialog supports Back",
+    "Completed screening gives per-skill estimates",
+    "Weakest skill prioritised in personalised path",
+    "Responsive path at four screen widths",
+    "Lesson navigation and completed lesson deprioritised"
+  ],
+  "passed": 9,
+  "errors": []
+}

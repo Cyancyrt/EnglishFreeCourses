@@ -1,3 +1,7 @@
+## v1.6.0 — Placement and personalised learning path
+
+24-item screening, per-skill internal estimates, live personal study queue, additive schema v8. See PLACEMENT_PATH.md. Original learning archive unchanged. 185 Python tests and 67 Chromium checks/workflows passed locally. APK build and device testing pending.
+
 # v1.5.3 — Quiz Feedback & Guided Review
 
 Custom app confirmation, objective feedback cards, post-grade lesson recommendations, synchronized web/Android core, preserved release package ID and source data. See [QUIZ_FEEDBACK.md](QUIZ_FEEDBACK.md).

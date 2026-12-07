@@ -1,3 +1,7 @@
+## v1.6.0 — Placement and personalised learning path
+
+24-item screening, per-skill internal estimates, live personal study queue, additive schema v8. See PLACEMENT_PATH.md. Original learning archive unchanged. 185 Python tests and 67 Chromium checks/workflows passed locally. APK build and device testing pending.
+
 # EnglishPro v1.0.0 — Phase 8 Final Audit & Release (2026-12-06)
 
 ## Release decision

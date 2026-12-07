@@ -40,7 +40,7 @@ class Phase7Content(unittest.TestCase):
             with connect(path) as db:
                 uid=create_user(db,'learner','Learner',PW);db.execute('INSERT INTO toeic_attempts(id,user_id,mode,profile,version,section,slots,answers,started_at,deadline,state) VALUES(?,?,?,?,?,?,?,?,?,?,?)',('prior',uid,'preview','lr','v','reading','[]','{}',1,2,'active'));db.execute('DROP TABLE mock_attempts');db.execute('DROP TABLE repetition_cards');db.execute('PRAGMA user_version=5')
             migrate(path);migrate(path)
-            with connect(path) as db:self.assertEqual(db.execute('PRAGMA user_version').fetchone()[0],7);self.assertEqual(db.execute('SELECT id FROM toeic_attempts').fetchone()[0],'prior');self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(),[])
+            with connect(path) as db:self.assertEqual(db.execute('PRAGMA user_version').fetchone()[0],8);self.assertEqual(db.execute('SELECT id FROM toeic_attempts').fetchone()[0],'prior');self.assertEqual(db.execute('PRAGMA foreign_key_check').fetchall(),[])
     def test_interval_rules(self):
         self.assertEqual(next_interval(8,'again'),(0,600));self.assertEqual(next_interval(0,'good'),(1,86400));self.assertEqual(next_interval(3,'good'),(6,518400));self.assertEqual(next_interval(180,'easy'),(180,15552000))
     def test_diagnostics(self):

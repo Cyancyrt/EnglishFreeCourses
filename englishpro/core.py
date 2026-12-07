@@ -17,7 +17,7 @@ def migrate(path):
     Path(path).parent.mkdir(parents=True,exist_ok=True)
     with connect(path) as db:
         version=db.execute('PRAGMA user_version').fetchone()[0]
-        if version>7: raise RuntimeError('Unsupported app database version')
+        if version>8: raise RuntimeError('Unsupported app database version')
         if version==0:
             db.executescript('''BEGIN;
             CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY, username TEXT UNIQUE NOT NULL, display_name TEXT NOT NULL, password_hash TEXT NOT NULL, role TEXT NOT NULL CHECK(role IN ('learner','admin','rights_reviewer','pedagogy_reviewer')), active INTEGER NOT NULL DEFAULT 1, track TEXT NOT NULL DEFAULT 'TOEFL', created_at INTEGER NOT NULL);
@@ -69,6 +69,9 @@ def migrate(path):
                 if 'flags' not in {r['name'] for r in db.execute(f'PRAGMA table_info({table})')}:
                     db.execute(f"ALTER TABLE {table} ADD COLUMN flags TEXT NOT NULL DEFAULT '[]'")
             db.execute('PRAGMA user_version=7')
+        if version<8:
+            db.execute("CREATE TABLE IF NOT EXISTS placement_attempts(user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE, mode TEXT NOT NULL, state TEXT NOT NULL CHECK(state IN ('active','finished')), items TEXT NOT NULL, answers TEXT NOT NULL, started_at INTEGER NOT NULL, finished_at INTEGER, PRIMARY KEY(user_id,mode))")
+            db.execute('PRAGMA user_version=8')
         db.execute('PRAGMA journal_mode=WAL')
 
 def password_hash(password):

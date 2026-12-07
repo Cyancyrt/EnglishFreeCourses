@@ -41,7 +41,7 @@ class TOEFLContent(unittest.TestCase):
             with connect(p) as db:
                 uid=create_user(db,'learner','Learner',PASSWORD);db.execute('insert into learning_sessions(id,user_id,mode,item_id,revision,updated_at) values(?,?,?,?,?,?)',('test',uid,'preview','p3-002','rev',1));db.execute('drop table toefl_attempts');db.execute('pragma user_version=2')
             migrate(p);migrate(p)
-            with connect(p) as db:self.assertEqual(db.execute('pragma user_version').fetchone()[0],7);self.assertEqual(db.execute('select count(*) from learning_sessions').fetchone()[0],1);self.assertEqual(db.execute('select count(*) from users').fetchone()[0],1);self.assertEqual(db.execute('pragma foreign_key_check').fetchall(),[])
+            with connect(p) as db:self.assertEqual(db.execute('pragma user_version').fetchone()[0],8);self.assertEqual(db.execute('select count(*) from learning_sessions').fetchone()[0],1);self.assertEqual(db.execute('select count(*) from users').fetchone()[0],1);self.assertEqual(db.execute('pragma foreign_key_check').fetchall(),[])
 class TOEFLIntegration(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.cdb=Path(self.tmp.name)/'content.sqlite';self.adb=Path(self.tmp.name)/'app.sqlite'

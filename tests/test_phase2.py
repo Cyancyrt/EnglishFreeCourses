@@ -55,7 +55,7 @@ class ApplicationTests(unittest.TestCase):
     def test_migration_idempotent_and_audit_append_only(self):
         self.register();migrate(self.db)
         with connect(self.db) as db:
-            self.assertEqual(db.execute('pragma user_version').fetchone()[0],7);self.assertEqual(db.execute('select count(*) from users').fetchone()[0],1)
+            self.assertEqual(db.execute('pragma user_version').fetchone()[0],8);self.assertEqual(db.execute('select count(*) from users').fetchone()[0],1)
             with self.assertRaises(sqlite3.IntegrityError):db.execute('delete from audit')
     def test_approved_default_blocks_enrollment(self):
         c=TestClient(create_app(app_db=self.db));self.assertFalse(c.get('/api/config').json()['registration_open']);self.assertEqual(c.post('/api/register',headers=HEADER,json={'username':'student','display_name':'Student','password':PASSWORD}).status_code,403);self.register();self.login('student',c);self.assertEqual(c.get('/api/catalog').json()['total'],0);self.assertEqual(c.get('/api/media/transcript-001').status_code,404);self.assertEqual(c.get('/api/vocabulary').json()['total'],0);c.close()
