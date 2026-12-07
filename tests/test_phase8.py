@@ -44,7 +44,7 @@ class ReleaseTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             cdb=Path(t)/'content.sqlite';shutil.copy2(ROOT/'output/content.sqlite',cdb)
             with TestClient(create_app(cdb,Path(t)/'app.sqlite','preview')) as c:
-                r=c.get('/api/config');self.assertEqual(r.json()['version'],'1.5.0');self.assertEqual(r.headers['cache-control'],'no-store');self.assertIn('camera=()',r.headers['permissions-policy'])
+                r=c.get('/api/config');self.assertEqual(r.json()['version'],'1.5.3');self.assertEqual(r.headers['cache-control'],'no-store');self.assertIn('camera=()',r.headers['permissions-policy'])
                 for p in ('/backup_manifest.json','/runtime/app.sqlite','/output/content.sqlite','/data/phase7_items.json'):
                     self.assertEqual(c.get(p).status_code,404)
                 u=c.post('/api/register',headers={'X-EnglishPro':'1'},json={'username':'student','display_name':'Student','password':'testing-password-123'}).json()

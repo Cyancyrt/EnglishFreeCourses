@@ -1,0 +1,19 @@
+..Generating 3,072 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 10,000 days
+	for: CN=EnglishPro Release
+
+Warning:
+The JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using "keytool -importkeystore -srckeystore /tmp/tmpdui6x0eb/release.jks -destkeystore /tmp/tmpdui6x0eb/release.jks -deststoretype pkcs12".
+
+Warning:
+The JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using "keytool -importkeystore -srckeystore /tmp/tmpdui6x0eb/release.jks -destkeystore /tmp/tmpdui6x0eb/release.jks -deststoretype pkcs12".
+
+Warning:
+The JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using "keytool -importkeystore -srckeystore /tmp/tmphn36udve/release.jks -destkeystore /tmp/tmphn36udve/release.jks -deststoretype pkcs12".
+
+Warning:
+The JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using "keytool -importkeystore -srckeystore /tmp/tmphn36udve/release.jks -destkeystore /tmp/tmphn36udve/release.jks -deststoretype pkcs12".
+...
+----------------------------------------------------------------------
+Ran 5 tests in 1.588s
+
+OK

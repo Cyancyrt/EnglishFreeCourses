@@ -76,7 +76,7 @@ def create_app(content_db=ROOT/'output/content.sqlite',app_db=ROOT/'runtime/app.
     @app.get('/')
     def home():return FileResponse(web/'index.html')
     @app.get('/api/config')
-    def config():return {'version':'1.5.0','mode':mode,'registration_open':mode=='preview' or catalog.counts()['total']>0,'official_exam':False}
+    def config():return {'version':'1.5.3','mode':mode,'registration_open':mode=='preview' or catalog.counts()['total']>0,'official_exam':False}
     @app.get('/api/health')
     def health():
         with connect(content_db,True) as c,connect(app_db) as a:c.execute('SELECT 1 FROM draft_items LIMIT 1').fetchone();a.execute('SELECT 1 FROM users LIMIT 1').fetchone()

@@ -1,0 +1,10 @@
+{
+  "objective_items": 999,
+  "with_nonempty_original_explanation": 999,
+  "lessons": 63,
+  "with_valid_recommendation": 999,
+  "concept_or_unit_match_first": 666,
+  "supporting_skill_or_exam_fallback_first": 333,
+  "answer_text_cases": 6,
+  "method": "Structural link audit, not independent pedagogical or distractor-level validation. Only visible catalog lessons are rendered in UI."
+}

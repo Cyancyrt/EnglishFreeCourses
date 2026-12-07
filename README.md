@@ -1,4 +1,4 @@
-# EnglishPro — Web Reader v1.5.2 (Application Core v1.5.0)
+# EnglishPro — Quiz Feedback & Guided Review v1.5.3
 
 **An offline-first English study workspace for TOEFL, IELTS, and TOEIC.** Built with FastAPI, SQLite, and responsive HTML/CSS/JavaScript. This is the full local website, not a static demo or a reduced Android port.
 
@@ -8,7 +8,7 @@
 
 ## Page previews
 
-Screenshots from Chromium running the actual Web Reader v1.5.2 interface against an isolated real ASGI backend using fixture accounts. They show the local-index dictionary preview, not a completed WordNet import. Desktop: 1440 × 1000; mobile: 390 × 844. Images are palette-compressed PNG for the compact download.
+Screenshots from Chromium running the actual EnglishPro interface (v1.5.2 reader and v1.5.3 quiz review) against an isolated real ASGI backend using fixture accounts. They show the local-index dictionary preview, not a completed WordNet import. Desktop: 1440 × 1000; mobile: 390 × 844. Images are palette-compressed PNG for the compact download.
 
 ### Desktop — learning and examinations
 
@@ -38,12 +38,23 @@ Screenshots from Chromium running the actual Web Reader v1.5.2 interface against
 | --- | --- | --- |
 | ![Ragu marker](docs/previews/mobile-unsure.png) | ![Result review](docs/previews/mobile-results.png) | ![Lesson rules](docs/previews/mobile-rules.png) |
 
+### Quiz completion and guided review — v1.5.3
+
+| Desktop completion | Desktop correct answer review |
+| --- | --- |
+| ![Finish quiz](docs/previews/quiz-finish.png) | ![Correct answer review](docs/previews/correct-answer-review.png) |
+
+| Mobile completion | Mobile incorrect answer and lesson link |
+| --- | --- |
+| ![Mobile finish quiz](docs/previews/mobile-quiz-finish.png) | ![Mobile answer review](docs/previews/mobile-answer-review.png) |
+
 ## Features
 
 - **Web Reader:** desktop section outline, side-by-side examples and explanations, clear rule blocks, comparison of common errors, and single-column mobile layout.
 - **Learning:** 63 bilingual lesson guides, 189 worked examples, highlighted structures, common mistakes and self-checks across six skills.
 - **Vocabulary:** 153,745 locally indexed word forms, IPA derived from CMUdict, 187 curated bilingual words and 218 senses, collocations, related words, and 1,021 offline pronunciation clips. Full dictionary setup imports the pinned Open English WordNet 2025 release with checksum verification and at least 100,000 defined entries. Not every indexed form has a definition or Indonesian translation.
 - **Practice:** TOEFL ITP/iBT 2026, IELTS Academic/General, TOEIC L&R/Speaking/Writing; nine fixed-form mock profiles; 999 objective items and 178 listening/speaking WAVs. Essay autosave, persistent Ragu marker, colored answer navigator and direct feedback after finishing.
+- **Guided review:** custom finish dialog, answered/empty/Ragu counts, explanations for every objective response, comparison of submitted and expected responses, direct contextual lesson links with a return to review. Rule-based concept/unit or skill fallback; not a diagnostic assessment.
 - **Personal learning:** account-based progress, history, mastery estimates, recommendations, spaced repetition, authoring and review, offline backup tools.
 - **Architecture:** browser → local FastAPI/ Uvicorn → private SQLite and WAV media. No Node, GPU, paid API, or external server at runtime. Browser pronunciation fallback requires an available local English voice.
 
@@ -80,7 +91,7 @@ If you want an explicitly limited preview without the external definitions, use 
 
 ## Verification and documentation
 
-The Android and web editions share the v1.5.0 application core and learning sources. Web Reader v1.5.2 changes the web presentation only (reader markup, desktop responsive styles, versioned asset URLs); the previous Android APK is unchanged. Web packaging also includes a cross-platform pronunciation build, repeatable installer and this preview gallery. See [WEB_READER_UPDATE.md](WEB_READER_UPDATE.md). See [EXAM_REVIEW.md](EXAM_REVIEW.md), [PRONUNCIATION_UPGRADE.md](PRONUNCIATION_UPGRADE.md), [MOBILE_READING.md](MOBILE_READING.md), [LESSON_STUDY_PLUS.md](LESSON_STUDY_PLUS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [PROJECT_STATE.md](PROJECT_STATE.md), [RELEASE_GUIDE.md](RELEASE_GUIDE.md) and [CHANGELOG.md](CHANGELOG.md). Prior reports are retained as historical evidence; [WEB_RELEASE.md](WEB_RELEASE.md) describes this specific package. To rerun Python regression tests use `run_tests.bat` or `python -m unittest discover -s tests -v` after setup. The screenshot-producing `scripts/browser_smoke.py` and `scripts/web_reader_preview.py` require Playwright with Chromium installed separately.
+The Android and web editions share the v1.5.3 application core and unchanged learning sources. All v1.5.2 reader changes are retained in both editions. See [QUIZ_FEEDBACK.md](QUIZ_FEEDBACK.md) for the new completion and review flow, and `docs/quiz-feedback/` for verification. Android release build kit is provided separately; actual APK compilation is not verified here. Web packaging also includes a cross-platform pronunciation build, repeatable installer and this preview gallery. See [WEB_READER_UPDATE.md](WEB_READER_UPDATE.md). See [EXAM_REVIEW.md](EXAM_REVIEW.md), [PRONUNCIATION_UPGRADE.md](PRONUNCIATION_UPGRADE.md), [MOBILE_READING.md](MOBILE_READING.md), [LESSON_STUDY_PLUS.md](LESSON_STUDY_PLUS.md), [ARCHITECTURE.md](ARCHITECTURE.md), [PROJECT_STATE.md](PROJECT_STATE.md), [RELEASE_GUIDE.md](RELEASE_GUIDE.md) and [CHANGELOG.md](CHANGELOG.md). Prior reports are retained as historical evidence; [WEB_RELEASE.md](WEB_RELEASE.md) describes this specific package. To rerun Python regression tests use `run_tests.bat` or `python -m unittest discover -s tests -v` after setup. The screenshot-producing `scripts/browser_smoke.py` and `scripts/web_reader_preview.py` require Playwright with Chromium installed separately.
 
 ## Limitations
 

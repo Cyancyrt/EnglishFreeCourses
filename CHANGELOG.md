@@ -1,3 +1,7 @@
+# v1.5.3 — Quiz Feedback & Guided Review
+
+Custom app confirmation, objective feedback cards, post-grade lesson recommendations, synchronized web/Android core, preserved release package ID and source data. See [QUIZ_FEEDBACK.md](QUIZ_FEEDBACK.md).
+
 ## Web Reader v1.5.2 — desktop presentation update
 
 - Responsive reading layout for all 63 existing guides, including sticky section outline on wide screens, side-by-side worked examples and comparison, more readable rule and vocabulary typography.
