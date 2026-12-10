@@ -48,3 +48,7 @@ See PRONUNCIATION_UPGRADE.md; 174 Python tests and 52 browser workflows passed l
 
 ## Current update: 1.5.0
 See [EXAM_REVIEW.md](EXAM_REVIEW.md) for the cumulative timed exam navigation upgrade and schema 7.
+
+
+## v2.0.0 curriculum expansion
+See [COURSE_EXPANSION.md](COURSE_EXPANSION.md) for implemented scope, new module, validation and known gaps. New original draft course: 160 units; existing course retained.

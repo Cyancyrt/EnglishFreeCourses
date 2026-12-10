@@ -1,5 +1,5 @@
 """Local, uncalibrated placement screening and revision-aware learning path."""
-import json,time
+import json,time,random
 from fastapi import Request,HTTPException
 from pydantic import BaseModel,ConfigDict,Field
 from pydantic import conint
@@ -38,7 +38,15 @@ ROWS=[
 ]
 
 def bank():
-    return [dict(id=f'pl-{i+1:02}',skill=r[0],tier=LEVELS[r[1]],lesson=r[2],prompt=r[3],options=r[4],key=r[5],explanation=r[6],passage=r[7] if len(r)>7 else None,audio=r[8] if len(r)>8 else None) for i,r in enumerate(ROWS)]
+    items=[]
+    # Balanced, non-cyclic fixed form; old attempts retain the stored order and keys.
+    positions=[0]*6+[1]*5+[2]*6+[3]*6
+    random.Random('EnglishPro placement v2 fixed form').shuffle(positions)
+    positions.insert(0,1)
+    for i,r in enumerate(ROWS):
+        options=list(r[4]);correct=options.pop(r[5]);key=positions[i];options.insert(key,correct)
+        items.append(dict(id=f'pl-{i+1:02}',skill=r[0],tier=LEVELS[r[1]],lesson=r[2],prompt=r[3],options=options,key=key,explanation=r[6],passage=r[7] if len(r)>7 else None,audio=r[8] if len(r)>8 else None))
+    return items
 
 def estimate(items,answers):
     results=[]

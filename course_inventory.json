@@ -1,0 +1,1308 @@
+{
+  "units": 160,
+  "questions": 207,
+  "by_skill": {
+    "Grammar": 66,
+    "Vocabulary": 29,
+    "Reading": 13,
+    "Listening": 7,
+    "Writing": 9,
+    "Speaking": 8,
+    "Pronunciation": 8,
+    "Functional English": 7,
+    "TOEFL": 4,
+    "IELTS": 5,
+    "TOEIC": 4
+  },
+  "by_level": {
+    "Pre-A1": 6,
+    "A1": 25,
+    "A2": 25,
+    "B1": 40,
+    "B2": 42,
+    "C1": 17,
+    "C2": 5
+  },
+  "units_inventory": [
+    {
+      "id": "course-001",
+      "skill": "Grammar",
+      "level": "Pre-A1",
+      "title": "Be: am, is, are",
+      "prerequisite": null,
+      "revision": "244843c68d94da6a0e42b5896542583d77bbb3e6a0df3402598088ced2d4d881"
+    },
+    {
+      "id": "course-002",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Subject and object pronouns",
+      "prerequisite": null,
+      "revision": "1001ff468a9d8377eb8098e94fdd2113823ee2472beaa2ad0fa1b108e0536849"
+    },
+    {
+      "id": "course-003",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Possessive adjectives and pronouns",
+      "prerequisite": null,
+      "revision": "771521bbf8f8a571e82ea549100404ee1a8ba2ce422b3181f6f4d9a9a311af43"
+    },
+    {
+      "id": "course-004",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Plural nouns and irregular plurals",
+      "prerequisite": null,
+      "revision": "687f5000e6b990a2c0add93ad84cdf80d5ea0d23bc76a880e4d21e4ba13ebd4c"
+    },
+    {
+      "id": "course-005",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "This, that, these, those",
+      "prerequisite": null,
+      "revision": "1767ba6021c97a2ab6c6b9111e6d3e9f88c286d096912577866da76674540b27"
+    },
+    {
+      "id": "course-006",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "There is and there are",
+      "prerequisite": null,
+      "revision": "bd73f85a4592442c707c3206acff57afec1fbd540ce5291c593ee2bf5f6f5d26"
+    },
+    {
+      "id": "course-007",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Present simple: routines",
+      "prerequisite": null,
+      "revision": "a52925f3ce96d66c29a596b7aef528135573c5e0148a0917222de03c3e06dd93"
+    },
+    {
+      "id": "course-008",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Present simple: negatives and questions",
+      "prerequisite": "course-007",
+      "revision": "c24ebd488e3e8c72378071e05d512bbcf8e99a4a083aee8199d889409bb6188e"
+    },
+    {
+      "id": "course-009",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Present continuous",
+      "prerequisite": "course-001",
+      "revision": "1ae119817bf0c0ff16eedc0e7b7cf7981d6ef050324f2f7f9c1f49c58b96081f"
+    },
+    {
+      "id": "course-010",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Adverbs of frequency",
+      "prerequisite": null,
+      "revision": "e16f105ac925a095307a7176b04b9b010aaf507e606b07c548e7bbf7f2fb1d25"
+    },
+    {
+      "id": "course-011",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Countable and uncountable nouns",
+      "prerequisite": null,
+      "revision": "2085fe80c7c35e4095ba0dc32d7837b742d3766f3c25a5fb8a9b97638d419924"
+    },
+    {
+      "id": "course-012",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Articles: a, an, the",
+      "prerequisite": null,
+      "revision": "90ed8b2dcc1730e1b77f6351a7006ba63ac62136a6edc26d9119c64f489255bf"
+    },
+    {
+      "id": "course-013",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Some, any, no",
+      "prerequisite": null,
+      "revision": "1eed8d8a3e6532c569d5649dcf519ed3b3ba913c58d27b79bf8cd9a104824759"
+    },
+    {
+      "id": "course-014",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Much, many, a lot of",
+      "prerequisite": null,
+      "revision": "26d7e942d729322dff34900d70949f8503f36a7b6c626c860fc2af621683117e"
+    },
+    {
+      "id": "course-015",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Few and little",
+      "prerequisite": null,
+      "revision": "8a76b55ac2b81bd97354721f6000f6702bc86df693680291fc58116a503c393e"
+    },
+    {
+      "id": "course-016",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Prepositions of time",
+      "prerequisite": null,
+      "revision": "06e64a2358e35e152b442e2640a9f451ad59ad1b188725e9595d2189c3730a4a"
+    },
+    {
+      "id": "course-017",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Prepositions of place",
+      "prerequisite": null,
+      "revision": "b8f99e308616a67234b8bc2dbab3f5fefb614a5089bbfe8d106c50ea39237561"
+    },
+    {
+      "id": "course-018",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Imperatives and instructions",
+      "prerequisite": null,
+      "revision": "756009f03b435ba44c17b2f6fa858dad560426cd69b116db149f626be06067f9"
+    },
+    {
+      "id": "course-019",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Past simple: regular verbs",
+      "prerequisite": null,
+      "revision": "b117e0cc1e2a59ebec08b9ed8b7b25d9563c02d03b9d9ec949bece682056d6e5"
+    },
+    {
+      "id": "course-020",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Past simple: irregular verbs",
+      "prerequisite": "course-019",
+      "revision": "4e2f37022bf455494efaee4b14859c27197e5ea7bae09d2fb01327a20fd571eb"
+    },
+    {
+      "id": "course-021",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Past continuous",
+      "prerequisite": "course-019",
+      "revision": "34a8290803de8988204df223d7ec30113fdce1fd1c54bf320360f075625321f9"
+    },
+    {
+      "id": "course-022",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Will and going to",
+      "prerequisite": null,
+      "revision": "a7b4dcff26d302031c43758c9c8734c24d8bb185673de415f50142fa080ba2ec"
+    },
+    {
+      "id": "course-023",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Present continuous for arrangements",
+      "prerequisite": "course-009",
+      "revision": "de4a20d21bb18b8b693d714fc39d7ce0c66d5b13407a9fdaf7a0deecf36f608e"
+    },
+    {
+      "id": "course-024",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Present perfect: experience",
+      "prerequisite": "course-020",
+      "revision": "f1df325aa2daf90a07930007267065b73cee0fb38ef633390c7810b423c3780b"
+    },
+    {
+      "id": "course-025",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Since and for",
+      "prerequisite": "course-024",
+      "revision": "f11e08607e7c5a3908867db262edb8eb96be5a9ef970108867f14626ce27d1e3"
+    },
+    {
+      "id": "course-026",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Present perfect continuous",
+      "prerequisite": "course-024",
+      "revision": "ef66744b083c001b5c128229e3f9724916e5c4176b069f3c7d0909bd60bf3ccf"
+    },
+    {
+      "id": "course-027",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Past perfect",
+      "prerequisite": "course-020",
+      "revision": "dd71361824d39f5b014cf2442fa82fd6be0bf787d85ba2bbaffa9c2eb2f82cc5"
+    },
+    {
+      "id": "course-028",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Past perfect continuous",
+      "prerequisite": "course-027",
+      "revision": "977a798a1d2a6f5556560fd49ab75a12c359d4af84fed099d85eead90b3e1e45"
+    },
+    {
+      "id": "course-029",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Future perfect and future continuous",
+      "prerequisite": "course-022",
+      "revision": "594b9f82cec43f4be7093ab6d4eff45f48b970fe5ad94080dce993c84bbf3f64"
+    },
+    {
+      "id": "course-030",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Can, could, be able to",
+      "prerequisite": null,
+      "revision": "66320feed94330fab4257cefd2f8f1c292742c65c3ee73c00c3da0b203c8e3e7"
+    },
+    {
+      "id": "course-031",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Must, have to and don't have to",
+      "prerequisite": null,
+      "revision": "7c64c92876d898f30eb6232fb37461333d21c1c5045989b2c000fd4f1f7fb092"
+    },
+    {
+      "id": "course-032",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Should, ought to, had better",
+      "prerequisite": null,
+      "revision": "bd3440af9d26f09ff815bf2732d0d725fc0b97128a7293bf892a77faaaed2cd0"
+    },
+    {
+      "id": "course-033",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Modal deduction",
+      "prerequisite": "course-030",
+      "revision": "8ac4bf183f0baeba92dd9350876ad86bfde6a0c9937ec3b0c03cf28ac1698f73"
+    },
+    {
+      "id": "course-034",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Past modal deduction",
+      "prerequisite": "course-033",
+      "revision": "0002296c77ebe468d535921c56cb9ae3ef7d25ba824ed08f6bf73c7691bed088"
+    },
+    {
+      "id": "course-035",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Comparatives and superlatives",
+      "prerequisite": null,
+      "revision": "e2ccbcb12dafd1332f70f2fbaa1bac6d7fc361088f13cbf55cb1f82c19394998"
+    },
+    {
+      "id": "course-036",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "As ... as and comparative modifiers",
+      "prerequisite": "course-035",
+      "revision": "4097443a7a32518537dd49d670cf52c79b7f1b3ac3706cd518c757717a38abda"
+    },
+    {
+      "id": "course-037",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Zero and first conditionals",
+      "prerequisite": null,
+      "revision": "ecb01cb4d55c1e87e38c5d757c1e8217b59adc7674570fc6efc67858daa19a7c"
+    },
+    {
+      "id": "course-038",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Second conditional",
+      "prerequisite": "course-037",
+      "revision": "d8e5391caf6920d9fad66228e3b2d89436de80b98919bb3b0e6bee24b1663b01"
+    },
+    {
+      "id": "course-039",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Third conditional",
+      "prerequisite": "course-038",
+      "revision": "e22fa21f541fa72787f7f6195190018943f8140821ebf016da01b9585fbb63ad"
+    },
+    {
+      "id": "course-040",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Mixed and inverted conditionals",
+      "prerequisite": "course-039",
+      "revision": "043090e22f798f31b870ba6ab7980a0151098486190a1e0c9be381dcd0031ff3"
+    },
+    {
+      "id": "course-041",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Passive voice: present and past",
+      "prerequisite": null,
+      "revision": "82faadc257b29fbcd748b41a1bd38427f1d12a857166b0f4ff8b03c0b67b4521"
+    },
+    {
+      "id": "course-042",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Passive with modals and perfect tenses",
+      "prerequisite": "course-041",
+      "revision": "f880019208d8b7a55c93fb599991197d999ea4ac4a3703e216e1412704e9bc95"
+    },
+    {
+      "id": "course-043",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Defining relative clauses",
+      "prerequisite": null,
+      "revision": "7ead1179e593204ce642ad10e82612868e4c183fcabde490f123b3e999bafca7"
+    },
+    {
+      "id": "course-044",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Non-defining relative clauses",
+      "prerequisite": "course-043",
+      "revision": "09f86f9373a219bf69e37dcfb0b3bd89c48bf5acd855c2319f494444d6defabf"
+    },
+    {
+      "id": "course-045",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Gerunds after verbs and prepositions",
+      "prerequisite": null,
+      "revision": "b1ae896dd71b66c2e655b50ae061a839e02980d4f06aefe4b7204fd1e2f2e8be"
+    },
+    {
+      "id": "course-046",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Infinitives of purpose and intention",
+      "prerequisite": null,
+      "revision": "aab877d6a8225775d70975d98f67f5c51c944b59d3c48f632513f780500e2298"
+    },
+    {
+      "id": "course-047",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Gerund or infinitive: meaning changes",
+      "prerequisite": "course-045",
+      "revision": "fdf915104cda994d9199e46d1dbbf417aebdccf0d49ea3574e24934467ddfcba"
+    },
+    {
+      "id": "course-048",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Reported speech: statements",
+      "prerequisite": null,
+      "revision": "c5538d973f92428780cc446c897f82869c7551bc14bf1dfaaeca42076c0c28a6"
+    },
+    {
+      "id": "course-049",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Reported questions and requests",
+      "prerequisite": "course-048",
+      "revision": "c269d537dbd82f7e5ebf5125921ac22f26cee770fd1106025767e2cfbb4461eb"
+    },
+    {
+      "id": "course-050",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Question tags",
+      "prerequisite": null,
+      "revision": "7ffcd9286e09e7f2df06e663a40c0f2add57bbfe30915bcbce1c30ce3d188dc5"
+    },
+    {
+      "id": "course-051",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Indirect questions",
+      "prerequisite": "course-119",
+      "revision": "8be9ef9b7bb278718ad73970be0bdf1b05f2ac1c47f2ad67d55ea944b185c30f"
+    },
+    {
+      "id": "course-052",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Noun clauses",
+      "prerequisite": "course-118",
+      "revision": "9ae927661f774c2b7c459a13dc7ce11d873e527183bb873dad9345dfcf6489cf"
+    },
+    {
+      "id": "course-053",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Concession and contrast clauses",
+      "prerequisite": null,
+      "revision": "c1a3d093c9b8989154b6b7333d46e33bc8520e88e8b7fc284d1674b8c426a084"
+    },
+    {
+      "id": "course-054",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Participle clauses",
+      "prerequisite": null,
+      "revision": "5bfffa90a1ca3a444fc86486b4f05e543166ee8d839da1b582e4cd43deb950cb"
+    },
+    {
+      "id": "course-055",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Inversion after negative adverbials",
+      "prerequisite": "course-027",
+      "revision": "aaf4f998480bb0eb41620a43099ac6e23bf5f83980c0c6bdda2e72b46dbd1f5a"
+    },
+    {
+      "id": "course-056",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Subjunctive and formal recommendations",
+      "prerequisite": null,
+      "revision": "de38c1ef772ce680fae7f7c1b3a44dc2bb9b8d45fe91057b12c43bc05088925e"
+    },
+    {
+      "id": "course-057",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Cleft sentences and information focus",
+      "prerequisite": null,
+      "revision": "ceec4931f95773de672d9801234650f84607959a853f0c368e1481306a059bd9"
+    },
+    {
+      "id": "course-058",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Ellipsis and substitution",
+      "prerequisite": null,
+      "revision": "438094a458e941ea9135a163d50968e0bf825a0a1317b8ad365dcc0512396734"
+    },
+    {
+      "id": "course-059",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Parallel structure",
+      "prerequisite": null,
+      "revision": "859d06b71f1e5102131f3cdeedbf36b604bea48595f31a9d6902a35b9a5759b7"
+    },
+    {
+      "id": "course-060",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Punctuation and sentence boundaries",
+      "prerequisite": null,
+      "revision": "8449b4d0f894168e6c4cc334cd751722323da4a62ae3476fbe1503572c58ba04"
+    },
+    {
+      "id": "course-061",
+      "skill": "Vocabulary",
+      "level": "A1",
+      "title": "Everyday routines and time",
+      "prerequisite": null,
+      "revision": "a154c00d5aeddeaeb0c389fb948beab374b1b662deee1e02b5a6a124f5f6cb28"
+    },
+    {
+      "id": "course-062",
+      "skill": "Vocabulary",
+      "level": "A2",
+      "title": "Food and shopping",
+      "prerequisite": null,
+      "revision": "bd4cb8c7ee4d4111a32a3000fced48db4324cd2d2aa012dd34470e98cba16a66"
+    },
+    {
+      "id": "course-063",
+      "skill": "Vocabulary",
+      "level": "A2",
+      "title": "Travel and transport",
+      "prerequisite": null,
+      "revision": "8c16e6777cdd564931605a530eca01195fc719d9cb8e79c3f07f4c3b6f752b77"
+    },
+    {
+      "id": "course-064",
+      "skill": "Vocabulary",
+      "level": "B1",
+      "title": "Phrasal verbs: separable and inseparable",
+      "prerequisite": null,
+      "revision": "6e46b8d1d4a1bf0e23763d017ea5e979ae408e74ed635c818506b09159c5e08c"
+    },
+    {
+      "id": "course-065",
+      "skill": "Vocabulary",
+      "level": "B1",
+      "title": "Collocations: make, do, take",
+      "prerequisite": null,
+      "revision": "5cba3e743ce9baf373852dc25bb17362b18f8f2dc1084b33e99546f60bfb95a1"
+    },
+    {
+      "id": "course-066",
+      "skill": "Vocabulary",
+      "level": "B1",
+      "title": "Prefixes and suffixes",
+      "prerequisite": null,
+      "revision": "a17bf2330783cf09aa28327e261278bd3f8d0ec916be1b0a78387ef93df9cde5"
+    },
+    {
+      "id": "course-067",
+      "skill": "Vocabulary",
+      "level": "B2",
+      "title": "Academic word families",
+      "prerequisite": "course-066",
+      "revision": "187f65948145c04efd79bc25df985baec3421f2498b39c5c3fca63327a2fe77e"
+    },
+    {
+      "id": "course-068",
+      "skill": "Vocabulary",
+      "level": "B2",
+      "title": "Confusing words: affect and effect",
+      "prerequisite": null,
+      "revision": "7bb67dd8343e0036355def8bbb9bbb5d429411452041f558987bdfea4ab0a814"
+    },
+    {
+      "id": "course-069",
+      "skill": "Vocabulary",
+      "level": "B2",
+      "title": "Register and tone",
+      "prerequisite": null,
+      "revision": "eb7a5eaa33a6edbeb6b27f4e8d16c262ca2050e9ab2b89a2d5ad0f96149d25a1"
+    },
+    {
+      "id": "course-070",
+      "skill": "Vocabulary",
+      "level": "C1",
+      "title": "Hedging and precision",
+      "prerequisite": null,
+      "revision": "4ae90e0c0ca5c409281bf81b8da1df7c8e896a1cd059a66a828c8f0ac0c8a219"
+    },
+    {
+      "id": "course-071",
+      "skill": "Vocabulary",
+      "level": "C1",
+      "title": "Idioms and literal meaning",
+      "prerequisite": null,
+      "revision": "9a6d7d26290f97c6c12a41441cbe77ecc55048eb4466e402333aac043e907cee"
+    },
+    {
+      "id": "course-072",
+      "skill": "Reading",
+      "level": "A1",
+      "title": "Reading notices and signs",
+      "prerequisite": null,
+      "revision": "833bca84cf4ad8253857f16a5487956aa1357aaa62917b5ffc29e4ca61157d10"
+    },
+    {
+      "id": "course-073",
+      "skill": "Reading",
+      "level": "A2",
+      "title": "Scanning schedules and details",
+      "prerequisite": null,
+      "revision": "2ce06ca6653764a8aec66cdfa648a834f4090242e408eb69616ffed603b41364"
+    },
+    {
+      "id": "course-074",
+      "skill": "Reading",
+      "level": "B1",
+      "title": "Main idea and supporting details",
+      "prerequisite": null,
+      "revision": "5a98f963891d76fe54b3f589c287f6a60945c44c4c2a5c66c9f2c53d3b245d82"
+    },
+    {
+      "id": "course-075",
+      "skill": "Reading",
+      "level": "B1",
+      "title": "Reference and cohesion",
+      "prerequisite": null,
+      "revision": "7b0d8402fe917e094eaeca5d590060b996a0d80e5768c9a9da614fa4a8710f70"
+    },
+    {
+      "id": "course-076",
+      "skill": "Reading",
+      "level": "B2",
+      "title": "Inference versus explicit evidence",
+      "prerequisite": null,
+      "revision": "dbb85dff703ec80be74aad37c350bdac7f630a8c11a5720ae1305798fef88937"
+    },
+    {
+      "id": "course-077",
+      "skill": "Reading",
+      "level": "B2",
+      "title": "Author tone and attitude",
+      "prerequisite": null,
+      "revision": "0bd87ad60f91a6d93ef6bc086412fe73192d2b85ca599a6e9087e92a8b31cba0"
+    },
+    {
+      "id": "course-078",
+      "skill": "Reading",
+      "level": "C1",
+      "title": "Argument structure and counterclaims",
+      "prerequisite": null,
+      "revision": "fca4e94453482ce459fd02240d4490728862ce642d5b717ab15732f259db4781"
+    },
+    {
+      "id": "course-079",
+      "skill": "Reading",
+      "level": "C2",
+      "title": "Nuance, implication and rhetorical choices",
+      "prerequisite": "course-077",
+      "revision": "8e7d881e3e6b3e5729cbae5d145ad76dc666cceb26029ead3115a11e6b3fa816"
+    },
+    {
+      "id": "course-080",
+      "skill": "Listening",
+      "level": "A1",
+      "title": "Listening for numbers and spelling",
+      "prerequisite": null,
+      "revision": "5be04ee9660d9455c028b28ab1eca6b7aa13e9779d22861fa15a61591664e89b"
+    },
+    {
+      "id": "course-081",
+      "skill": "Listening",
+      "level": "A2",
+      "title": "Announcements and changes",
+      "prerequisite": null,
+      "revision": "2d3c1526e6ee84e815e625383fbf745171d98eece6b45af89c60387dd4d57b4e"
+    },
+    {
+      "id": "course-082",
+      "skill": "Listening",
+      "level": "B1",
+      "title": "Listening for purpose",
+      "prerequisite": null,
+      "revision": "0ca5076ec0c47d460c78ad36bfb7538c7cfd7612033d9348964efea87ae928ba"
+    },
+    {
+      "id": "course-083",
+      "skill": "Listening",
+      "level": "B1",
+      "title": "Following sequence and directions",
+      "prerequisite": null,
+      "revision": "a969c4db6b805e4134e1500eaba26a21b370351155c88fa092ceba84cb88200c"
+    },
+    {
+      "id": "course-084",
+      "skill": "Listening",
+      "level": "B2",
+      "title": "Listening for paraphrases",
+      "prerequisite": null,
+      "revision": "2dcdd267e63d2dbaa61e806978e7d5278c265891fe6666f69e4609433af7257f"
+    },
+    {
+      "id": "course-085",
+      "skill": "Listening",
+      "level": "B2",
+      "title": "Lecture signposting and note-taking",
+      "prerequisite": "course-082",
+      "revision": "a406da9bc847e92b330fb4281284e48e2e45fb02acb22aaba0e113130c4bc23c"
+    },
+    {
+      "id": "course-086",
+      "skill": "Listening",
+      "level": "C1",
+      "title": "Recognizing stance and implied meaning",
+      "prerequisite": null,
+      "revision": "28087cd8e7dbe55ae8ac5425c7eed96c6fe2745a7d372a6368a3d1ec598b5d8b"
+    },
+    {
+      "id": "course-087",
+      "skill": "Writing",
+      "level": "A1",
+      "title": "Complete sentences",
+      "prerequisite": null,
+      "revision": "8952dfa6ff4bc74d850245d1f1e9efda8b61e8fb888391dc29b65f9651624167"
+    },
+    {
+      "id": "course-088",
+      "skill": "Writing",
+      "level": "A2",
+      "title": "Paragraph: topic and support",
+      "prerequisite": null,
+      "revision": "ea0e18306176386b38df8bab11762b17b9cb8510d9e534a9a9fb87aae1edb465"
+    },
+    {
+      "id": "course-089",
+      "skill": "Writing",
+      "level": "B1",
+      "title": "Cohesion: linking ideas",
+      "prerequisite": null,
+      "revision": "6386f074a7e22727b214743a943841c7390899685d442c7552bfa6422b3d1dcb"
+    },
+    {
+      "id": "course-090",
+      "skill": "Writing",
+      "level": "B1",
+      "title": "Formal emails and requests",
+      "prerequisite": null,
+      "revision": "6c4cbf921b21ba46d668c34b17e5bc4bb064c846d9c7bca879341c4d07706ff7"
+    },
+    {
+      "id": "course-091",
+      "skill": "Writing",
+      "level": "B2",
+      "title": "Argumentative essays: claim and evidence",
+      "prerequisite": "course-088",
+      "revision": "945173e0b38d07fe4c858f00a0a714e90d9518f3d64a943104019631be96056f"
+    },
+    {
+      "id": "course-092",
+      "skill": "Writing",
+      "level": "B2",
+      "title": "Compare and contrast essays",
+      "prerequisite": null,
+      "revision": "5d717e8a678d5d6a7ac3ab438a9a86cf54d275991a75660c9de7ea5b2fb1429e"
+    },
+    {
+      "id": "course-093",
+      "skill": "Writing",
+      "level": "B2",
+      "title": "Summarizing and paraphrasing",
+      "prerequisite": null,
+      "revision": "a3ce3038578dac53c9ef8e4e0400bfa2777825c46eae4b007b591b14784149e0"
+    },
+    {
+      "id": "course-094",
+      "skill": "Writing",
+      "level": "C1",
+      "title": "Academic synthesis and citation",
+      "prerequisite": "course-093",
+      "revision": "57ed8d69d12f0735ca04c57e49b90fd2b305bdcf531519df1eaf664074f6cf3e"
+    },
+    {
+      "id": "course-095",
+      "skill": "Writing",
+      "level": "C1",
+      "title": "Editing, proofreading and concision",
+      "prerequisite": null,
+      "revision": "09950be68fcf5ecb1168134ed8c014e2231341d76fbc9f43328d6408f11d9035"
+    },
+    {
+      "id": "course-096",
+      "skill": "Speaking",
+      "level": "Pre-A1",
+      "title": "Greetings and introducing yourself",
+      "prerequisite": null,
+      "revision": "31087d94ed0d3b56fe894b93270244d115c3aa0b38da0a5e6a675d38ec1ab060"
+    },
+    {
+      "id": "course-097",
+      "skill": "Speaking",
+      "level": "A1",
+      "title": "Asking for clarification",
+      "prerequisite": null,
+      "revision": "26a63a01f1f918fdb130e00565b8a035e5a092b8a274a8e7d9dfb8660a3d242c"
+    },
+    {
+      "id": "course-098",
+      "skill": "Speaking",
+      "level": "A2",
+      "title": "Requests, offers and responses",
+      "prerequisite": null,
+      "revision": "d4a86fc044227451bdede4a4ca3c139e5864be7fd21999d6a2a1a9702f56e48b"
+    },
+    {
+      "id": "course-099",
+      "skill": "Speaking",
+      "level": "B1",
+      "title": "Describing experiences and telling stories",
+      "prerequisite": null,
+      "revision": "bc0ed828e9970e427ac3391e8d1c49c664efcafe2ad079af062da7d7fbbb7202"
+    },
+    {
+      "id": "course-100",
+      "skill": "Speaking",
+      "level": "B1",
+      "title": "Expressing and supporting opinions",
+      "prerequisite": null,
+      "revision": "9105035ace5a0cb41daa6376d5080aad5ba8531885ab5d946b963cc244f5c507"
+    },
+    {
+      "id": "course-101",
+      "skill": "Speaking",
+      "level": "B2",
+      "title": "Interviews and STAR responses",
+      "prerequisite": null,
+      "revision": "70fb98eac170bed32cd96b49482b650bb00702d351616c74b916e89d26dfc3f1"
+    },
+    {
+      "id": "course-102",
+      "skill": "Speaking",
+      "level": "B2",
+      "title": "Discussion and turn-taking",
+      "prerequisite": null,
+      "revision": "f57e0f8b59de3a9700a743b8af6788e792ace32570871d90928c6ced09c85b64"
+    },
+    {
+      "id": "course-103",
+      "skill": "Speaking",
+      "level": "C1",
+      "title": "Presentation signposting and questions",
+      "prerequisite": null,
+      "revision": "0cca40b74a75514c4ab1935eb09266466b8a0a7f795cf84be82b40975438e3c5"
+    },
+    {
+      "id": "course-104",
+      "skill": "Pronunciation",
+      "level": "Pre-A1",
+      "title": "Alphabet and spelling aloud",
+      "prerequisite": null,
+      "revision": "92158e2d17f3883051ea197aac57a2f289174e6884c6402099909c9fb52dc88b"
+    },
+    {
+      "id": "course-105",
+      "skill": "Pronunciation",
+      "level": "A1",
+      "title": "Minimal pairs: ship and sheep",
+      "prerequisite": null,
+      "revision": "97cc404f787796cab91753643f528b7ea8146879cc9bf52dca8958cebcf7f2a2"
+    },
+    {
+      "id": "course-106",
+      "skill": "Pronunciation",
+      "level": "A2",
+      "title": "Final consonants and plural endings",
+      "prerequisite": null,
+      "revision": "a3f45ee7f440a33cce8447a583c584b59c999b3aae5a27dcc08e1e1bda87eddf"
+    },
+    {
+      "id": "course-107",
+      "skill": "Pronunciation",
+      "level": "A2",
+      "title": "Past -ed endings",
+      "prerequisite": null,
+      "revision": "8b31daf6b79eb6c115e6e42b31625a85f4b187560c64609c72c19cd170057487"
+    },
+    {
+      "id": "course-108",
+      "skill": "Pronunciation",
+      "level": "B1",
+      "title": "Word stress",
+      "prerequisite": null,
+      "revision": "4ac10ef7cd1d07882dc42e5126ea5f3b244ad6c05b07eb03ab2d8eed51ebfc5f"
+    },
+    {
+      "id": "course-109",
+      "skill": "Pronunciation",
+      "level": "B1",
+      "title": "Sentence stress and focus",
+      "prerequisite": "course-108",
+      "revision": "bcbc7a222b52bf5b4f1048e250650098d6c13c9e24cc150cda2eb8bbaae69019"
+    },
+    {
+      "id": "course-110",
+      "skill": "Pronunciation",
+      "level": "B2",
+      "title": "Weak forms and connected speech",
+      "prerequisite": "course-109",
+      "revision": "2e8e2112357af63c7c94296ca5f386183c32c2090daec10c5e7782f809a8c1d6"
+    },
+    {
+      "id": "course-111",
+      "skill": "Functional English",
+      "level": "A1",
+      "title": "At a cafe",
+      "prerequisite": null,
+      "revision": "02bd34f8b2e620d9233f91570dcb77ee8c6ce02115285e5d9076e04b77d236e5"
+    },
+    {
+      "id": "course-112",
+      "skill": "Functional English",
+      "level": "A2",
+      "title": "Directions and public transport",
+      "prerequisite": null,
+      "revision": "10bc6a02af4c78bd03d43fb8e203c95ddbced6fca20a8a6b982efb10184f02de"
+    },
+    {
+      "id": "course-113",
+      "skill": "Functional English",
+      "level": "A2",
+      "title": "Appointments and rescheduling",
+      "prerequisite": null,
+      "revision": "5a6184e7ff0fe9b5e96c822e17ecab5ad385c96b784752ff638f9c2d823ad39b"
+    },
+    {
+      "id": "course-114",
+      "skill": "Functional English",
+      "level": "B1",
+      "title": "Workplace messages and clarification",
+      "prerequisite": null,
+      "revision": "69986b574d4dae0479ef09fe0b3bb6e2976b44bd7da833b2178c13ef238660a0"
+    },
+    {
+      "id": "course-115",
+      "skill": "Functional English",
+      "level": "B2",
+      "title": "Meetings and action items",
+      "prerequisite": null,
+      "revision": "e246e72da7f59342453e581d2284a99a30250726a2f4f7d81ca81ae86b0dc4ac"
+    },
+    {
+      "id": "course-116",
+      "skill": "Functional English",
+      "level": "B2",
+      "title": "Complaints and service recovery",
+      "prerequisite": null,
+      "revision": "069eb9948a9376d84c9f9cf69b82f727ccca4faf0afaa8860c0ad0b320c21529"
+    },
+    {
+      "id": "course-117",
+      "skill": "Functional English",
+      "level": "C1",
+      "title": "Negotiation and diplomatic disagreement",
+      "prerequisite": null,
+      "revision": "b52dcfbb33213e7e56b0df0f9e1b74e6467a2aa48b571f4da59f6812ef649d0a"
+    },
+    {
+      "id": "course-118",
+      "skill": "Grammar",
+      "level": "Pre-A1",
+      "title": "Basic sentence order",
+      "prerequisite": null,
+      "revision": "cb361ec5d1367522b857bb1a0ad73dc41fb73c01f67273e9260d85f2910335c9"
+    },
+    {
+      "id": "course-119",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Wh-questions",
+      "prerequisite": null,
+      "revision": "09f3840f88f556c0f6d196945be1109c719d6b585e593e89d52e6c0fd1236046"
+    },
+    {
+      "id": "course-120",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Reflexive and reciprocal pronouns",
+      "prerequisite": null,
+      "revision": "f8783dd9d9ccc7d31feca8440d549b624c48ecbbeff9841398efbe0fe3d8b107"
+    },
+    {
+      "id": "course-121",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Used to and be used to",
+      "prerequisite": null,
+      "revision": "1c35b5e1a5699b11befb3352867245d7c7063651ffb0f54cd87a14c0a127d451"
+    },
+    {
+      "id": "course-122",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Causative have and get",
+      "prerequisite": null,
+      "revision": "5d336037d16d250b783170e3766a2977391b5c7fa1c0dd73b20fd0aed1d20559"
+    },
+    {
+      "id": "course-123",
+      "skill": "Grammar",
+      "level": "C2",
+      "title": "Information structure and fronting",
+      "prerequisite": "course-057",
+      "revision": "d779c1e1c548a4e3b49aeca1bb0f18b7d35b9aed026ee0e2a372c689e62c7e13"
+    },
+    {
+      "id": "course-124",
+      "skill": "Vocabulary",
+      "level": "Pre-A1",
+      "title": "Numbers, colours and classroom words",
+      "prerequisite": null,
+      "revision": "fc1fa7e2a81d26798c6a9ede491dd9eed2ad54cfc35d8b32e2cbfe51537a175c"
+    },
+    {
+      "id": "course-125",
+      "skill": "Vocabulary",
+      "level": "B1",
+      "title": "Irregular verb families",
+      "prerequisite": null,
+      "revision": "7c201a6f7356c14752e8d51dce178321e6e1ca40fd71b1ef8d0cd696f8943943"
+    },
+    {
+      "id": "course-126",
+      "skill": "Vocabulary",
+      "level": "C2",
+      "title": "Polysemy and semantic nuance",
+      "prerequisite": null,
+      "revision": "1acdf79f28a939b5da794e6f56f6c0203a822a8df7682405cb955380b5cd12bd"
+    },
+    {
+      "id": "course-127",
+      "skill": "Pronunciation",
+      "level": "C1",
+      "title": "Intonation and pragmatic meaning",
+      "prerequisite": "course-109",
+      "revision": "668b7364604f73d71a936eab1fd1006eb451fd4a05fda29e3ef77fdad7b14430"
+    },
+    {
+      "id": "course-128",
+      "skill": "TOEFL",
+      "level": "B1",
+      "title": "ITP structure: find the sentence core",
+      "prerequisite": null,
+      "revision": "22b9f8c117c90e22e4d0990284ab3269c7031144b36520c330fe6e33e6ac9972"
+    },
+    {
+      "id": "course-129",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "ITP written expression: parallel and modifiers",
+      "prerequisite": "course-059",
+      "revision": "b7599b15396455c9ab94c8da8fac7973ab12ad78ef90fa05253acf40152da158"
+    },
+    {
+      "id": "course-130",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Academic reading: sentence simplification",
+      "prerequisite": null,
+      "revision": "cdb7d327653091ae6fe3ec85a91ec8e61c6cb0fa221d1dc7a337d51ea178f8cc"
+    },
+    {
+      "id": "course-131",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Academic discussion: respond and develop",
+      "prerequisite": null,
+      "revision": "1b511e02f09b63543c51de8687db91bbc1fc36bf5ac65c31b1a29dacba7b1d0c"
+    },
+    {
+      "id": "course-132",
+      "skill": "IELTS",
+      "level": "B1",
+      "title": "True False Not Given",
+      "prerequisite": null,
+      "revision": "1c159fcdd014e3d0b43e2a6c85fc158a5d8e7050dffb11be4fcd3f10042856e9"
+    },
+    {
+      "id": "course-133",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Matching headings",
+      "prerequisite": null,
+      "revision": "bae65861516373343cf65f7c38053596844c34bfeffde2aca2e1f0d8aadafb0e"
+    },
+    {
+      "id": "course-134",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Writing Task 1: trends and overview",
+      "prerequisite": null,
+      "revision": "5a15ec39d0c71ec47f10eb1ffe6902dadb6019b8841794a190708091f79a9254"
+    },
+    {
+      "id": "course-135",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Writing Task 2: address the question",
+      "prerequisite": "course-091",
+      "revision": "de55a51478aca5688d015c7fffbbee181767a440ced5e015ec5d1f68d2357be1"
+    },
+    {
+      "id": "course-136",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Speaking extended turns",
+      "prerequisite": "course-099",
+      "revision": "c4d011decbfd1bcd297853468159b14f2bfee9317c51504cec188350009cc1b7"
+    },
+    {
+      "id": "course-137",
+      "skill": "TOEIC",
+      "level": "B1",
+      "title": "Incomplete sentences: word form",
+      "prerequisite": "course-067",
+      "revision": "e5f541508ea1128a85b8169ab2e4d1666fe0c88da3c2dddb573b601042d0d3f0"
+    },
+    {
+      "id": "course-138",
+      "skill": "TOEIC",
+      "level": "B1",
+      "title": "Text completion: cohesion in messages",
+      "prerequisite": null,
+      "revision": "79a54bde8035c505cd39e9afa567010c487eb30e6f515e70c4e76818897ec974"
+    },
+    {
+      "id": "course-139",
+      "skill": "TOEIC",
+      "level": "B2",
+      "title": "Multiple-document comprehension",
+      "prerequisite": null,
+      "revision": "8359be2d65bc1515115ccd74758ad69bb76c89fd9978b4012ed9ceb228405c90"
+    },
+    {
+      "id": "course-140",
+      "skill": "TOEIC",
+      "level": "B1",
+      "title": "Workplace listening: requests and next actions",
+      "prerequisite": null,
+      "revision": "e3740bd49b3a0247271d8096b1990d02720e7bd8a40faff47c5be2416d5350fe"
+    },
+    {
+      "id": "course-141",
+      "skill": "Reading",
+      "level": "A2",
+      "title": "A community library changes its hours",
+      "prerequisite": null,
+      "revision": "9057013fb85f46c70ff859508300bbf9cd610e6c5d65a3cc2ae38437070e1d97"
+    },
+    {
+      "id": "course-142",
+      "skill": "Reading",
+      "level": "B1",
+      "title": "Repair rather than replace",
+      "prerequisite": null,
+      "revision": "1a3434f1e5e6bc4356315c29e20320388e84e86f3edc5a35fb6adba9c7f35018"
+    },
+    {
+      "id": "course-143",
+      "skill": "Reading",
+      "level": "B2",
+      "title": "When a workplace trial changes two things",
+      "prerequisite": null,
+      "revision": "665b0dd02f035c864ed3957674e3ac6afa840fc5b1df3fbad778fb0f21165a5b"
+    },
+    {
+      "id": "course-144",
+      "skill": "Reading",
+      "level": "C1",
+      "title": "The difference between access and use",
+      "prerequisite": null,
+      "revision": "47bb51a856bf33f37e5c1e94af1472c50f113676b695f534b8e99c649b0fcc70"
+    },
+    {
+      "id": "course-145",
+      "skill": "Reading",
+      "level": "C2",
+      "title": "What a quiet success can conceal",
+      "prerequisite": "course-078",
+      "revision": "06bb3181ecdb0b0e6e88227b79447fe60059ecb401dfcadcb30875ef01ac34cf"
+    },
+    {
+      "id": "course-146",
+      "skill": "Vocabulary",
+      "level": "Pre-A1",
+      "title": "Personal information",
+      "prerequisite": null,
+      "revision": "c979edb28f63678a02f0de22fc730791bdda1031df9cad24ccd4f5fda06c66b5"
+    },
+    {
+      "id": "course-147",
+      "skill": "Vocabulary",
+      "level": "A1",
+      "title": "Home and household activities",
+      "prerequisite": null,
+      "revision": "e5587c3a503d607ac274de89410186cc9f098cc1c639f455272d92d41aa55fa9"
+    },
+    {
+      "id": "course-148",
+      "skill": "Vocabulary",
+      "level": "A1",
+      "title": "Daily meals and quantities",
+      "prerequisite": null,
+      "revision": "cc9f48a918d03ce8126197bc38dd8653f2d4fa9506464559dfd49e9f1cfc9d00"
+    },
+    {
+      "id": "course-149",
+      "skill": "Vocabulary",
+      "level": "A2",
+      "title": "Transport and travel arrangements",
+      "prerequisite": null,
+      "revision": "2b407af75ab3d0b2ce42d477a24ce23738d6b170252c8ff9d727c2d9e839d294"
+    },
+    {
+      "id": "course-150",
+      "skill": "Vocabulary",
+      "level": "A2",
+      "title": "Health appointments and wellbeing",
+      "prerequisite": null,
+      "revision": "98686d090bd5ff9f8d47e395806e7f1958f918f99a7b743608a619c2438e0b24"
+    },
+    {
+      "id": "course-151",
+      "skill": "Vocabulary",
+      "level": "A2",
+      "title": "Shopping and customer service",
+      "prerequisite": null,
+      "revision": "897786cedc005d90f1252121ff98ef5c506f96f6053fed8e01c4d575e52a9d3a"
+    },
+    {
+      "id": "course-152",
+      "skill": "Vocabulary",
+      "level": "B1",
+      "title": "Work and responsibilities",
+      "prerequisite": null,
+      "revision": "daa6ad0387d7b5e8d488b8fe8a00850bba13de44a2c0f6446cc3e57b0f8a7c85"
+    },
+    {
+      "id": "course-153",
+      "skill": "Vocabulary",
+      "level": "B1",
+      "title": "Education and study skills",
+      "prerequisite": null,
+      "revision": "6a49c3932fd433e578fe9d174c33bdf2dfd7b5243ebf69b895687bbf950d76f2"
+    },
+    {
+      "id": "course-154",
+      "skill": "Vocabulary",
+      "level": "B1",
+      "title": "Phrasal verbs for daily situations",
+      "prerequisite": null,
+      "revision": "6be24e1030f4f6931f1a485c4ee48987c264180520b14831ffe78c8729b5bf26"
+    },
+    {
+      "id": "course-155",
+      "skill": "Vocabulary",
+      "level": "B2",
+      "title": "Academic research and evidence",
+      "prerequisite": null,
+      "revision": "72d70c80ab5327831b9779f25ea0a87786edec5726b39c16a0f5a54efcaf53b1"
+    },
+    {
+      "id": "course-156",
+      "skill": "Vocabulary",
+      "level": "B2",
+      "title": "Business documents and finance",
+      "prerequisite": null,
+      "revision": "bc7a69eb71429b28ca5c7890219f43046eb386a5570f0a2f04e75a17e72c148b"
+    },
+    {
+      "id": "course-157",
+      "skill": "Vocabulary",
+      "level": "B2",
+      "title": "Digital literacy and technology",
+      "prerequisite": null,
+      "revision": "64e4b592121bbc172483b92cea3a76abc0b5c94e05654a9792db1eb9810b9899"
+    },
+    {
+      "id": "course-158",
+      "skill": "Vocabulary",
+      "level": "C1",
+      "title": "Precision in argument and evaluation",
+      "prerequisite": null,
+      "revision": "cb6d3d412ef62a858cc0690117b056dc860d74d123b77f8b8d15050383bae559"
+    },
+    {
+      "id": "course-159",
+      "skill": "Vocabulary",
+      "level": "C1",
+      "title": "Idiomatic professional communication",
+      "prerequisite": null,
+      "revision": "06d1d150170524fe4d5da079372e2b07aebed4ecb7ee660670f2033c7fae86d4"
+    },
+    {
+      "id": "course-160",
+      "skill": "Vocabulary",
+      "level": "C2",
+      "title": "Semantic nuance: certainty and judgement",
+      "prerequisite": null,
+      "revision": "64e16a1efbd1ddfadd214acc65a11067a9bbd77c7d47f7059ea13d8a31399aed"
+    }
+  ]
+}

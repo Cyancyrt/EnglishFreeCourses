@@ -1,4 +1,18 @@
-# EnglishPro — Personal Learning Path v1.6.0
+# EnglishPro v2.0.0 — Curriculum Expansion
+
+160 new original draft learning units; 207 new objective checks; placement-linked course recommendations. Existing library and exam bank retained. [Scope and validation](COURSE_EXPANSION.md).
+
+### Course previews
+
+![Desktop course](docs/previews/course-grammar-desktop.png)
+
+| Mobile lesson | Vocabulary |
+|---|---|
+| ![Mobile lesson](docs/previews/course-grammar-mobile.png) | ![Vocabulary](docs/previews/course-vocabulary-mobile.png) |
+
+![Answer feedback](docs/previews/course-feedback.png)
+
+## Previous v1.6.0 features
 
 **An offline-first English study workspace for TOEFL, IELTS, and TOEIC.** Built with FastAPI, SQLite, and responsive HTML/CSS/JavaScript. This is the full local website, not a static demo or a reduced Android port.
 

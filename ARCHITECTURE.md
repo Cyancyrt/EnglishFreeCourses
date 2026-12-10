@@ -95,3 +95,7 @@ Schema v6 adds `mock_attempts` (id, user_id, mode, exam, profile, version, secti
 
 ## Phase 8 release additions
 `englishpro/security.py` bounds actual ASGI request chunks before routing; existing same-origin and header/CSRF checks retained. `governance.setup` refreshes views with two distinct effective reviewer labels and append-only SQL triggers. `englishpro/release_content.py` applies targeted correction once on unmodified seeds; previous revisions are preserved. Schema v6 unchanged. `backup_release.py` implements offline SQLite snapshot, source/media copy, checksum manifest validation and recovery into a new directory with session revocation. `scripts/release_audit.py` structurally audits release data; `scripts/release_http.py` checks real loopback transport. See RELEASE_GUIDE.md; deployment remains loopback local preview, no production certification.
+
+
+## v2.0.0 curriculum expansion
+See [COURSE_EXPANSION.md](COURSE_EXPANSION.md) for implemented scope, new module, validation and known gaps. New original draft course: 160 units; existing course retained.

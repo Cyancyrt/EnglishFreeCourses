@@ -16,3 +16,7 @@
 
 ## v1.4.0 local results
 174/174 Python tests; 52/52 offline Chromium flows; focused audio and Back tests passed. See PRONUNCIATION_UPGRADE.md.
+
+
+## v2.0.0 curriculum expansion
+See [COURSE_EXPANSION.md](COURSE_EXPANSION.md) for implemented scope, new module, validation and known gaps. New original draft course: 160 units; existing course retained.

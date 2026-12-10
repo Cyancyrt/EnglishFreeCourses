@@ -102,3 +102,7 @@ Cumulative update from Pronunciation 1.4.0; existing vocabulary, IPA, audio, les
 - Added a compact local website package with a README gallery of actual desktop and mobile UI screenshots.
 - Added setup_website.py: restores original data, builds pronunciation audio on Windows SAPI/eSpeak, verifies WordNet release hash and definition count, supports explicit local-index preview, and retains an already verified full dictionary.
 - The existing v1.5.0 UI, backend and learning-source archive are unchanged.
+
+
+## v2.0.0 curriculum expansion
+See [COURSE_EXPANSION.md](COURSE_EXPANSION.md) for implemented scope, new module, validation and known gaps. New original draft course: 160 units; existing course retained.

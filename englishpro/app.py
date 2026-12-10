@@ -39,7 +39,7 @@ def create_app(content_db=ROOT/'output/content.sqlite',app_db=ROOT/'runtime/app.
     content_db=Path(content_db);app_db=Path(app_db);migrate(app_db)
     with connect(content_db) as db: governance.setup(db)
     catalog=Catalog(content_db,mode)
-    app=FastAPI(title='EnglishPro',version='1.6.0',docs_url=None,redoc_url=None,openapi_url=None)
+    app=FastAPI(title='EnglishPro',version='2.0.0',docs_url=None,redoc_url=None,openapi_url=None)
     app.add_middleware(TrustedHostMiddleware,allowed_hosts=allowed_hosts or ['localhost','127.0.0.1','testserver'])
     web=ROOT/'englishpro/web';app.mount('/assets',StaticFiles(directory=web/'assets'),name='assets')
     app.add_middleware(BoundedBodyMiddleware)
@@ -76,7 +76,7 @@ def create_app(content_db=ROOT/'output/content.sqlite',app_db=ROOT/'runtime/app.
     @app.get('/')
     def home():return FileResponse(web/'index.html')
     @app.get('/api/config')
-    def config():return {'version':'1.6.0','mode':mode,'registration_open':mode=='preview' or catalog.counts()['total']>0,'official_exam':False}
+    def config():return {'version':'2.0.0','mode':mode,'registration_open':mode=='preview' or catalog.counts()['total']>0,'official_exam':False}
     @app.get('/api/health')
     def health():
         with connect(content_db,True) as c,connect(app_db) as a:c.execute('SELECT 1 FROM draft_items LIMIT 1').fetchone();a.execute('SELECT 1 FROM users LIMIT 1').fetchone()
@@ -275,4 +275,6 @@ def create_app(content_db=ROOT/'output/content.sqlite',app_db=ROOT/'runtime/app.
     mount_intelligence(app,auth,catalog,content_db,app_db,mode)
     from .placement import mount as mount_placement
     mount_placement(app,auth,catalog,content_db,app_db,mode)
+    from .course import mount as mount_course
+    mount_course(app,auth,app_db,mode)
     return app
