@@ -1,27 +1,44 @@
 {
-  "units": 160,
-  "questions": 207,
+  "units": 296,
+  "questions": 365,
   "by_skill": {
-    "Grammar": 66,
-    "Vocabulary": 29,
-    "Reading": 13,
-    "Listening": 7,
-    "Writing": 9,
-    "Speaking": 8,
+    "Grammar": 166,
+    "Vocabulary": 32,
+    "Reading": 15,
+    "Listening": 9,
+    "Writing": 12,
+    "Speaking": 10,
     "Pronunciation": 8,
     "Functional English": 7,
-    "TOEFL": 4,
-    "IELTS": 5,
-    "TOEIC": 4
+    "TOEFL": 16,
+    "IELTS": 14,
+    "TOEIC": 4,
+    "Scholarship": 3
   },
   "by_level": {
-    "Pre-A1": 6,
-    "A1": 25,
-    "A2": 25,
-    "B1": 40,
-    "B2": 42,
-    "C1": 17,
-    "C2": 5
+    "Pre-A1": 8,
+    "A1": 35,
+    "A2": 45,
+    "B1": 67,
+    "B2": 107,
+    "C1": 26,
+    "C2": 8
+  },
+  "grammar_by_chapter": {
+    "Foundations and syntax": 10,
+    "Pronouns and reference": 11,
+    "Nouns and word formation": 8,
+    "Articles and determiners": 13,
+    "Agreement, negation and questions": 13,
+    "Tense and aspect": 18,
+    "Adjectives and adverbs": 10,
+    "Prepositions and discourse": 9,
+    "Future and modality": 15,
+    "Conditionals and information structure": 15,
+    "Nonfinite forms and voice": 10,
+    "Clauses and sentence combining": 14,
+    "Verb patterns and complements": 11,
+    "Mechanics, register and editing": 9
   },
   "units_inventory": [
     {
@@ -30,7 +47,8 @@
       "level": "Pre-A1",
       "title": "Be: am, is, are",
       "prerequisite": null,
-      "revision": "244843c68d94da6a0e42b5896542583d77bbb3e6a0df3402598088ced2d4d881"
+      "revision": "244843c68d94da6a0e42b5896542583d77bbb3e6a0df3402598088ced2d4d881",
+      "chapter": "Foundations and syntax"
     },
     {
       "id": "course-002",
@@ -38,7 +56,8 @@
       "level": "A1",
       "title": "Subject and object pronouns",
       "prerequisite": null,
-      "revision": "1001ff468a9d8377eb8098e94fdd2113823ee2472beaa2ad0fa1b108e0536849"
+      "revision": "1001ff468a9d8377eb8098e94fdd2113823ee2472beaa2ad0fa1b108e0536849",
+      "chapter": "Pronouns and reference"
     },
     {
       "id": "course-003",
@@ -46,7 +65,8 @@
       "level": "A1",
       "title": "Possessive adjectives and pronouns",
       "prerequisite": null,
-      "revision": "771521bbf8f8a571e82ea549100404ee1a8ba2ce422b3181f6f4d9a9a311af43"
+      "revision": "771521bbf8f8a571e82ea549100404ee1a8ba2ce422b3181f6f4d9a9a311af43",
+      "chapter": "Pronouns and reference"
     },
     {
       "id": "course-004",
@@ -54,7 +74,8 @@
       "level": "A1",
       "title": "Plural nouns and irregular plurals",
       "prerequisite": null,
-      "revision": "687f5000e6b990a2c0add93ad84cdf80d5ea0d23bc76a880e4d21e4ba13ebd4c"
+      "revision": "687f5000e6b990a2c0add93ad84cdf80d5ea0d23bc76a880e4d21e4ba13ebd4c",
+      "chapter": "Nouns and word formation"
     },
     {
       "id": "course-005",
@@ -62,7 +83,8 @@
       "level": "A1",
       "title": "This, that, these, those",
       "prerequisite": null,
-      "revision": "1767ba6021c97a2ab6c6b9111e6d3e9f88c286d096912577866da76674540b27"
+      "revision": "1767ba6021c97a2ab6c6b9111e6d3e9f88c286d096912577866da76674540b27",
+      "chapter": "Articles and determiners"
     },
     {
       "id": "course-006",
@@ -70,7 +92,8 @@
       "level": "A1",
       "title": "There is and there are",
       "prerequisite": null,
-      "revision": "bd73f85a4592442c707c3206acff57afec1fbd540ce5291c593ee2bf5f6f5d26"
+      "revision": "bd73f85a4592442c707c3206acff57afec1fbd540ce5291c593ee2bf5f6f5d26",
+      "chapter": "Pronouns and reference"
     },
     {
       "id": "course-007",
@@ -78,7 +101,8 @@
       "level": "A1",
       "title": "Present simple: routines",
       "prerequisite": null,
-      "revision": "a52925f3ce96d66c29a596b7aef528135573c5e0148a0917222de03c3e06dd93"
+      "revision": "a52925f3ce96d66c29a596b7aef528135573c5e0148a0917222de03c3e06dd93",
+      "chapter": "Agreement, negation and questions"
     },
     {
       "id": "course-008",
@@ -86,7 +110,8 @@
       "level": "A1",
       "title": "Present simple: negatives and questions",
       "prerequisite": "course-007",
-      "revision": "c24ebd488e3e8c72378071e05d512bbcf8e99a4a083aee8199d889409bb6188e"
+      "revision": "c24ebd488e3e8c72378071e05d512bbcf8e99a4a083aee8199d889409bb6188e",
+      "chapter": "Agreement, negation and questions"
     },
     {
       "id": "course-009",
@@ -94,7 +119,8 @@
       "level": "A1",
       "title": "Present continuous",
       "prerequisite": "course-001",
-      "revision": "1ae119817bf0c0ff16eedc0e7b7cf7981d6ef050324f2f7f9c1f49c58b96081f"
+      "revision": "1ae119817bf0c0ff16eedc0e7b7cf7981d6ef050324f2f7f9c1f49c58b96081f",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-010",
@@ -102,7 +128,8 @@
       "level": "A1",
       "title": "Adverbs of frequency",
       "prerequisite": null,
-      "revision": "e16f105ac925a095307a7176b04b9b010aaf507e606b07c548e7bbf7f2fb1d25"
+      "revision": "e16f105ac925a095307a7176b04b9b010aaf507e606b07c548e7bbf7f2fb1d25",
+      "chapter": "Adjectives and adverbs"
     },
     {
       "id": "course-011",
@@ -110,7 +137,8 @@
       "level": "A1",
       "title": "Countable and uncountable nouns",
       "prerequisite": null,
-      "revision": "2085fe80c7c35e4095ba0dc32d7837b742d3766f3c25a5fb8a9b97638d419924"
+      "revision": "2085fe80c7c35e4095ba0dc32d7837b742d3766f3c25a5fb8a9b97638d419924",
+      "chapter": "Articles and determiners"
     },
     {
       "id": "course-012",
@@ -118,7 +146,8 @@
       "level": "A1",
       "title": "Articles: a, an, the",
       "prerequisite": null,
-      "revision": "90ed8b2dcc1730e1b77f6351a7006ba63ac62136a6edc26d9119c64f489255bf"
+      "revision": "90ed8b2dcc1730e1b77f6351a7006ba63ac62136a6edc26d9119c64f489255bf",
+      "chapter": "Articles and determiners"
     },
     {
       "id": "course-013",
@@ -126,7 +155,8 @@
       "level": "A1",
       "title": "Some, any, no",
       "prerequisite": null,
-      "revision": "1eed8d8a3e6532c569d5649dcf519ed3b3ba913c58d27b79bf8cd9a104824759"
+      "revision": "1eed8d8a3e6532c569d5649dcf519ed3b3ba913c58d27b79bf8cd9a104824759",
+      "chapter": "Articles and determiners"
     },
     {
       "id": "course-014",
@@ -134,7 +164,8 @@
       "level": "A2",
       "title": "Much, many, a lot of",
       "prerequisite": null,
-      "revision": "26d7e942d729322dff34900d70949f8503f36a7b6c626c860fc2af621683117e"
+      "revision": "26d7e942d729322dff34900d70949f8503f36a7b6c626c860fc2af621683117e",
+      "chapter": "Articles and determiners"
     },
     {
       "id": "course-015",
@@ -142,7 +173,8 @@
       "level": "A2",
       "title": "Few and little",
       "prerequisite": null,
-      "revision": "8a76b55ac2b81bd97354721f6000f6702bc86df693680291fc58116a503c393e"
+      "revision": "8a76b55ac2b81bd97354721f6000f6702bc86df693680291fc58116a503c393e",
+      "chapter": "Articles and determiners"
     },
     {
       "id": "course-016",
@@ -150,7 +182,8 @@
       "level": "A1",
       "title": "Prepositions of time",
       "prerequisite": null,
-      "revision": "06e64a2358e35e152b442e2640a9f451ad59ad1b188725e9595d2189c3730a4a"
+      "revision": "06e64a2358e35e152b442e2640a9f451ad59ad1b188725e9595d2189c3730a4a",
+      "chapter": "Prepositions and discourse"
     },
     {
       "id": "course-017",
@@ -158,7 +191,8 @@
       "level": "A1",
       "title": "Prepositions of place",
       "prerequisite": null,
-      "revision": "b8f99e308616a67234b8bc2dbab3f5fefb614a5089bbfe8d106c50ea39237561"
+      "revision": "b8f99e308616a67234b8bc2dbab3f5fefb614a5089bbfe8d106c50ea39237561",
+      "chapter": "Prepositions and discourse"
     },
     {
       "id": "course-018",
@@ -166,7 +200,8 @@
       "level": "A1",
       "title": "Imperatives and instructions",
       "prerequisite": null,
-      "revision": "756009f03b435ba44c17b2f6fa858dad560426cd69b116db149f626be06067f9"
+      "revision": "756009f03b435ba44c17b2f6fa858dad560426cd69b116db149f626be06067f9",
+      "chapter": "Agreement, negation and questions"
     },
     {
       "id": "course-019",
@@ -174,7 +209,8 @@
       "level": "A2",
       "title": "Past simple: regular verbs",
       "prerequisite": null,
-      "revision": "b117e0cc1e2a59ebec08b9ed8b7b25d9563c02d03b9d9ec949bece682056d6e5"
+      "revision": "b117e0cc1e2a59ebec08b9ed8b7b25d9563c02d03b9d9ec949bece682056d6e5",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-020",
@@ -182,7 +218,8 @@
       "level": "A2",
       "title": "Past simple: irregular verbs",
       "prerequisite": "course-019",
-      "revision": "4e2f37022bf455494efaee4b14859c27197e5ea7bae09d2fb01327a20fd571eb"
+      "revision": "4e2f37022bf455494efaee4b14859c27197e5ea7bae09d2fb01327a20fd571eb",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-021",
@@ -190,7 +227,8 @@
       "level": "A2",
       "title": "Past continuous",
       "prerequisite": "course-019",
-      "revision": "34a8290803de8988204df223d7ec30113fdce1fd1c54bf320360f075625321f9"
+      "revision": "34a8290803de8988204df223d7ec30113fdce1fd1c54bf320360f075625321f9",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-022",
@@ -198,7 +236,8 @@
       "level": "A2",
       "title": "Will and going to",
       "prerequisite": null,
-      "revision": "a7b4dcff26d302031c43758c9c8734c24d8bb185673de415f50142fa080ba2ec"
+      "revision": "a7b4dcff26d302031c43758c9c8734c24d8bb185673de415f50142fa080ba2ec",
+      "chapter": "Future and modality"
     },
     {
       "id": "course-023",
@@ -206,7 +245,8 @@
       "level": "A2",
       "title": "Present continuous for arrangements",
       "prerequisite": "course-009",
-      "revision": "de4a20d21bb18b8b693d714fc39d7ce0c66d5b13407a9fdaf7a0deecf36f608e"
+      "revision": "de4a20d21bb18b8b693d714fc39d7ce0c66d5b13407a9fdaf7a0deecf36f608e",
+      "chapter": "Future and modality"
     },
     {
       "id": "course-024",
@@ -214,7 +254,8 @@
       "level": "B1",
       "title": "Present perfect: experience",
       "prerequisite": "course-020",
-      "revision": "f1df325aa2daf90a07930007267065b73cee0fb38ef633390c7810b423c3780b"
+      "revision": "f1df325aa2daf90a07930007267065b73cee0fb38ef633390c7810b423c3780b",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-025",
@@ -222,7 +263,8 @@
       "level": "B1",
       "title": "Since and for",
       "prerequisite": "course-024",
-      "revision": "f11e08607e7c5a3908867db262edb8eb96be5a9ef970108867f14626ce27d1e3"
+      "revision": "f11e08607e7c5a3908867db262edb8eb96be5a9ef970108867f14626ce27d1e3",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-026",
@@ -230,7 +272,8 @@
       "level": "B1",
       "title": "Present perfect continuous",
       "prerequisite": "course-024",
-      "revision": "ef66744b083c001b5c128229e3f9724916e5c4176b069f3c7d0909bd60bf3ccf"
+      "revision": "ef66744b083c001b5c128229e3f9724916e5c4176b069f3c7d0909bd60bf3ccf",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-027",
@@ -238,7 +281,8 @@
       "level": "B1",
       "title": "Past perfect",
       "prerequisite": "course-020",
-      "revision": "dd71361824d39f5b014cf2442fa82fd6be0bf787d85ba2bbaffa9c2eb2f82cc5"
+      "revision": "dd71361824d39f5b014cf2442fa82fd6be0bf787d85ba2bbaffa9c2eb2f82cc5",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-028",
@@ -246,7 +290,8 @@
       "level": "B2",
       "title": "Past perfect continuous",
       "prerequisite": "course-027",
-      "revision": "977a798a1d2a6f5556560fd49ab75a12c359d4af84fed099d85eead90b3e1e45"
+      "revision": "977a798a1d2a6f5556560fd49ab75a12c359d4af84fed099d85eead90b3e1e45",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-029",
@@ -254,7 +299,8 @@
       "level": "B2",
       "title": "Future perfect and future continuous",
       "prerequisite": "course-022",
-      "revision": "594b9f82cec43f4be7093ab6d4eff45f48b970fe5ad94080dce993c84bbf3f64"
+      "revision": "594b9f82cec43f4be7093ab6d4eff45f48b970fe5ad94080dce993c84bbf3f64",
+      "chapter": "Future and modality"
     },
     {
       "id": "course-030",
@@ -262,7 +308,8 @@
       "level": "A2",
       "title": "Can, could, be able to",
       "prerequisite": null,
-      "revision": "66320feed94330fab4257cefd2f8f1c292742c65c3ee73c00c3da0b203c8e3e7"
+      "revision": "66320feed94330fab4257cefd2f8f1c292742c65c3ee73c00c3da0b203c8e3e7",
+      "chapter": "Future and modality"
     },
     {
       "id": "course-031",
@@ -270,7 +317,8 @@
       "level": "A2",
       "title": "Must, have to and don't have to",
       "prerequisite": null,
-      "revision": "7c64c92876d898f30eb6232fb37461333d21c1c5045989b2c000fd4f1f7fb092"
+      "revision": "7c64c92876d898f30eb6232fb37461333d21c1c5045989b2c000fd4f1f7fb092",
+      "chapter": "Future and modality"
     },
     {
       "id": "course-032",
@@ -278,7 +326,8 @@
       "level": "B1",
       "title": "Should, ought to, had better",
       "prerequisite": null,
-      "revision": "bd3440af9d26f09ff815bf2732d0d725fc0b97128a7293bf892a77faaaed2cd0"
+      "revision": "bd3440af9d26f09ff815bf2732d0d725fc0b97128a7293bf892a77faaaed2cd0",
+      "chapter": "Future and modality"
     },
     {
       "id": "course-033",
@@ -286,7 +335,8 @@
       "level": "B1",
       "title": "Modal deduction",
       "prerequisite": "course-030",
-      "revision": "8ac4bf183f0baeba92dd9350876ad86bfde6a0c9937ec3b0c03cf28ac1698f73"
+      "revision": "8ac4bf183f0baeba92dd9350876ad86bfde6a0c9937ec3b0c03cf28ac1698f73",
+      "chapter": "Future and modality"
     },
     {
       "id": "course-034",
@@ -294,7 +344,8 @@
       "level": "B2",
       "title": "Past modal deduction",
       "prerequisite": "course-033",
-      "revision": "0002296c77ebe468d535921c56cb9ae3ef7d25ba824ed08f6bf73c7691bed088"
+      "revision": "0002296c77ebe468d535921c56cb9ae3ef7d25ba824ed08f6bf73c7691bed088",
+      "chapter": "Future and modality"
     },
     {
       "id": "course-035",
@@ -302,7 +353,8 @@
       "level": "A2",
       "title": "Comparatives and superlatives",
       "prerequisite": null,
-      "revision": "e2ccbcb12dafd1332f70f2fbaa1bac6d7fc361088f13cbf55cb1f82c19394998"
+      "revision": "e2ccbcb12dafd1332f70f2fbaa1bac6d7fc361088f13cbf55cb1f82c19394998",
+      "chapter": "Adjectives and adverbs"
     },
     {
       "id": "course-036",
@@ -310,7 +362,8 @@
       "level": "B1",
       "title": "As ... as and comparative modifiers",
       "prerequisite": "course-035",
-      "revision": "4097443a7a32518537dd49d670cf52c79b7f1b3ac3706cd518c757717a38abda"
+      "revision": "4097443a7a32518537dd49d670cf52c79b7f1b3ac3706cd518c757717a38abda",
+      "chapter": "Adjectives and adverbs"
     },
     {
       "id": "course-037",
@@ -318,7 +371,8 @@
       "level": "B1",
       "title": "Zero and first conditionals",
       "prerequisite": null,
-      "revision": "ecb01cb4d55c1e87e38c5d757c1e8217b59adc7674570fc6efc67858daa19a7c"
+      "revision": "ecb01cb4d55c1e87e38c5d757c1e8217b59adc7674570fc6efc67858daa19a7c",
+      "chapter": "Conditionals and information structure"
     },
     {
       "id": "course-038",
@@ -326,7 +380,8 @@
       "level": "B1",
       "title": "Second conditional",
       "prerequisite": "course-037",
-      "revision": "d8e5391caf6920d9fad66228e3b2d89436de80b98919bb3b0e6bee24b1663b01"
+      "revision": "d8e5391caf6920d9fad66228e3b2d89436de80b98919bb3b0e6bee24b1663b01",
+      "chapter": "Conditionals and information structure"
     },
     {
       "id": "course-039",
@@ -334,7 +389,8 @@
       "level": "B2",
       "title": "Third conditional",
       "prerequisite": "course-038",
-      "revision": "e22fa21f541fa72787f7f6195190018943f8140821ebf016da01b9585fbb63ad"
+      "revision": "e22fa21f541fa72787f7f6195190018943f8140821ebf016da01b9585fbb63ad",
+      "chapter": "Conditionals and information structure"
     },
     {
       "id": "course-040",
@@ -342,7 +398,8 @@
       "level": "C1",
       "title": "Mixed and inverted conditionals",
       "prerequisite": "course-039",
-      "revision": "043090e22f798f31b870ba6ab7980a0151098486190a1e0c9be381dcd0031ff3"
+      "revision": "043090e22f798f31b870ba6ab7980a0151098486190a1e0c9be381dcd0031ff3",
+      "chapter": "Conditionals and information structure"
     },
     {
       "id": "course-041",
@@ -350,7 +407,8 @@
       "level": "B1",
       "title": "Passive voice: present and past",
       "prerequisite": null,
-      "revision": "82faadc257b29fbcd748b41a1bd38427f1d12a857166b0f4ff8b03c0b67b4521"
+      "revision": "82faadc257b29fbcd748b41a1bd38427f1d12a857166b0f4ff8b03c0b67b4521",
+      "chapter": "Nonfinite forms and voice"
     },
     {
       "id": "course-042",
@@ -358,7 +416,8 @@
       "level": "B2",
       "title": "Passive with modals and perfect tenses",
       "prerequisite": "course-041",
-      "revision": "f880019208d8b7a55c93fb599991197d999ea4ac4a3703e216e1412704e9bc95"
+      "revision": "f880019208d8b7a55c93fb599991197d999ea4ac4a3703e216e1412704e9bc95",
+      "chapter": "Nonfinite forms and voice"
     },
     {
       "id": "course-043",
@@ -366,7 +425,8 @@
       "level": "B1",
       "title": "Defining relative clauses",
       "prerequisite": null,
-      "revision": "7ead1179e593204ce642ad10e82612868e4c183fcabde490f123b3e999bafca7"
+      "revision": "7ead1179e593204ce642ad10e82612868e4c183fcabde490f123b3e999bafca7",
+      "chapter": "Clauses and sentence combining"
     },
     {
       "id": "course-044",
@@ -374,7 +434,8 @@
       "level": "B2",
       "title": "Non-defining relative clauses",
       "prerequisite": "course-043",
-      "revision": "09f86f9373a219bf69e37dcfb0b3bd89c48bf5acd855c2319f494444d6defabf"
+      "revision": "09f86f9373a219bf69e37dcfb0b3bd89c48bf5acd855c2319f494444d6defabf",
+      "chapter": "Clauses and sentence combining"
     },
     {
       "id": "course-045",
@@ -382,7 +443,8 @@
       "level": "B1",
       "title": "Gerunds after verbs and prepositions",
       "prerequisite": null,
-      "revision": "b1ae896dd71b66c2e655b50ae061a839e02980d4f06aefe4b7204fd1e2f2e8be"
+      "revision": "b1ae896dd71b66c2e655b50ae061a839e02980d4f06aefe4b7204fd1e2f2e8be",
+      "chapter": "Verb patterns and complements"
     },
     {
       "id": "course-046",
@@ -390,7 +452,8 @@
       "level": "B1",
       "title": "Infinitives of purpose and intention",
       "prerequisite": null,
-      "revision": "aab877d6a8225775d70975d98f67f5c51c944b59d3c48f632513f780500e2298"
+      "revision": "aab877d6a8225775d70975d98f67f5c51c944b59d3c48f632513f780500e2298",
+      "chapter": "Verb patterns and complements"
     },
     {
       "id": "course-047",
@@ -398,7 +461,8 @@
       "level": "B2",
       "title": "Gerund or infinitive: meaning changes",
       "prerequisite": "course-045",
-      "revision": "fdf915104cda994d9199e46d1dbbf417aebdccf0d49ea3574e24934467ddfcba"
+      "revision": "fdf915104cda994d9199e46d1dbbf417aebdccf0d49ea3574e24934467ddfcba",
+      "chapter": "Verb patterns and complements"
     },
     {
       "id": "course-048",
@@ -406,7 +470,8 @@
       "level": "B1",
       "title": "Reported speech: statements",
       "prerequisite": null,
-      "revision": "c5538d973f92428780cc446c897f82869c7551bc14bf1dfaaeca42076c0c28a6"
+      "revision": "c5538d973f92428780cc446c897f82869c7551bc14bf1dfaaeca42076c0c28a6",
+      "chapter": "Clauses and sentence combining"
     },
     {
       "id": "course-049",
@@ -414,7 +479,8 @@
       "level": "B2",
       "title": "Reported questions and requests",
       "prerequisite": "course-048",
-      "revision": "c269d537dbd82f7e5ebf5125921ac22f26cee770fd1106025767e2cfbb4461eb"
+      "revision": "c269d537dbd82f7e5ebf5125921ac22f26cee770fd1106025767e2cfbb4461eb",
+      "chapter": "Clauses and sentence combining"
     },
     {
       "id": "course-050",
@@ -422,7 +488,8 @@
       "level": "B1",
       "title": "Question tags",
       "prerequisite": null,
-      "revision": "7ffcd9286e09e7f2df06e663a40c0f2add57bbfe30915bcbce1c30ce3d188dc5"
+      "revision": "7ffcd9286e09e7f2df06e663a40c0f2add57bbfe30915bcbce1c30ce3d188dc5",
+      "chapter": "Agreement, negation and questions"
     },
     {
       "id": "course-051",
@@ -430,7 +497,8 @@
       "level": "B2",
       "title": "Indirect questions",
       "prerequisite": "course-119",
-      "revision": "8be9ef9b7bb278718ad73970be0bdf1b05f2ac1c47f2ad67d55ea944b185c30f"
+      "revision": "8be9ef9b7bb278718ad73970be0bdf1b05f2ac1c47f2ad67d55ea944b185c30f",
+      "chapter": "Agreement, negation and questions"
     },
     {
       "id": "course-052",
@@ -438,7 +506,8 @@
       "level": "B2",
       "title": "Noun clauses",
       "prerequisite": "course-118",
-      "revision": "9ae927661f774c2b7c459a13dc7ce11d873e527183bb873dad9345dfcf6489cf"
+      "revision": "9ae927661f774c2b7c459a13dc7ce11d873e527183bb873dad9345dfcf6489cf",
+      "chapter": "Clauses and sentence combining"
     },
     {
       "id": "course-053",
@@ -446,7 +515,8 @@
       "level": "B2",
       "title": "Concession and contrast clauses",
       "prerequisite": null,
-      "revision": "c1a3d093c9b8989154b6b7333d46e33bc8520e88e8b7fc284d1674b8c426a084"
+      "revision": "c1a3d093c9b8989154b6b7333d46e33bc8520e88e8b7fc284d1674b8c426a084",
+      "chapter": "Clauses and sentence combining"
     },
     {
       "id": "course-054",
@@ -454,7 +524,8 @@
       "level": "B2",
       "title": "Participle clauses",
       "prerequisite": null,
-      "revision": "5bfffa90a1ca3a444fc86486b4f05e543166ee8d839da1b582e4cd43deb950cb"
+      "revision": "5bfffa90a1ca3a444fc86486b4f05e543166ee8d839da1b582e4cd43deb950cb",
+      "chapter": "Nonfinite forms and voice"
     },
     {
       "id": "course-055",
@@ -462,7 +533,8 @@
       "level": "C1",
       "title": "Inversion after negative adverbials",
       "prerequisite": "course-027",
-      "revision": "aaf4f998480bb0eb41620a43099ac6e23bf5f83980c0c6bdda2e72b46dbd1f5a"
+      "revision": "aaf4f998480bb0eb41620a43099ac6e23bf5f83980c0c6bdda2e72b46dbd1f5a",
+      "chapter": "Conditionals and information structure"
     },
     {
       "id": "course-056",
@@ -470,7 +542,8 @@
       "level": "C1",
       "title": "Subjunctive and formal recommendations",
       "prerequisite": null,
-      "revision": "de38c1ef772ce680fae7f7c1b3a44dc2bb9b8d45fe91057b12c43bc05088925e"
+      "revision": "de38c1ef772ce680fae7f7c1b3a44dc2bb9b8d45fe91057b12c43bc05088925e",
+      "chapter": "Conditionals and information structure"
     },
     {
       "id": "course-057",
@@ -478,7 +551,8 @@
       "level": "C1",
       "title": "Cleft sentences and information focus",
       "prerequisite": null,
-      "revision": "ceec4931f95773de672d9801234650f84607959a853f0c368e1481306a059bd9"
+      "revision": "ceec4931f95773de672d9801234650f84607959a853f0c368e1481306a059bd9",
+      "chapter": "Conditionals and information structure"
     },
     {
       "id": "course-058",
@@ -486,7 +560,8 @@
       "level": "C1",
       "title": "Ellipsis and substitution",
       "prerequisite": null,
-      "revision": "438094a458e941ea9135a163d50968e0bf825a0a1317b8ad365dcc0512396734"
+      "revision": "438094a458e941ea9135a163d50968e0bf825a0a1317b8ad365dcc0512396734",
+      "chapter": "Prepositions and discourse"
     },
     {
       "id": "course-059",
@@ -494,7 +569,8 @@
       "level": "B2",
       "title": "Parallel structure",
       "prerequisite": null,
-      "revision": "859d06b71f1e5102131f3cdeedbf36b604bea48595f31a9d6902a35b9a5759b7"
+      "revision": "859d06b71f1e5102131f3cdeedbf36b604bea48595f31a9d6902a35b9a5759b7",
+      "chapter": "Mechanics, register and editing"
     },
     {
       "id": "course-060",
@@ -502,7 +578,8 @@
       "level": "B2",
       "title": "Punctuation and sentence boundaries",
       "prerequisite": null,
-      "revision": "8449b4d0f894168e6c4cc334cd751722323da4a62ae3476fbe1503572c58ba04"
+      "revision": "8449b4d0f894168e6c4cc334cd751722323da4a62ae3476fbe1503572c58ba04",
+      "chapter": "Mechanics, register and editing"
     },
     {
       "id": "course-061",
@@ -510,7 +587,8 @@
       "level": "A1",
       "title": "Everyday routines and time",
       "prerequisite": null,
-      "revision": "a154c00d5aeddeaeb0c389fb948beab374b1b662deee1e02b5a6a124f5f6cb28"
+      "revision": "a154c00d5aeddeaeb0c389fb948beab374b1b662deee1e02b5a6a124f5f6cb28",
+      "chapter": null
     },
     {
       "id": "course-062",
@@ -518,7 +596,8 @@
       "level": "A2",
       "title": "Food and shopping",
       "prerequisite": null,
-      "revision": "bd4cb8c7ee4d4111a32a3000fced48db4324cd2d2aa012dd34470e98cba16a66"
+      "revision": "bd4cb8c7ee4d4111a32a3000fced48db4324cd2d2aa012dd34470e98cba16a66",
+      "chapter": null
     },
     {
       "id": "course-063",
@@ -526,7 +605,8 @@
       "level": "A2",
       "title": "Travel and transport",
       "prerequisite": null,
-      "revision": "8c16e6777cdd564931605a530eca01195fc719d9cb8e79c3f07f4c3b6f752b77"
+      "revision": "8c16e6777cdd564931605a530eca01195fc719d9cb8e79c3f07f4c3b6f752b77",
+      "chapter": null
     },
     {
       "id": "course-064",
@@ -534,7 +614,8 @@
       "level": "B1",
       "title": "Phrasal verbs: separable and inseparable",
       "prerequisite": null,
-      "revision": "6e46b8d1d4a1bf0e23763d017ea5e979ae408e74ed635c818506b09159c5e08c"
+      "revision": "6e46b8d1d4a1bf0e23763d017ea5e979ae408e74ed635c818506b09159c5e08c",
+      "chapter": null
     },
     {
       "id": "course-065",
@@ -542,7 +623,8 @@
       "level": "B1",
       "title": "Collocations: make, do, take",
       "prerequisite": null,
-      "revision": "5cba3e743ce9baf373852dc25bb17362b18f8f2dc1084b33e99546f60bfb95a1"
+      "revision": "5cba3e743ce9baf373852dc25bb17362b18f8f2dc1084b33e99546f60bfb95a1",
+      "chapter": null
     },
     {
       "id": "course-066",
@@ -550,7 +632,8 @@
       "level": "B1",
       "title": "Prefixes and suffixes",
       "prerequisite": null,
-      "revision": "a17bf2330783cf09aa28327e261278bd3f8d0ec916be1b0a78387ef93df9cde5"
+      "revision": "a17bf2330783cf09aa28327e261278bd3f8d0ec916be1b0a78387ef93df9cde5",
+      "chapter": null
     },
     {
       "id": "course-067",
@@ -558,7 +641,8 @@
       "level": "B2",
       "title": "Academic word families",
       "prerequisite": "course-066",
-      "revision": "187f65948145c04efd79bc25df985baec3421f2498b39c5c3fca63327a2fe77e"
+      "revision": "187f65948145c04efd79bc25df985baec3421f2498b39c5c3fca63327a2fe77e",
+      "chapter": null
     },
     {
       "id": "course-068",
@@ -566,7 +650,8 @@
       "level": "B2",
       "title": "Confusing words: affect and effect",
       "prerequisite": null,
-      "revision": "7bb67dd8343e0036355def8bbb9bbb5d429411452041f558987bdfea4ab0a814"
+      "revision": "7bb67dd8343e0036355def8bbb9bbb5d429411452041f558987bdfea4ab0a814",
+      "chapter": null
     },
     {
       "id": "course-069",
@@ -574,7 +659,8 @@
       "level": "B2",
       "title": "Register and tone",
       "prerequisite": null,
-      "revision": "eb7a5eaa33a6edbeb6b27f4e8d16c262ca2050e9ab2b89a2d5ad0f96149d25a1"
+      "revision": "eb7a5eaa33a6edbeb6b27f4e8d16c262ca2050e9ab2b89a2d5ad0f96149d25a1",
+      "chapter": null
     },
     {
       "id": "course-070",
@@ -582,7 +668,8 @@
       "level": "C1",
       "title": "Hedging and precision",
       "prerequisite": null,
-      "revision": "4ae90e0c0ca5c409281bf81b8da1df7c8e896a1cd059a66a828c8f0ac0c8a219"
+      "revision": "4ae90e0c0ca5c409281bf81b8da1df7c8e896a1cd059a66a828c8f0ac0c8a219",
+      "chapter": null
     },
     {
       "id": "course-071",
@@ -590,7 +677,8 @@
       "level": "C1",
       "title": "Idioms and literal meaning",
       "prerequisite": null,
-      "revision": "9a6d7d26290f97c6c12a41441cbe77ecc55048eb4466e402333aac043e907cee"
+      "revision": "9a6d7d26290f97c6c12a41441cbe77ecc55048eb4466e402333aac043e907cee",
+      "chapter": null
     },
     {
       "id": "course-072",
@@ -598,7 +686,8 @@
       "level": "A1",
       "title": "Reading notices and signs",
       "prerequisite": null,
-      "revision": "833bca84cf4ad8253857f16a5487956aa1357aaa62917b5ffc29e4ca61157d10"
+      "revision": "833bca84cf4ad8253857f16a5487956aa1357aaa62917b5ffc29e4ca61157d10",
+      "chapter": null
     },
     {
       "id": "course-073",
@@ -606,7 +695,8 @@
       "level": "A2",
       "title": "Scanning schedules and details",
       "prerequisite": null,
-      "revision": "2ce06ca6653764a8aec66cdfa648a834f4090242e408eb69616ffed603b41364"
+      "revision": "2ce06ca6653764a8aec66cdfa648a834f4090242e408eb69616ffed603b41364",
+      "chapter": null
     },
     {
       "id": "course-074",
@@ -614,7 +704,8 @@
       "level": "B1",
       "title": "Main idea and supporting details",
       "prerequisite": null,
-      "revision": "5a98f963891d76fe54b3f589c287f6a60945c44c4c2a5c66c9f2c53d3b245d82"
+      "revision": "5a98f963891d76fe54b3f589c287f6a60945c44c4c2a5c66c9f2c53d3b245d82",
+      "chapter": null
     },
     {
       "id": "course-075",
@@ -622,7 +713,8 @@
       "level": "B1",
       "title": "Reference and cohesion",
       "prerequisite": null,
-      "revision": "7b0d8402fe917e094eaeca5d590060b996a0d80e5768c9a9da614fa4a8710f70"
+      "revision": "7b0d8402fe917e094eaeca5d590060b996a0d80e5768c9a9da614fa4a8710f70",
+      "chapter": null
     },
     {
       "id": "course-076",
@@ -630,7 +722,8 @@
       "level": "B2",
       "title": "Inference versus explicit evidence",
       "prerequisite": null,
-      "revision": "dbb85dff703ec80be74aad37c350bdac7f630a8c11a5720ae1305798fef88937"
+      "revision": "dbb85dff703ec80be74aad37c350bdac7f630a8c11a5720ae1305798fef88937",
+      "chapter": null
     },
     {
       "id": "course-077",
@@ -638,7 +731,8 @@
       "level": "B2",
       "title": "Author tone and attitude",
       "prerequisite": null,
-      "revision": "0bd87ad60f91a6d93ef6bc086412fe73192d2b85ca599a6e9087e92a8b31cba0"
+      "revision": "0bd87ad60f91a6d93ef6bc086412fe73192d2b85ca599a6e9087e92a8b31cba0",
+      "chapter": null
     },
     {
       "id": "course-078",
@@ -646,7 +740,8 @@
       "level": "C1",
       "title": "Argument structure and counterclaims",
       "prerequisite": null,
-      "revision": "fca4e94453482ce459fd02240d4490728862ce642d5b717ab15732f259db4781"
+      "revision": "fca4e94453482ce459fd02240d4490728862ce642d5b717ab15732f259db4781",
+      "chapter": null
     },
     {
       "id": "course-079",
@@ -654,7 +749,8 @@
       "level": "C2",
       "title": "Nuance, implication and rhetorical choices",
       "prerequisite": "course-077",
-      "revision": "8e7d881e3e6b3e5729cbae5d145ad76dc666cceb26029ead3115a11e6b3fa816"
+      "revision": "8e7d881e3e6b3e5729cbae5d145ad76dc666cceb26029ead3115a11e6b3fa816",
+      "chapter": null
     },
     {
       "id": "course-080",
@@ -662,7 +758,8 @@
       "level": "A1",
       "title": "Listening for numbers and spelling",
       "prerequisite": null,
-      "revision": "5be04ee9660d9455c028b28ab1eca6b7aa13e9779d22861fa15a61591664e89b"
+      "revision": "5be04ee9660d9455c028b28ab1eca6b7aa13e9779d22861fa15a61591664e89b",
+      "chapter": null
     },
     {
       "id": "course-081",
@@ -670,7 +767,8 @@
       "level": "A2",
       "title": "Announcements and changes",
       "prerequisite": null,
-      "revision": "2d3c1526e6ee84e815e625383fbf745171d98eece6b45af89c60387dd4d57b4e"
+      "revision": "2d3c1526e6ee84e815e625383fbf745171d98eece6b45af89c60387dd4d57b4e",
+      "chapter": null
     },
     {
       "id": "course-082",
@@ -678,7 +776,8 @@
       "level": "B1",
       "title": "Listening for purpose",
       "prerequisite": null,
-      "revision": "0ca5076ec0c47d460c78ad36bfb7538c7cfd7612033d9348964efea87ae928ba"
+      "revision": "0ca5076ec0c47d460c78ad36bfb7538c7cfd7612033d9348964efea87ae928ba",
+      "chapter": null
     },
     {
       "id": "course-083",
@@ -686,7 +785,8 @@
       "level": "B1",
       "title": "Following sequence and directions",
       "prerequisite": null,
-      "revision": "a969c4db6b805e4134e1500eaba26a21b370351155c88fa092ceba84cb88200c"
+      "revision": "a969c4db6b805e4134e1500eaba26a21b370351155c88fa092ceba84cb88200c",
+      "chapter": null
     },
     {
       "id": "course-084",
@@ -694,7 +794,8 @@
       "level": "B2",
       "title": "Listening for paraphrases",
       "prerequisite": null,
-      "revision": "2dcdd267e63d2dbaa61e806978e7d5278c265891fe6666f69e4609433af7257f"
+      "revision": "2dcdd267e63d2dbaa61e806978e7d5278c265891fe6666f69e4609433af7257f",
+      "chapter": null
     },
     {
       "id": "course-085",
@@ -702,7 +803,8 @@
       "level": "B2",
       "title": "Lecture signposting and note-taking",
       "prerequisite": "course-082",
-      "revision": "a406da9bc847e92b330fb4281284e48e2e45fb02acb22aaba0e113130c4bc23c"
+      "revision": "a406da9bc847e92b330fb4281284e48e2e45fb02acb22aaba0e113130c4bc23c",
+      "chapter": null
     },
     {
       "id": "course-086",
@@ -710,7 +812,8 @@
       "level": "C1",
       "title": "Recognizing stance and implied meaning",
       "prerequisite": null,
-      "revision": "28087cd8e7dbe55ae8ac5425c7eed96c6fe2745a7d372a6368a3d1ec598b5d8b"
+      "revision": "28087cd8e7dbe55ae8ac5425c7eed96c6fe2745a7d372a6368a3d1ec598b5d8b",
+      "chapter": null
     },
     {
       "id": "course-087",
@@ -718,7 +821,8 @@
       "level": "A1",
       "title": "Complete sentences",
       "prerequisite": null,
-      "revision": "8952dfa6ff4bc74d850245d1f1e9efda8b61e8fb888391dc29b65f9651624167"
+      "revision": "8952dfa6ff4bc74d850245d1f1e9efda8b61e8fb888391dc29b65f9651624167",
+      "chapter": null
     },
     {
       "id": "course-088",
@@ -726,7 +830,8 @@
       "level": "A2",
       "title": "Paragraph: topic and support",
       "prerequisite": null,
-      "revision": "ea0e18306176386b38df8bab11762b17b9cb8510d9e534a9a9fb87aae1edb465"
+      "revision": "ea0e18306176386b38df8bab11762b17b9cb8510d9e534a9a9fb87aae1edb465",
+      "chapter": null
     },
     {
       "id": "course-089",
@@ -734,7 +839,8 @@
       "level": "B1",
       "title": "Cohesion: linking ideas",
       "prerequisite": null,
-      "revision": "6386f074a7e22727b214743a943841c7390899685d442c7552bfa6422b3d1dcb"
+      "revision": "6386f074a7e22727b214743a943841c7390899685d442c7552bfa6422b3d1dcb",
+      "chapter": null
     },
     {
       "id": "course-090",
@@ -742,7 +848,8 @@
       "level": "B1",
       "title": "Formal emails and requests",
       "prerequisite": null,
-      "revision": "6c4cbf921b21ba46d668c34b17e5bc4bb064c846d9c7bca879341c4d07706ff7"
+      "revision": "6c4cbf921b21ba46d668c34b17e5bc4bb064c846d9c7bca879341c4d07706ff7",
+      "chapter": null
     },
     {
       "id": "course-091",
@@ -750,7 +857,8 @@
       "level": "B2",
       "title": "Argumentative essays: claim and evidence",
       "prerequisite": "course-088",
-      "revision": "945173e0b38d07fe4c858f00a0a714e90d9518f3d64a943104019631be96056f"
+      "revision": "945173e0b38d07fe4c858f00a0a714e90d9518f3d64a943104019631be96056f",
+      "chapter": null
     },
     {
       "id": "course-092",
@@ -758,7 +866,8 @@
       "level": "B2",
       "title": "Compare and contrast essays",
       "prerequisite": null,
-      "revision": "5d717e8a678d5d6a7ac3ab438a9a86cf54d275991a75660c9de7ea5b2fb1429e"
+      "revision": "5d717e8a678d5d6a7ac3ab438a9a86cf54d275991a75660c9de7ea5b2fb1429e",
+      "chapter": null
     },
     {
       "id": "course-093",
@@ -766,7 +875,8 @@
       "level": "B2",
       "title": "Summarizing and paraphrasing",
       "prerequisite": null,
-      "revision": "a3ce3038578dac53c9ef8e4e0400bfa2777825c46eae4b007b591b14784149e0"
+      "revision": "a3ce3038578dac53c9ef8e4e0400bfa2777825c46eae4b007b591b14784149e0",
+      "chapter": null
     },
     {
       "id": "course-094",
@@ -774,7 +884,8 @@
       "level": "C1",
       "title": "Academic synthesis and citation",
       "prerequisite": "course-093",
-      "revision": "57ed8d69d12f0735ca04c57e49b90fd2b305bdcf531519df1eaf664074f6cf3e"
+      "revision": "57ed8d69d12f0735ca04c57e49b90fd2b305bdcf531519df1eaf664074f6cf3e",
+      "chapter": null
     },
     {
       "id": "course-095",
@@ -782,7 +893,8 @@
       "level": "C1",
       "title": "Editing, proofreading and concision",
       "prerequisite": null,
-      "revision": "09950be68fcf5ecb1168134ed8c014e2231341d76fbc9f43328d6408f11d9035"
+      "revision": "09950be68fcf5ecb1168134ed8c014e2231341d76fbc9f43328d6408f11d9035",
+      "chapter": null
     },
     {
       "id": "course-096",
@@ -790,7 +902,8 @@
       "level": "Pre-A1",
       "title": "Greetings and introducing yourself",
       "prerequisite": null,
-      "revision": "31087d94ed0d3b56fe894b93270244d115c3aa0b38da0a5e6a675d38ec1ab060"
+      "revision": "31087d94ed0d3b56fe894b93270244d115c3aa0b38da0a5e6a675d38ec1ab060",
+      "chapter": null
     },
     {
       "id": "course-097",
@@ -798,7 +911,8 @@
       "level": "A1",
       "title": "Asking for clarification",
       "prerequisite": null,
-      "revision": "26a63a01f1f918fdb130e00565b8a035e5a092b8a274a8e7d9dfb8660a3d242c"
+      "revision": "26a63a01f1f918fdb130e00565b8a035e5a092b8a274a8e7d9dfb8660a3d242c",
+      "chapter": null
     },
     {
       "id": "course-098",
@@ -806,7 +920,8 @@
       "level": "A2",
       "title": "Requests, offers and responses",
       "prerequisite": null,
-      "revision": "d4a86fc044227451bdede4a4ca3c139e5864be7fd21999d6a2a1a9702f56e48b"
+      "revision": "d4a86fc044227451bdede4a4ca3c139e5864be7fd21999d6a2a1a9702f56e48b",
+      "chapter": null
     },
     {
       "id": "course-099",
@@ -814,7 +929,8 @@
       "level": "B1",
       "title": "Describing experiences and telling stories",
       "prerequisite": null,
-      "revision": "bc0ed828e9970e427ac3391e8d1c49c664efcafe2ad079af062da7d7fbbb7202"
+      "revision": "bc0ed828e9970e427ac3391e8d1c49c664efcafe2ad079af062da7d7fbbb7202",
+      "chapter": null
     },
     {
       "id": "course-100",
@@ -822,7 +938,8 @@
       "level": "B1",
       "title": "Expressing and supporting opinions",
       "prerequisite": null,
-      "revision": "9105035ace5a0cb41daa6376d5080aad5ba8531885ab5d946b963cc244f5c507"
+      "revision": "9105035ace5a0cb41daa6376d5080aad5ba8531885ab5d946b963cc244f5c507",
+      "chapter": null
     },
     {
       "id": "course-101",
@@ -830,7 +947,8 @@
       "level": "B2",
       "title": "Interviews and STAR responses",
       "prerequisite": null,
-      "revision": "70fb98eac170bed32cd96b49482b650bb00702d351616c74b916e89d26dfc3f1"
+      "revision": "70fb98eac170bed32cd96b49482b650bb00702d351616c74b916e89d26dfc3f1",
+      "chapter": null
     },
     {
       "id": "course-102",
@@ -838,7 +956,8 @@
       "level": "B2",
       "title": "Discussion and turn-taking",
       "prerequisite": null,
-      "revision": "f57e0f8b59de3a9700a743b8af6788e792ace32570871d90928c6ced09c85b64"
+      "revision": "f57e0f8b59de3a9700a743b8af6788e792ace32570871d90928c6ced09c85b64",
+      "chapter": null
     },
     {
       "id": "course-103",
@@ -846,7 +965,8 @@
       "level": "C1",
       "title": "Presentation signposting and questions",
       "prerequisite": null,
-      "revision": "0cca40b74a75514c4ab1935eb09266466b8a0a7f795cf84be82b40975438e3c5"
+      "revision": "0cca40b74a75514c4ab1935eb09266466b8a0a7f795cf84be82b40975438e3c5",
+      "chapter": null
     },
     {
       "id": "course-104",
@@ -854,7 +974,8 @@
       "level": "Pre-A1",
       "title": "Alphabet and spelling aloud",
       "prerequisite": null,
-      "revision": "92158e2d17f3883051ea197aac57a2f289174e6884c6402099909c9fb52dc88b"
+      "revision": "92158e2d17f3883051ea197aac57a2f289174e6884c6402099909c9fb52dc88b",
+      "chapter": null
     },
     {
       "id": "course-105",
@@ -862,7 +983,8 @@
       "level": "A1",
       "title": "Minimal pairs: ship and sheep",
       "prerequisite": null,
-      "revision": "97cc404f787796cab91753643f528b7ea8146879cc9bf52dca8958cebcf7f2a2"
+      "revision": "97cc404f787796cab91753643f528b7ea8146879cc9bf52dca8958cebcf7f2a2",
+      "chapter": null
     },
     {
       "id": "course-106",
@@ -870,7 +992,8 @@
       "level": "A2",
       "title": "Final consonants and plural endings",
       "prerequisite": null,
-      "revision": "a3f45ee7f440a33cce8447a583c584b59c999b3aae5a27dcc08e1e1bda87eddf"
+      "revision": "a3f45ee7f440a33cce8447a583c584b59c999b3aae5a27dcc08e1e1bda87eddf",
+      "chapter": null
     },
     {
       "id": "course-107",
@@ -878,7 +1001,8 @@
       "level": "A2",
       "title": "Past -ed endings",
       "prerequisite": null,
-      "revision": "8b31daf6b79eb6c115e6e42b31625a85f4b187560c64609c72c19cd170057487"
+      "revision": "8b31daf6b79eb6c115e6e42b31625a85f4b187560c64609c72c19cd170057487",
+      "chapter": null
     },
     {
       "id": "course-108",
@@ -886,7 +1010,8 @@
       "level": "B1",
       "title": "Word stress",
       "prerequisite": null,
-      "revision": "4ac10ef7cd1d07882dc42e5126ea5f3b244ad6c05b07eb03ab2d8eed51ebfc5f"
+      "revision": "4ac10ef7cd1d07882dc42e5126ea5f3b244ad6c05b07eb03ab2d8eed51ebfc5f",
+      "chapter": null
     },
     {
       "id": "course-109",
@@ -894,7 +1019,8 @@
       "level": "B1",
       "title": "Sentence stress and focus",
       "prerequisite": "course-108",
-      "revision": "bcbc7a222b52bf5b4f1048e250650098d6c13c9e24cc150cda2eb8bbaae69019"
+      "revision": "bcbc7a222b52bf5b4f1048e250650098d6c13c9e24cc150cda2eb8bbaae69019",
+      "chapter": null
     },
     {
       "id": "course-110",
@@ -902,7 +1028,8 @@
       "level": "B2",
       "title": "Weak forms and connected speech",
       "prerequisite": "course-109",
-      "revision": "2e8e2112357af63c7c94296ca5f386183c32c2090daec10c5e7782f809a8c1d6"
+      "revision": "2e8e2112357af63c7c94296ca5f386183c32c2090daec10c5e7782f809a8c1d6",
+      "chapter": null
     },
     {
       "id": "course-111",
@@ -910,7 +1037,8 @@
       "level": "A1",
       "title": "At a cafe",
       "prerequisite": null,
-      "revision": "02bd34f8b2e620d9233f91570dcb77ee8c6ce02115285e5d9076e04b77d236e5"
+      "revision": "02bd34f8b2e620d9233f91570dcb77ee8c6ce02115285e5d9076e04b77d236e5",
+      "chapter": null
     },
     {
       "id": "course-112",
@@ -918,7 +1046,8 @@
       "level": "A2",
       "title": "Directions and public transport",
       "prerequisite": null,
-      "revision": "10bc6a02af4c78bd03d43fb8e203c95ddbced6fca20a8a6b982efb10184f02de"
+      "revision": "10bc6a02af4c78bd03d43fb8e203c95ddbced6fca20a8a6b982efb10184f02de",
+      "chapter": null
     },
     {
       "id": "course-113",
@@ -926,7 +1055,8 @@
       "level": "A2",
       "title": "Appointments and rescheduling",
       "prerequisite": null,
-      "revision": "5a6184e7ff0fe9b5e96c822e17ecab5ad385c96b784752ff638f9c2d823ad39b"
+      "revision": "5a6184e7ff0fe9b5e96c822e17ecab5ad385c96b784752ff638f9c2d823ad39b",
+      "chapter": null
     },
     {
       "id": "course-114",
@@ -934,7 +1064,8 @@
       "level": "B1",
       "title": "Workplace messages and clarification",
       "prerequisite": null,
-      "revision": "69986b574d4dae0479ef09fe0b3bb6e2976b44bd7da833b2178c13ef238660a0"
+      "revision": "69986b574d4dae0479ef09fe0b3bb6e2976b44bd7da833b2178c13ef238660a0",
+      "chapter": null
     },
     {
       "id": "course-115",
@@ -942,7 +1073,8 @@
       "level": "B2",
       "title": "Meetings and action items",
       "prerequisite": null,
-      "revision": "e246e72da7f59342453e581d2284a99a30250726a2f4f7d81ca81ae86b0dc4ac"
+      "revision": "e246e72da7f59342453e581d2284a99a30250726a2f4f7d81ca81ae86b0dc4ac",
+      "chapter": null
     },
     {
       "id": "course-116",
@@ -950,7 +1082,8 @@
       "level": "B2",
       "title": "Complaints and service recovery",
       "prerequisite": null,
-      "revision": "069eb9948a9376d84c9f9cf69b82f727ccca4faf0afaa8860c0ad0b320c21529"
+      "revision": "069eb9948a9376d84c9f9cf69b82f727ccca4faf0afaa8860c0ad0b320c21529",
+      "chapter": null
     },
     {
       "id": "course-117",
@@ -958,7 +1091,8 @@
       "level": "C1",
       "title": "Negotiation and diplomatic disagreement",
       "prerequisite": null,
-      "revision": "b52dcfbb33213e7e56b0df0f9e1b74e6467a2aa48b571f4da59f6812ef649d0a"
+      "revision": "b52dcfbb33213e7e56b0df0f9e1b74e6467a2aa48b571f4da59f6812ef649d0a",
+      "chapter": null
     },
     {
       "id": "course-118",
@@ -966,7 +1100,8 @@
       "level": "Pre-A1",
       "title": "Basic sentence order",
       "prerequisite": null,
-      "revision": "cb361ec5d1367522b857bb1a0ad73dc41fb73c01f67273e9260d85f2910335c9"
+      "revision": "cb361ec5d1367522b857bb1a0ad73dc41fb73c01f67273e9260d85f2910335c9",
+      "chapter": "Foundations and syntax"
     },
     {
       "id": "course-119",
@@ -974,7 +1109,8 @@
       "level": "A1",
       "title": "Wh-questions",
       "prerequisite": null,
-      "revision": "09f3840f88f556c0f6d196945be1109c719d6b585e593e89d52e6c0fd1236046"
+      "revision": "09f3840f88f556c0f6d196945be1109c719d6b585e593e89d52e6c0fd1236046",
+      "chapter": "Agreement, negation and questions"
     },
     {
       "id": "course-120",
@@ -982,7 +1118,8 @@
       "level": "A2",
       "title": "Reflexive and reciprocal pronouns",
       "prerequisite": null,
-      "revision": "f8783dd9d9ccc7d31feca8440d549b624c48ecbbeff9841398efbe0fe3d8b107"
+      "revision": "f8783dd9d9ccc7d31feca8440d549b624c48ecbbeff9841398efbe0fe3d8b107",
+      "chapter": "Pronouns and reference"
     },
     {
       "id": "course-121",
@@ -990,7 +1127,8 @@
       "level": "B1",
       "title": "Used to and be used to",
       "prerequisite": null,
-      "revision": "1c35b5e1a5699b11befb3352867245d7c7063651ffb0f54cd87a14c0a127d451"
+      "revision": "1c35b5e1a5699b11befb3352867245d7c7063651ffb0f54cd87a14c0a127d451",
+      "chapter": "Tense and aspect"
     },
     {
       "id": "course-122",
@@ -998,7 +1136,8 @@
       "level": "B2",
       "title": "Causative have and get",
       "prerequisite": null,
-      "revision": "5d336037d16d250b783170e3766a2977391b5c7fa1c0dd73b20fd0aed1d20559"
+      "revision": "5d336037d16d250b783170e3766a2977391b5c7fa1c0dd73b20fd0aed1d20559",
+      "chapter": "Verb patterns and complements"
     },
     {
       "id": "course-123",
@@ -1006,7 +1145,8 @@
       "level": "C2",
       "title": "Information structure and fronting",
       "prerequisite": "course-057",
-      "revision": "d779c1e1c548a4e3b49aeca1bb0f18b7d35b9aed026ee0e2a372c689e62c7e13"
+      "revision": "d779c1e1c548a4e3b49aeca1bb0f18b7d35b9aed026ee0e2a372c689e62c7e13",
+      "chapter": "Conditionals and information structure"
     },
     {
       "id": "course-124",
@@ -1014,7 +1154,8 @@
       "level": "Pre-A1",
       "title": "Numbers, colours and classroom words",
       "prerequisite": null,
-      "revision": "fc1fa7e2a81d26798c6a9ede491dd9eed2ad54cfc35d8b32e2cbfe51537a175c"
+      "revision": "fc1fa7e2a81d26798c6a9ede491dd9eed2ad54cfc35d8b32e2cbfe51537a175c",
+      "chapter": null
     },
     {
       "id": "course-125",
@@ -1022,7 +1163,8 @@
       "level": "B1",
       "title": "Irregular verb families",
       "prerequisite": null,
-      "revision": "7c201a6f7356c14752e8d51dce178321e6e1ca40fd71b1ef8d0cd696f8943943"
+      "revision": "7c201a6f7356c14752e8d51dce178321e6e1ca40fd71b1ef8d0cd696f8943943",
+      "chapter": null
     },
     {
       "id": "course-126",
@@ -1030,7 +1172,8 @@
       "level": "C2",
       "title": "Polysemy and semantic nuance",
       "prerequisite": null,
-      "revision": "1acdf79f28a939b5da794e6f56f6c0203a822a8df7682405cb955380b5cd12bd"
+      "revision": "1acdf79f28a939b5da794e6f56f6c0203a822a8df7682405cb955380b5cd12bd",
+      "chapter": null
     },
     {
       "id": "course-127",
@@ -1038,7 +1181,8 @@
       "level": "C1",
       "title": "Intonation and pragmatic meaning",
       "prerequisite": "course-109",
-      "revision": "668b7364604f73d71a936eab1fd1006eb451fd4a05fda29e3ef77fdad7b14430"
+      "revision": "668b7364604f73d71a936eab1fd1006eb451fd4a05fda29e3ef77fdad7b14430",
+      "chapter": null
     },
     {
       "id": "course-128",
@@ -1046,7 +1190,8 @@
       "level": "B1",
       "title": "ITP structure: find the sentence core",
       "prerequisite": null,
-      "revision": "22b9f8c117c90e22e4d0990284ab3269c7031144b36520c330fe6e33e6ac9972"
+      "revision": "22b9f8c117c90e22e4d0990284ab3269c7031144b36520c330fe6e33e6ac9972",
+      "chapter": null
     },
     {
       "id": "course-129",
@@ -1054,7 +1199,8 @@
       "level": "B2",
       "title": "ITP written expression: parallel and modifiers",
       "prerequisite": "course-059",
-      "revision": "b7599b15396455c9ab94c8da8fac7973ab12ad78ef90fa05253acf40152da158"
+      "revision": "b7599b15396455c9ab94c8da8fac7973ab12ad78ef90fa05253acf40152da158",
+      "chapter": null
     },
     {
       "id": "course-130",
@@ -1062,7 +1208,8 @@
       "level": "B2",
       "title": "Academic reading: sentence simplification",
       "prerequisite": null,
-      "revision": "cdb7d327653091ae6fe3ec85a91ec8e61c6cb0fa221d1dc7a337d51ea178f8cc"
+      "revision": "cdb7d327653091ae6fe3ec85a91ec8e61c6cb0fa221d1dc7a337d51ea178f8cc",
+      "chapter": null
     },
     {
       "id": "course-131",
@@ -1070,7 +1217,8 @@
       "level": "B2",
       "title": "Academic discussion: respond and develop",
       "prerequisite": null,
-      "revision": "1b511e02f09b63543c51de8687db91bbc1fc36bf5ac65c31b1a29dacba7b1d0c"
+      "revision": "1b511e02f09b63543c51de8687db91bbc1fc36bf5ac65c31b1a29dacba7b1d0c",
+      "chapter": null
     },
     {
       "id": "course-132",
@@ -1078,7 +1226,8 @@
       "level": "B1",
       "title": "True False Not Given",
       "prerequisite": null,
-      "revision": "1c159fcdd014e3d0b43e2a6c85fc158a5d8e7050dffb11be4fcd3f10042856e9"
+      "revision": "1c159fcdd014e3d0b43e2a6c85fc158a5d8e7050dffb11be4fcd3f10042856e9",
+      "chapter": null
     },
     {
       "id": "course-133",
@@ -1086,7 +1235,8 @@
       "level": "B2",
       "title": "Matching headings",
       "prerequisite": null,
-      "revision": "bae65861516373343cf65f7c38053596844c34bfeffde2aca2e1f0d8aadafb0e"
+      "revision": "bae65861516373343cf65f7c38053596844c34bfeffde2aca2e1f0d8aadafb0e",
+      "chapter": null
     },
     {
       "id": "course-134",
@@ -1094,7 +1244,8 @@
       "level": "B2",
       "title": "Writing Task 1: trends and overview",
       "prerequisite": null,
-      "revision": "5a15ec39d0c71ec47f10eb1ffe6902dadb6019b8841794a190708091f79a9254"
+      "revision": "5a15ec39d0c71ec47f10eb1ffe6902dadb6019b8841794a190708091f79a9254",
+      "chapter": null
     },
     {
       "id": "course-135",
@@ -1102,7 +1253,8 @@
       "level": "B2",
       "title": "Writing Task 2: address the question",
       "prerequisite": "course-091",
-      "revision": "de55a51478aca5688d015c7fffbbee181767a440ced5e015ec5d1f68d2357be1"
+      "revision": "de55a51478aca5688d015c7fffbbee181767a440ced5e015ec5d1f68d2357be1",
+      "chapter": null
     },
     {
       "id": "course-136",
@@ -1110,7 +1262,8 @@
       "level": "B2",
       "title": "Speaking extended turns",
       "prerequisite": "course-099",
-      "revision": "c4d011decbfd1bcd297853468159b14f2bfee9317c51504cec188350009cc1b7"
+      "revision": "c4d011decbfd1bcd297853468159b14f2bfee9317c51504cec188350009cc1b7",
+      "chapter": null
     },
     {
       "id": "course-137",
@@ -1118,7 +1271,8 @@
       "level": "B1",
       "title": "Incomplete sentences: word form",
       "prerequisite": "course-067",
-      "revision": "e5f541508ea1128a85b8169ab2e4d1666fe0c88da3c2dddb573b601042d0d3f0"
+      "revision": "e5f541508ea1128a85b8169ab2e4d1666fe0c88da3c2dddb573b601042d0d3f0",
+      "chapter": null
     },
     {
       "id": "course-138",
@@ -1126,7 +1280,8 @@
       "level": "B1",
       "title": "Text completion: cohesion in messages",
       "prerequisite": null,
-      "revision": "79a54bde8035c505cd39e9afa567010c487eb30e6f515e70c4e76818897ec974"
+      "revision": "79a54bde8035c505cd39e9afa567010c487eb30e6f515e70c4e76818897ec974",
+      "chapter": null
     },
     {
       "id": "course-139",
@@ -1134,7 +1289,8 @@
       "level": "B2",
       "title": "Multiple-document comprehension",
       "prerequisite": null,
-      "revision": "8359be2d65bc1515115ccd74758ad69bb76c89fd9978b4012ed9ceb228405c90"
+      "revision": "8359be2d65bc1515115ccd74758ad69bb76c89fd9978b4012ed9ceb228405c90",
+      "chapter": null
     },
     {
       "id": "course-140",
@@ -1142,7 +1298,8 @@
       "level": "B1",
       "title": "Workplace listening: requests and next actions",
       "prerequisite": null,
-      "revision": "e3740bd49b3a0247271d8096b1990d02720e7bd8a40faff47c5be2416d5350fe"
+      "revision": "e3740bd49b3a0247271d8096b1990d02720e7bd8a40faff47c5be2416d5350fe",
+      "chapter": null
     },
     {
       "id": "course-141",
@@ -1150,7 +1307,8 @@
       "level": "A2",
       "title": "A community library changes its hours",
       "prerequisite": null,
-      "revision": "9057013fb85f46c70ff859508300bbf9cd610e6c5d65a3cc2ae38437070e1d97"
+      "revision": "9057013fb85f46c70ff859508300bbf9cd610e6c5d65a3cc2ae38437070e1d97",
+      "chapter": null
     },
     {
       "id": "course-142",
@@ -1158,7 +1316,8 @@
       "level": "B1",
       "title": "Repair rather than replace",
       "prerequisite": null,
-      "revision": "1a3434f1e5e6bc4356315c29e20320388e84e86f3edc5a35fb6adba9c7f35018"
+      "revision": "1a3434f1e5e6bc4356315c29e20320388e84e86f3edc5a35fb6adba9c7f35018",
+      "chapter": null
     },
     {
       "id": "course-143",
@@ -1166,7 +1325,8 @@
       "level": "B2",
       "title": "When a workplace trial changes two things",
       "prerequisite": null,
-      "revision": "665b0dd02f035c864ed3957674e3ac6afa840fc5b1df3fbad778fb0f21165a5b"
+      "revision": "665b0dd02f035c864ed3957674e3ac6afa840fc5b1df3fbad778fb0f21165a5b",
+      "chapter": null
     },
     {
       "id": "course-144",
@@ -1174,7 +1334,8 @@
       "level": "C1",
       "title": "The difference between access and use",
       "prerequisite": null,
-      "revision": "47bb51a856bf33f37e5c1e94af1472c50f113676b695f534b8e99c649b0fcc70"
+      "revision": "47bb51a856bf33f37e5c1e94af1472c50f113676b695f534b8e99c649b0fcc70",
+      "chapter": null
     },
     {
       "id": "course-145",
@@ -1182,7 +1343,8 @@
       "level": "C2",
       "title": "What a quiet success can conceal",
       "prerequisite": "course-078",
-      "revision": "06bb3181ecdb0b0e6e88227b79447fe60059ecb401dfcadcb30875ef01ac34cf"
+      "revision": "06bb3181ecdb0b0e6e88227b79447fe60059ecb401dfcadcb30875ef01ac34cf",
+      "chapter": null
     },
     {
       "id": "course-146",
@@ -1190,7 +1352,8 @@
       "level": "Pre-A1",
       "title": "Personal information",
       "prerequisite": null,
-      "revision": "c979edb28f63678a02f0de22fc730791bdda1031df9cad24ccd4f5fda06c66b5"
+      "revision": "c979edb28f63678a02f0de22fc730791bdda1031df9cad24ccd4f5fda06c66b5",
+      "chapter": null
     },
     {
       "id": "course-147",
@@ -1198,7 +1361,8 @@
       "level": "A1",
       "title": "Home and household activities",
       "prerequisite": null,
-      "revision": "e5587c3a503d607ac274de89410186cc9f098cc1c639f455272d92d41aa55fa9"
+      "revision": "e5587c3a503d607ac274de89410186cc9f098cc1c639f455272d92d41aa55fa9",
+      "chapter": null
     },
     {
       "id": "course-148",
@@ -1206,7 +1370,8 @@
       "level": "A1",
       "title": "Daily meals and quantities",
       "prerequisite": null,
-      "revision": "cc9f48a918d03ce8126197bc38dd8653f2d4fa9506464559dfd49e9f1cfc9d00"
+      "revision": "cc9f48a918d03ce8126197bc38dd8653f2d4fa9506464559dfd49e9f1cfc9d00",
+      "chapter": null
     },
     {
       "id": "course-149",
@@ -1214,7 +1379,8 @@
       "level": "A2",
       "title": "Transport and travel arrangements",
       "prerequisite": null,
-      "revision": "2b407af75ab3d0b2ce42d477a24ce23738d6b170252c8ff9d727c2d9e839d294"
+      "revision": "2b407af75ab3d0b2ce42d477a24ce23738d6b170252c8ff9d727c2d9e839d294",
+      "chapter": null
     },
     {
       "id": "course-150",
@@ -1222,7 +1388,8 @@
       "level": "A2",
       "title": "Health appointments and wellbeing",
       "prerequisite": null,
-      "revision": "98686d090bd5ff9f8d47e395806e7f1958f918f99a7b743608a619c2438e0b24"
+      "revision": "98686d090bd5ff9f8d47e395806e7f1958f918f99a7b743608a619c2438e0b24",
+      "chapter": null
     },
     {
       "id": "course-151",
@@ -1230,7 +1397,8 @@
       "level": "A2",
       "title": "Shopping and customer service",
       "prerequisite": null,
-      "revision": "897786cedc005d90f1252121ff98ef5c506f96f6053fed8e01c4d575e52a9d3a"
+      "revision": "897786cedc005d90f1252121ff98ef5c506f96f6053fed8e01c4d575e52a9d3a",
+      "chapter": null
     },
     {
       "id": "course-152",
@@ -1238,7 +1406,8 @@
       "level": "B1",
       "title": "Work and responsibilities",
       "prerequisite": null,
-      "revision": "daa6ad0387d7b5e8d488b8fe8a00850bba13de44a2c0f6446cc3e57b0f8a7c85"
+      "revision": "daa6ad0387d7b5e8d488b8fe8a00850bba13de44a2c0f6446cc3e57b0f8a7c85",
+      "chapter": null
     },
     {
       "id": "course-153",
@@ -1246,7 +1415,8 @@
       "level": "B1",
       "title": "Education and study skills",
       "prerequisite": null,
-      "revision": "6a49c3932fd433e578fe9d174c33bdf2dfd7b5243ebf69b895687bbf950d76f2"
+      "revision": "6a49c3932fd433e578fe9d174c33bdf2dfd7b5243ebf69b895687bbf950d76f2",
+      "chapter": null
     },
     {
       "id": "course-154",
@@ -1254,7 +1424,8 @@
       "level": "B1",
       "title": "Phrasal verbs for daily situations",
       "prerequisite": null,
-      "revision": "6be24e1030f4f6931f1a485c4ee48987c264180520b14831ffe78c8729b5bf26"
+      "revision": "6be24e1030f4f6931f1a485c4ee48987c264180520b14831ffe78c8729b5bf26",
+      "chapter": null
     },
     {
       "id": "course-155",
@@ -1262,7 +1433,8 @@
       "level": "B2",
       "title": "Academic research and evidence",
       "prerequisite": null,
-      "revision": "72d70c80ab5327831b9779f25ea0a87786edec5726b39c16a0f5a54efcaf53b1"
+      "revision": "72d70c80ab5327831b9779f25ea0a87786edec5726b39c16a0f5a54efcaf53b1",
+      "chapter": null
     },
     {
       "id": "course-156",
@@ -1270,7 +1442,8 @@
       "level": "B2",
       "title": "Business documents and finance",
       "prerequisite": null,
-      "revision": "bc7a69eb71429b28ca5c7890219f43046eb386a5570f0a2f04e75a17e72c148b"
+      "revision": "bc7a69eb71429b28ca5c7890219f43046eb386a5570f0a2f04e75a17e72c148b",
+      "chapter": null
     },
     {
       "id": "course-157",
@@ -1278,7 +1451,8 @@
       "level": "B2",
       "title": "Digital literacy and technology",
       "prerequisite": null,
-      "revision": "64e4b592121bbc172483b92cea3a76abc0b5c94e05654a9792db1eb9810b9899"
+      "revision": "64e4b592121bbc172483b92cea3a76abc0b5c94e05654a9792db1eb9810b9899",
+      "chapter": null
     },
     {
       "id": "course-158",
@@ -1286,7 +1460,8 @@
       "level": "C1",
       "title": "Precision in argument and evaluation",
       "prerequisite": null,
-      "revision": "cb6d3d412ef62a858cc0690117b056dc860d74d123b77f8b8d15050383bae559"
+      "revision": "cb6d3d412ef62a858cc0690117b056dc860d74d123b77f8b8d15050383bae559",
+      "chapter": null
     },
     {
       "id": "course-159",
@@ -1294,7 +1469,8 @@
       "level": "C1",
       "title": "Idiomatic professional communication",
       "prerequisite": null,
-      "revision": "06d1d150170524fe4d5da079372e2b07aebed4ecb7ee660670f2033c7fae86d4"
+      "revision": "06d1d150170524fe4d5da079372e2b07aebed4ecb7ee660670f2033c7fae86d4",
+      "chapter": null
     },
     {
       "id": "course-160",
@@ -1302,7 +1478,1232 @@
       "level": "C2",
       "title": "Semantic nuance: certainty and judgement",
       "prerequisite": null,
-      "revision": "64e16a1efbd1ddfadd214acc65a11067a9bbd77c7d47f7059ea13d8a31399aed"
+      "revision": "64e16a1efbd1ddfadd214acc65a11067a9bbd77c7d47f7059ea13d8a31399aed",
+      "chapter": null
+    },
+    {
+      "id": "grammar-001",
+      "skill": "Grammar",
+      "level": "Pre-A1",
+      "title": "Words, phrases, clauses and sentences",
+      "prerequisite": "course-118",
+      "revision": "75345e9a0313ff325e9c8ca34bfb36dd0ed41ea2439e4787d7d3edea9babc544",
+      "chapter": "Foundations and syntax"
+    },
+    {
+      "id": "grammar-002",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Subject, predicate and complements",
+      "prerequisite": "course-118",
+      "revision": "24323507068e6243e0528fe9a9092c09b5afaaf7548de37049fc84a724a3130b",
+      "chapter": "Foundations and syntax"
+    },
+    {
+      "id": "grammar-003",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Word classes versus grammatical functions",
+      "prerequisite": "grammar-002",
+      "revision": "efb3c3248544df7e3ef7c9ec1bac10db12535d1f3edd9c1c14de079b46c10c2c",
+      "chapter": "Foundations and syntax"
+    },
+    {
+      "id": "grammar-004",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Phrase heads and modifiers",
+      "prerequisite": "grammar-003",
+      "revision": "ffbca38d4cb18940effe7f2fe1fb07c533408e5ac00111576a5e9f2f5c142c1b",
+      "chapter": "Foundations and syntax"
+    },
+    {
+      "id": "grammar-005",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Statement, question, command and exclamation",
+      "prerequisite": "course-118",
+      "revision": "a320aa48d6c4557581c6378afb2575f7bb316f6d20c8942a7fa8430449eff1da",
+      "chapter": "Foundations and syntax"
+    },
+    {
+      "id": "grammar-006",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Finite and non-finite verbs",
+      "prerequisite": "grammar-001",
+      "revision": "e7a362362d2a2af20bf9638eee2b5e83910f7a98ef27e2083a27b0bd9523b337",
+      "chapter": "Foundations and syntax"
+    },
+    {
+      "id": "grammar-007",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Common, proper, concrete and abstract nouns",
+      "prerequisite": "course-004",
+      "revision": "b3882ed4e7319cdf4de42a270a293c431eeb22b88bc1374da7b073237e1eec13",
+      "chapter": "Nouns and word formation"
+    },
+    {
+      "id": "grammar-008",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Collective nouns and notional agreement",
+      "prerequisite": "course-004",
+      "revision": "761577d180e0f0a3cc12ebb8f56da684c11567f58bf9cf2ca78557f3860e6bd0",
+      "chapter": "Nouns and word formation"
+    },
+    {
+      "id": "grammar-009",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Countability shifts and units of measure",
+      "prerequisite": "course-011",
+      "revision": "9be5fc7caac741cc8169516a99d184105481e03180f8f99cd1eed486b46cb895",
+      "chapter": "Nouns and word formation"
+    },
+    {
+      "id": "grammar-010",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Compound nouns and noun modifiers",
+      "prerequisite": "grammar-004",
+      "revision": "efd84bff0ce92242727f5685fca65e336a13a0129e975345341b46404689ac0d",
+      "chapter": "Nouns and word formation"
+    },
+    {
+      "id": "grammar-011",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Genitives: apostrophes and of-phrases",
+      "prerequisite": "course-003",
+      "revision": "cf9d148db49b39006a0cecf8402a23b5e45f6d773689986759ad1e33fde18971",
+      "chapter": "Nouns and word formation"
+    },
+    {
+      "id": "grammar-012",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Derivation, inflection and conversion",
+      "prerequisite": "grammar-003",
+      "revision": "ca8cebf7f908b282c1f55aabbbbe4b2883379d5ad687323e9981d940e17f31d3",
+      "chapter": "Nouns and word formation"
+    },
+    {
+      "id": "grammar-013",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Zero article and generic reference",
+      "prerequisite": "course-012",
+      "revision": "e61c6ec8309e4d217217ef4f852e861776c50a6c7144d4c1e484aac3b68f1ca4",
+      "chapter": "Articles and determiners"
+    },
+    {
+      "id": "grammar-014",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Definite articles and shared knowledge",
+      "prerequisite": "course-012",
+      "revision": "fa3f0fed41291c6bbad291fcdf782d7f6f3f5aba5eda0566fd568ffe7dd7d965",
+      "chapter": "Articles and determiners"
+    },
+    {
+      "id": "grammar-015",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Each, every, all and both",
+      "prerequisite": "course-013",
+      "revision": "72ee15ab8f09968f533620bb7cc451262f3725d012ab18e5b5ed03a9956f70b0",
+      "chapter": "Articles and determiners"
+    },
+    {
+      "id": "grammar-016",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Either, neither and none",
+      "prerequisite": "grammar-015",
+      "revision": "f22e9f0d6942fe9426d477d37a350583fe82a454f8e045425559958adfcdc582",
+      "chapter": "Articles and determiners"
+    },
+    {
+      "id": "grammar-017",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Enough, plenty, several and fewer",
+      "prerequisite": "course-014",
+      "revision": "bb8ae706d4f3247afe731d82d41690217c6d58d274994eba347d1006227bad44",
+      "chapter": "Articles and determiners"
+    },
+    {
+      "id": "grammar-018",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Determiner order and partitives",
+      "prerequisite": "grammar-015",
+      "revision": "e8ad6c428206a45f2c2cd52b00e405e5a2d3d6f5d91ecb9ba0c512d9c831dc71",
+      "chapter": "Articles and determiners"
+    },
+    {
+      "id": "grammar-019",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Dummy it for weather, time and distance",
+      "prerequisite": "course-001",
+      "revision": "3911dba37aa43cb755d7f2a6eeeb5a859250b55b9d2b653dc658dcf8f97bdd05",
+      "chapter": "Pronouns and reference"
+    },
+    {
+      "id": "grammar-020",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Indefinite pronouns and agreement",
+      "prerequisite": "course-013",
+      "revision": "d61f90357f35e0c3d8fd708889a514346aca3f983f1729a079e75b370d8ce071",
+      "chapter": "Pronouns and reference"
+    },
+    {
+      "id": "grammar-021",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "One, ones and noun substitution",
+      "prerequisite": "course-004",
+      "revision": "2197a64fa1d85525a1059bbd016b74bf181db70884226daa7d31a35bb3ee2b0a",
+      "chapter": "Pronouns and reference"
+    },
+    {
+      "id": "grammar-022",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Generic you, we, they and one",
+      "prerequisite": "course-002",
+      "revision": "9baac7678eaf56a41665fd0d5a65ed9dfd463901b146203a2cf00c5afaf3cb83",
+      "chapter": "Pronouns and reference"
+    },
+    {
+      "id": "grammar-023",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Pronoun antecedents and ambiguous reference",
+      "prerequisite": "course-002",
+      "revision": "ccbce29d9a9d28034c2cffd8646ca4ae2664c2244e570d2c4edb000bc32cdd42",
+      "chapter": "Pronouns and reference"
+    },
+    {
+      "id": "grammar-024",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Reflexives for emphasis versus object",
+      "prerequisite": "course-120",
+      "revision": "b571b108471f9ec1901bf54b8f0a0844113d7f2cf2a9c3470e4b7b621eb852eb",
+      "chapter": "Pronouns and reference"
+    },
+    {
+      "id": "grammar-025",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Attributive and predicative adjectives",
+      "prerequisite": "grammar-003",
+      "revision": "489ee38e73cb1c9e786998b312c208c918e1319b2280d0671dd6b7601f1c8dee",
+      "chapter": "Adjectives and adverbs"
+    },
+    {
+      "id": "grammar-026",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Adjective order and coordination",
+      "prerequisite": "grammar-025",
+      "revision": "186673ff02266c0a78d3959ec9a466ef6332161506cae1b1f5e035e6d099f0ff",
+      "chapter": "Adjectives and adverbs"
+    },
+    {
+      "id": "grammar-027",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Adjectives ending in -ed and -ing",
+      "prerequisite": "grammar-025",
+      "revision": "2b9e449e198672c6808a7aa0d7ea64e323359950a6e0dfb45e0d000ff91646ef",
+      "chapter": "Adjectives and adverbs"
+    },
+    {
+      "id": "grammar-028",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Adverbs of manner, place and time",
+      "prerequisite": "course-010",
+      "revision": "d063ef21eac8abf5c1f3a2e87f0f64846032f55500afac62290499bc1f21bba5",
+      "chapter": "Adjectives and adverbs"
+    },
+    {
+      "id": "grammar-029",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Degree modifiers and gradability",
+      "prerequisite": "course-036",
+      "revision": "d47fb9ad04ccda7e5c6e49312456e1495b5680663c2e6e1ce2e45f701ad92322",
+      "chapter": "Adjectives and adverbs"
+    },
+    {
+      "id": "grammar-030",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Focus adverbs and scope",
+      "prerequisite": "grammar-028",
+      "revision": "3410087b1abcdb9d3d821666af2d7c4c2e94798c26207302f6249b31cecd13d5",
+      "chapter": "Adjectives and adverbs"
+    },
+    {
+      "id": "grammar-031",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Subject-verb agreement: finding the head",
+      "prerequisite": "grammar-004",
+      "revision": "ea32740f3ae714ae4b4d741d4b7c8953fefe0c39cb3d55270bf79ef9745c8bf9",
+      "chapter": "Agreement, negation and questions"
+    },
+    {
+      "id": "grammar-032",
+      "skill": "Grammar",
+      "level": "A1",
+      "title": "Do-support and auxiliary inversion",
+      "prerequisite": "course-008",
+      "revision": "7c864f37e4dbf93273677883cc3954a3445b628917e9058b58595142db71b829",
+      "chapter": "Agreement, negation and questions"
+    },
+    {
+      "id": "grammar-033",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Subject questions versus object questions",
+      "prerequisite": "course-119",
+      "revision": "a2eef7c5cd4a85a0bbad164a821f2fb22573849d80e318642a5bb2b91be6c564",
+      "chapter": "Agreement, negation and questions"
+    },
+    {
+      "id": "grammar-034",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Negative polarity and double negatives",
+      "prerequisite": "grammar-032",
+      "revision": "cc0da3bcd071b0952f7baec5e39fac2de2be57ccf3e19069d1740ae8b177c34c",
+      "chapter": "Agreement, negation and questions"
+    },
+    {
+      "id": "grammar-035",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "So, neither and short agreement replies",
+      "prerequisite": "course-050",
+      "revision": "a84b611c042b3fbaf7d6a1b75efa4a31c280878024bf5ba1a4ae628749f8610b",
+      "chapter": "Agreement, negation and questions"
+    },
+    {
+      "id": "grammar-036",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Negative questions and pragmatic expectations",
+      "prerequisite": "grammar-032",
+      "revision": "b28b09c33b36100ae5fe43a8390a5b8de4af15296b4f6b0d077ecb84f9a406f6",
+      "chapter": "Agreement, negation and questions"
+    },
+    {
+      "id": "grammar-037",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Verb forms and irregular participles",
+      "prerequisite": "course-020",
+      "revision": "363134a9a3f6b77faa53c5ef5c971452d68de7e28bc6ad4511dfffdf542513c1",
+      "chapter": "Tense and aspect"
+    },
+    {
+      "id": "grammar-038",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Spelling endings: -s, -ed and -ing",
+      "prerequisite": "grammar-037",
+      "revision": "b11dbc384230bfecbb928cfd573a192e1b92198f0df4b07215303e41df6f409b",
+      "chapter": "Tense and aspect"
+    },
+    {
+      "id": "grammar-039",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Stative and dynamic verb meanings",
+      "prerequisite": "course-009",
+      "revision": "912cb2a5bb87575383987d32df048c321c98333d8a95a5d97d4ac5cbdde44f3c",
+      "chapter": "Tense and aspect"
+    },
+    {
+      "id": "grammar-040",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Present perfect versus finished past",
+      "prerequisite": "course-024",
+      "revision": "51e876d7f98e51c541f6e13b1bc5a62fbcabfe4c9e60128402bc4f38c813e375",
+      "chapter": "Tense and aspect"
+    },
+    {
+      "id": "grammar-041",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Simple versus progressive perfect",
+      "prerequisite": "course-026",
+      "revision": "3c25a96fe3da893f9427ede6af0fd883b535548ee4af363f0ef93b0c76b6e929",
+      "chapter": "Tense and aspect"
+    },
+    {
+      "id": "grammar-042",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Narrative tense and sequence of events",
+      "prerequisite": "course-027",
+      "revision": "01364a99bdf15de51eda981c59f03b5655617b58dc9d296979b6567eb656e3b2",
+      "chapter": "Tense and aspect"
+    },
+    {
+      "id": "grammar-043",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Present forms for timetables and future clauses",
+      "prerequisite": "course-022",
+      "revision": "07d3b1313c1bbe0b848fb241353ef6c11c0e1eb9c2df6a86cab7b07c8ac566a8",
+      "chapter": "Future and modality"
+    },
+    {
+      "id": "grammar-044",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Future in the past",
+      "prerequisite": "course-022",
+      "revision": "3fd4e3889633150691120db8a83bec0f300cf8a75be492a2b947e04f9af50bab",
+      "chapter": "Future and modality"
+    },
+    {
+      "id": "grammar-045",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "May, might and could: possibility",
+      "prerequisite": "course-033",
+      "revision": "acf60a9ea81998b755c10063c1da5e306a89c3f4984aad9ac05e3c4e32ed1449",
+      "chapter": "Future and modality"
+    },
+    {
+      "id": "grammar-046",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Permission, prohibition and no obligation",
+      "prerequisite": "course-031",
+      "revision": "eccf19fe7589c300b0473a487730e1cb78b2c1d3c303eb96443166845213056b",
+      "chapter": "Future and modality"
+    },
+    {
+      "id": "grammar-047",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Needn't have versus didn't need to",
+      "prerequisite": "course-034",
+      "revision": "1d98d99d5e37e68fdd5e5f0e5f11578947a13213a010f2c126819f0ce501263b",
+      "chapter": "Future and modality"
+    },
+    {
+      "id": "grammar-048",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Modal remoteness and politeness",
+      "prerequisite": "course-030",
+      "revision": "ccb0516d1c7c9ab1660c0521751caaebd026d9dbaaaf9697ddfea30325aab536",
+      "chapter": "Future and modality"
+    },
+    {
+      "id": "grammar-049",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Transitive and intransitive verb patterns",
+      "prerequisite": "grammar-002",
+      "revision": "e3bcc76a4e0943f235107e34f8b68df2e9b5331ecb21aabb9241d0f9ebb094b0",
+      "chapter": "Verb patterns and complements"
+    },
+    {
+      "id": "grammar-050",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Ditransitive verbs and to/for alternatives",
+      "prerequisite": "grammar-049",
+      "revision": "ca7f91a508c7e67a063ffa7964f27073510a5f46a59f1eb1c9ce9774a12e5e76",
+      "chapter": "Verb patterns and complements"
+    },
+    {
+      "id": "grammar-051",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Linking verbs and object complements",
+      "prerequisite": "grammar-002",
+      "revision": "076579bcf70b33845fb73cf338eaa2ee787333052fb85de4011aa1bec54d4a34",
+      "chapter": "Verb patterns and complements"
+    },
+    {
+      "id": "grammar-052",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Verb plus preposition complements",
+      "prerequisite": "grammar-049",
+      "revision": "da9e48531a0fdfdb2d66f62a86021cc72ce6dff236ebe9c058b5cb5a99db0db5",
+      "chapter": "Verb patterns and complements"
+    },
+    {
+      "id": "grammar-053",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Phrasal verbs: separability and particles",
+      "prerequisite": "grammar-052",
+      "revision": "57c8923ccfa534d6bec85b24d83c9a4cb20b6dd47e9ec5a3d20857f139f0a1c6",
+      "chapter": "Verb patterns and complements"
+    },
+    {
+      "id": "grammar-054",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Object plus infinitive and bare infinitive",
+      "prerequisite": "course-046",
+      "revision": "ad080de94fb1d5b908d577ff0bae3ba1ef47e4a0ebf724ba6ce1ea9d9674322a",
+      "chapter": "Verb patterns and complements"
+    },
+    {
+      "id": "grammar-055",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Gerund-participial clauses as subjects",
+      "prerequisite": "course-045",
+      "revision": "f349d0af2113137995f1a5a29b228e558f9ed290b24337ac26b97ae3f7f59166",
+      "chapter": "Nonfinite forms and voice"
+    },
+    {
+      "id": "grammar-056",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Perfect and passive infinitives and gerunds",
+      "prerequisite": "course-042",
+      "revision": "3fd6a1c2a9f3eacde415bf9d2c096ec55e8285a2e7b6dd9f9d719eaccaeb2f20",
+      "chapter": "Nonfinite forms and voice"
+    },
+    {
+      "id": "grammar-057",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Passive agent, by-phrase and instrument",
+      "prerequisite": "course-041",
+      "revision": "dafe8efe44759b1f5aff3fb1bace062cf3b4deea9face883396cb75453e06820",
+      "chapter": "Nonfinite forms and voice"
+    },
+    {
+      "id": "grammar-058",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Get-passive and result states",
+      "prerequisite": "course-041",
+      "revision": "3fba4bfe612225498c0a4b8274399ed74adafc41017fa8df63a47e6cedbd85fe",
+      "chapter": "Nonfinite forms and voice"
+    },
+    {
+      "id": "grammar-059",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Reporting passives and raising",
+      "prerequisite": "course-042",
+      "revision": "45f2505fa77e647b0b3901589da33855afb174037030063d232adcbc6b3ff655",
+      "chapter": "Nonfinite forms and voice"
+    },
+    {
+      "id": "grammar-060",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Reduced relatives versus participle adjuncts",
+      "prerequisite": "course-054",
+      "revision": "9826f5af30c1d1526d14b56a3250711373108c1d3fe340b9751c92f446e7c02d",
+      "chapter": "Nonfinite forms and voice"
+    },
+    {
+      "id": "grammar-061",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Coordination and clause boundaries",
+      "prerequisite": "grammar-001",
+      "revision": "4f377a68a48a973f1a2f401941a41f6364b9a5840c31c38f4734b89aecd3facd",
+      "chapter": "Clauses and sentence combining"
+    },
+    {
+      "id": "grammar-062",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Time clauses and sequence connectors",
+      "prerequisite": "grammar-043",
+      "revision": "39ea94560925ba23f9042e39e9c56678bbe491f4b663deadae628fd358109e01",
+      "chapter": "Clauses and sentence combining"
+    },
+    {
+      "id": "grammar-063",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Reason, purpose and result clauses",
+      "prerequisite": "course-053",
+      "revision": "b983c0d24e2e73b5c319db059f8d7156c9815e2f905ebd19598168103b59568f",
+      "chapter": "Clauses and sentence combining"
+    },
+    {
+      "id": "grammar-064",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Relative pronouns with prepositions",
+      "prerequisite": "course-044",
+      "revision": "188ff8df1e3e2e12ff88900ebb956d5055dc66efa85aa6c9a42e904c092f4d1b",
+      "chapter": "Clauses and sentence combining"
+    },
+    {
+      "id": "grammar-065",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Relative where, when, why and whose",
+      "prerequisite": "course-043",
+      "revision": "2f1403d52138c56cbad3ce1f42f6bdb296255f2a2284f880a9654315129f109d",
+      "chapter": "Clauses and sentence combining"
+    },
+    {
+      "id": "grammar-066",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Embedded declaratives and interrogatives",
+      "prerequisite": "course-052",
+      "revision": "81a054c7fca94d50830903d774aa8778ef69850db6a0d67e109eaed8faae4873",
+      "chapter": "Clauses and sentence combining"
+    },
+    {
+      "id": "grammar-067",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Unless, provided that and in case",
+      "prerequisite": "course-037",
+      "revision": "afccd50e909e31718d1f120fe6d2941ad67b12e9bf29711ee93f835ce310b684",
+      "chapter": "Conditionals and information structure"
+    },
+    {
+      "id": "grammar-068",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Wish, if only and hypothetical preferences",
+      "prerequisite": "course-038",
+      "revision": "7ae1f715f18981dc40c94726125ec5054eaba9993a205bb39d765141f809b080",
+      "chapter": "Conditionals and information structure"
+    },
+    {
+      "id": "grammar-069",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Conditional inversion: had, were and should",
+      "prerequisite": "course-040",
+      "revision": "01c0d1b980fee607a15574f3cd1e522f14e59f64a518ce3123a15514b6a2942e",
+      "chapter": "Conditionals and information structure"
+    },
+    {
+      "id": "grammar-070",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Extraposition with anticipatory it",
+      "prerequisite": "grammar-019",
+      "revision": "10e0039ea245ec5545391aa629a43a27414a6d9668bec8bbd77601460607d4b0",
+      "chapter": "Conditionals and information structure"
+    },
+    {
+      "id": "grammar-071",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Comparative clauses and proportional change",
+      "prerequisite": "course-036",
+      "revision": "f34de6d8712dbb6d078856499e071ec23aca88ec9e70cb29a2fa5e65bd655dac",
+      "chapter": "Conditionals and information structure"
+    },
+    {
+      "id": "grammar-072",
+      "skill": "Grammar",
+      "level": "C2",
+      "title": "Marked word order: fronting and end weight",
+      "prerequisite": "course-123",
+      "revision": "963e4481d41a1cdf05ea217cf2eaa3f26754099e72910e40589cdcb1be530b87",
+      "chapter": "Conditionals and information structure"
+    },
+    {
+      "id": "grammar-073",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Movement and spatial perspective",
+      "prerequisite": "course-017",
+      "revision": "261afb5e0bab4e30cc9479e35b4576f4ac9d461ba01aa722672fb59400d08582",
+      "chapter": "Prepositions and discourse"
+    },
+    {
+      "id": "grammar-074",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "At, on, in and time expressions",
+      "prerequisite": "course-016",
+      "revision": "1de1654fe89aac581aa811af55c01e9c99b4d357802be7c204b55aa82609772f",
+      "chapter": "Prepositions and discourse"
+    },
+    {
+      "id": "grammar-075",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "By, until, during, for and within",
+      "prerequisite": "course-016",
+      "revision": "c1f1b7c7ded9604a7ddb52d62d0c01ec65b838cbe140f5281f9418968529bd02",
+      "chapter": "Prepositions and discourse"
+    },
+    {
+      "id": "grammar-076",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Adjective and noun preposition patterns",
+      "prerequisite": "grammar-052",
+      "revision": "ba923c605bae79b123f50f59446053b16657f2d1df1b68231df28afb25e398d0",
+      "chapter": "Prepositions and discourse"
+    },
+    {
+      "id": "grammar-077",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Conjunctive adverbs and cohesion",
+      "prerequisite": "grammar-061",
+      "revision": "6591acf7a086a04fca4d396529b6eb85efefeb2c7bbffb4eeff172fbaabe9d3a",
+      "chapter": "Prepositions and discourse"
+    },
+    {
+      "id": "grammar-078",
+      "skill": "Grammar",
+      "level": "C2",
+      "title": "Anaphora, cataphora and discourse deixis",
+      "prerequisite": "grammar-023",
+      "revision": "1d82c8abd046a9eb7c10bdf2bc92e2e258a1d97a990fbd2165f9ef1a659ac03c",
+      "chapter": "Prepositions and discourse"
+    },
+    {
+      "id": "grammar-079",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Capitalization, apostrophes and contractions",
+      "prerequisite": "grammar-011",
+      "revision": "aeeff206c1f5619d31274d7896f3ddd37413870250b4208404e24f724fe008ca",
+      "chapter": "Mechanics, register and editing"
+    },
+    {
+      "id": "grammar-080",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Comma, colon and semicolon",
+      "prerequisite": "course-060",
+      "revision": "f551762a36b6bda0bb056ba3d30379de35e6e2cb28e7e3794e3b027d0099ec52",
+      "chapter": "Mechanics, register and editing"
+    },
+    {
+      "id": "grammar-081",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Fragments, run-ons and comma splices",
+      "prerequisite": "grammar-061",
+      "revision": "a9bfee4a42f41b1c1b99745e9c8efe8051419d33b41638c4af508cb3853e8147",
+      "chapter": "Mechanics, register and editing"
+    },
+    {
+      "id": "grammar-082",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Modifier attachment and dangling participles",
+      "prerequisite": "grammar-060",
+      "revision": "76bca8a396a47cf197105bb06bbe7fce259bc2d486922a42a516faf71d02e2e4",
+      "chapter": "Mechanics, register and editing"
+    },
+    {
+      "id": "grammar-083",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Nominalization and grammatical metaphor",
+      "prerequisite": "grammar-012",
+      "revision": "df58f00b3aefe7270631e9c70acabf3fa8e53870220bb636d423f7e1796c1c6a",
+      "chapter": "Mechanics, register and editing"
+    },
+    {
+      "id": "grammar-084",
+      "skill": "Grammar",
+      "level": "C2",
+      "title": "Register, dialect variation and grammatical choices",
+      "prerequisite": "grammar-030",
+      "revision": "9a9cdec5c63f4ac3e9a57b46daa86660a1d4be7e9722d0a7741fdcc7a76e0357",
+      "chapter": "Mechanics, register and editing"
+    },
+    {
+      "id": "grammar-085",
+      "skill": "Grammar",
+      "level": "Pre-A1",
+      "title": "Identifying a complete English sentence",
+      "prerequisite": "grammar-001",
+      "revision": "4d0a7265b67dae3179192e3ebb51d4ec15ada630b93ea1075b5bb249870efedb",
+      "chapter": "Foundations and syntax"
+    },
+    {
+      "id": "grammar-086",
+      "skill": "Grammar",
+      "level": "A2",
+      "title": "Interjections and conversational markers",
+      "prerequisite": "grammar-005",
+      "revision": "bfaeea24f150f5966b3dfabb73c760e45ddd1616d7782ee6844a114371b8b17a",
+      "chapter": "Foundations and syntax"
+    },
+    {
+      "id": "grammar-087",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Plural-only nouns and pair expressions",
+      "prerequisite": "course-004",
+      "revision": "75015ec2a6ed49a150cb90d273026e772dca01bda08079eae947b2d7010089c1",
+      "chapter": "Nouns and word formation"
+    },
+    {
+      "id": "grammar-088",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Articles with institutions, meals and geography",
+      "prerequisite": "grammar-013",
+      "revision": "8a810357b7dd875ccde0a90ff06c6e7f6f34bc8b20b8c7d0c9ac67ee5fc043bd",
+      "chapter": "Articles and determiners"
+    },
+    {
+      "id": "grammar-089",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Singular they and inclusive reference",
+      "prerequisite": "grammar-020",
+      "revision": "6e4cfd66abd90b72dc396496dfb809ab96899528a34f9c638bf9a8d093144be4",
+      "chapter": "Pronouns and reference"
+    },
+    {
+      "id": "grammar-090",
+      "skill": "Grammar",
+      "level": "B1",
+      "title": "Adjective complements and degree plus infinitive",
+      "prerequisite": "grammar-029",
+      "revision": "f087f42df810a4501964f4d5617d4d60699e6d603db98deabc5100b31cc02979",
+      "chapter": "Adjectives and adverbs"
+    },
+    {
+      "id": "grammar-091",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Agreement with quantified subjects",
+      "prerequisite": "grammar-031",
+      "revision": "776699db7e9347c7bd5a5e6744bddbac4977a540fbd7bd6203d78099a1d875a6",
+      "chapter": "Agreement, negation and questions"
+    },
+    {
+      "id": "grammar-092",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Auxiliary chain: modal, perfect, progressive and passive",
+      "prerequisite": "grammar-006",
+      "revision": "09eebf97f5c964f8c11e6abc3e2cdaf2b702034623d1020b795315d8248dd3a1",
+      "chapter": "Tense and aspect"
+    },
+    {
+      "id": "grammar-093",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Future perfect continuous",
+      "prerequisite": "course-029",
+      "revision": "1f18d3d693bbd36dc919439cdeb0e5aa3e3d61ec703af9cd958e376d00d0cf1b",
+      "chapter": "Tense and aspect"
+    },
+    {
+      "id": "grammar-094",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Would for repeated past actions",
+      "prerequisite": "course-121",
+      "revision": "cc48a62235147d62ddd8dbe34dfde075caf21f68627cbb9fdf964cc2fd4fc146",
+      "chapter": "Future and modality"
+    },
+    {
+      "id": "grammar-095",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Reporting verb complement patterns",
+      "prerequisite": "course-048",
+      "revision": "1c40af93f7159fb3600ebdd5e12fe40e7bac5aa453fe3579d10e200bbbe3d677",
+      "chapter": "Verb patterns and complements"
+    },
+    {
+      "id": "grammar-096",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Control and raising in infinitive clauses",
+      "prerequisite": "grammar-054",
+      "revision": "04d56eda6f77355e96c4b5c99872dca808bce972e750a49abec6b19452f50e00",
+      "chapter": "Nonfinite forms and voice"
+    },
+    {
+      "id": "grammar-097",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Apposition and supplementary noun phrases",
+      "prerequisite": "course-044",
+      "revision": "ac16602f2e1c898a7912075a615a7ff7924149232b2de824893c285f40fdc67b",
+      "chapter": "Clauses and sentence combining"
+    },
+    {
+      "id": "grammar-098",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Reported speech: time and viewpoint",
+      "prerequisite": "course-048",
+      "revision": "8aea0880c392127a866ec15bf4b1543765b1f01efad58c4065131ecdb0fe8f7d",
+      "chapter": "Clauses and sentence combining"
+    },
+    {
+      "id": "grammar-099",
+      "skill": "Grammar",
+      "level": "C1",
+      "title": "Indicative, imperative and irrealis mood",
+      "prerequisite": "course-056",
+      "revision": "5532b040825749bf081945487fa8d4c976a110076707854e4b9acadba8bb350f",
+      "chapter": "Conditionals and information structure"
+    },
+    {
+      "id": "grammar-100",
+      "skill": "Grammar",
+      "level": "B2",
+      "title": "Hyphens, dashes and parentheses",
+      "prerequisite": "course-060",
+      "revision": "c140d88b7747007c9acc57098e9d686495e707f276f5c33d61792079caed78a9",
+      "chapter": "Mechanics, register and editing"
+    },
+    {
+      "id": "sch-001",
+      "skill": "Vocabulary",
+      "level": "B2",
+      "title": "Research methods: evidence and measurement",
+      "prerequisite": "course-155",
+      "revision": "28c1bdcac8c02fc9b81dccae21c9e7215518b3ab63d6310d36c9320cc0d9a381",
+      "chapter": null
+    },
+    {
+      "id": "sch-002",
+      "skill": "Vocabulary",
+      "level": "B2",
+      "title": "Argumentation: concessions and counterclaims",
+      "prerequisite": "course-158",
+      "revision": "7d26b132d0f9b650d5d5c362e9d029d312b9469da9259bd3c05d886875085fbd",
+      "chapter": null
+    },
+    {
+      "id": "sch-003",
+      "skill": "Vocabulary",
+      "level": "B2",
+      "title": "Academic data and trends",
+      "prerequisite": "course-155",
+      "revision": "6839a3f7bff89a875c24b97ed7328f2d4c4e774824bfbf5c2a2c72f262096884",
+      "chapter": null
+    },
+    {
+      "id": "sch-004",
+      "skill": "Reading",
+      "level": "B2",
+      "title": "Extended reading: cooling the city",
+      "prerequisite": "course-078",
+      "revision": "47bff782f721307ba7a2babd137a28cbda25604367086a5ba3cc98c606bba930",
+      "chapter": null
+    },
+    {
+      "id": "sch-005",
+      "skill": "Reading",
+      "level": "B2",
+      "title": "Extended reading: university access and retention",
+      "prerequisite": "course-076",
+      "revision": "699dd0857714fb544e15510700212b54c1307aac4a500232ac23d19d6c071d7a",
+      "chapter": null
+    },
+    {
+      "id": "sch-006",
+      "skill": "Listening",
+      "level": "B2",
+      "title": "Academic talk: distinguishing findings and hypotheses",
+      "prerequisite": "course-085",
+      "revision": "c4d90a56054a49f994221c46139cc7b32b3fa8732202c6567ff4d1871792c986",
+      "chapter": null
+    },
+    {
+      "id": "sch-007",
+      "skill": "Listening",
+      "level": "B2",
+      "title": "Campus conversation: resolving a scheduling conflict",
+      "prerequisite": "course-081",
+      "revision": "c108b2592b549e2abd300ed446a81fab5a0625ed3e8e0dc17bbafb46034701a4",
+      "chapter": null
+    },
+    {
+      "id": "sch-008",
+      "skill": "Writing",
+      "level": "B2",
+      "title": "IELTS Task 2: develop a defensible position",
+      "prerequisite": "course-091",
+      "revision": "1d5b112d74461c5bb7046e72077634e4dbda70e24b5e10d982d33800d89a3710",
+      "chapter": null
+    },
+    {
+      "id": "sch-009",
+      "skill": "Writing",
+      "level": "B2",
+      "title": "IELTS Task 1: describe a table without inventing causes",
+      "prerequisite": "course-134",
+      "revision": "4d4df4422170d89fd37a156156c5d04aafee9d1dc4f6664a76aa506970a20765",
+      "chapter": null
+    },
+    {
+      "id": "sch-010",
+      "skill": "Writing",
+      "level": "B2",
+      "title": "IELTS Task 2: revise a weak paragraph",
+      "prerequisite": "course-095",
+      "revision": "d629a9373c536f774611a0df12f59a27e81b92a96176a3986d1270a4ba952e87",
+      "chapter": null
+    },
+    {
+      "id": "sch-011",
+      "skill": "Speaking",
+      "level": "B2",
+      "title": "IELTS Speaking: extend an answer without memorizing",
+      "prerequisite": "course-100",
+      "revision": "7e604365f61cd54054c1219e13d8b0529f0018cf20d06fb79a484d971ed70e4d",
+      "chapter": null
+    },
+    {
+      "id": "sch-012",
+      "skill": "Speaking",
+      "level": "B2",
+      "title": "Academic discussion: explain and challenge politely",
+      "prerequisite": "course-102",
+      "revision": "aa8f3f016f06b966d6a71516698de337a1e42caf248cbc25f363a5e47238e24b",
+      "chapter": null
+    },
+    {
+      "id": "sch-013",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Complete the Words: morphology and context",
+      "prerequisite": "course-066",
+      "revision": "00cc334676a061de79010b22113316df0b9a7de1435084fe2f4b05e5d1fb460f",
+      "chapter": null
+    },
+    {
+      "id": "sch-014",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Read in Daily Life: campus notices",
+      "prerequisite": "course-072",
+      "revision": "1eefe534931789faf26fde77a91cd2922b839ffded796dbb1995691d010708e1",
+      "chapter": null
+    },
+    {
+      "id": "sch-015",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Read an Academic Passage: causal reasoning",
+      "prerequisite": "sch-004",
+      "revision": "f073562b0980a112c1d84eefeb3e30b7a2d7e265f67645e007976d9fbf408346",
+      "chapter": null
+    },
+    {
+      "id": "sch-016",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Listen and Choose a Response: pragmatic meaning",
+      "prerequisite": "course-082",
+      "revision": "db1c448258aaec46d557ec42bd1e6dabb3a4254de36911f4ce27b9d248752468",
+      "chapter": null
+    },
+    {
+      "id": "sch-017",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Listen to an Announcement: changed arrangements",
+      "prerequisite": "course-081",
+      "revision": "ac026260b1ba41ed7215c123119e89f885961a8c6a2f7a51a2494fc7fbf5d549",
+      "chapter": null
+    },
+    {
+      "id": "sch-018",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Listen to a Conversation: infer the next action",
+      "prerequisite": "sch-007",
+      "revision": "4d35302491fb34cdeb990a16afa90eb2e6a3d7b1c9d3e91bf9c3a71e94304bc3",
+      "chapter": null
+    },
+    {
+      "id": "sch-019",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Listen to an Academic Talk: structure and examples",
+      "prerequisite": "sch-006",
+      "revision": "b5225646c5d30a94392e2ff367c762bcf1b05fd221a98ecb95dd90fe1da73ded",
+      "chapter": null
+    },
+    {
+      "id": "sch-020",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Build a Sentence: word order and complements",
+      "prerequisite": "grammar-002",
+      "revision": "c95ed5bc88e2896eca13a1aa3861efef58d2e23b7235c66da00cf3356a2e7e98",
+      "chapter": null
+    },
+    {
+      "id": "sch-021",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Write an Email: clear purpose and request",
+      "prerequisite": "course-090",
+      "revision": "a46168308f8dacffb6c1c1c85131e167caf0f269e1e349c1475b4f83d62eec42",
+      "chapter": null
+    },
+    {
+      "id": "sch-022",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Write for an Academic Discussion: extend the debate",
+      "prerequisite": "course-131",
+      "revision": "7f01d780e5fff4b32035700647357b43776354b7fdcaa9832648aa14ddfd3ae7",
+      "chapter": null
+    },
+    {
+      "id": "sch-023",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Listen and Repeat: intelligible speech",
+      "prerequisite": "course-110",
+      "revision": "52e830e2069c1f3173bbb43e72846acedaeee81ec21b16e52125e454f4be4cc2",
+      "chapter": null
+    },
+    {
+      "id": "sch-024",
+      "skill": "TOEFL",
+      "level": "B2",
+      "title": "Take an Interview: answer with relevant detail",
+      "prerequisite": "course-101",
+      "revision": "3c97b542d6053427d70e8a87899111e04079416d72e92e1f594f691c1314edcb",
+      "chapter": null
+    },
+    {
+      "id": "sch-025",
+      "skill": "Scholarship",
+      "level": "B2",
+      "title": "Statement of purpose: fit and evidence",
+      "prerequisite": "course-094",
+      "revision": "e326d94a3257d3c66f95d9ea30ae06901536ac6c5235b7bcec38383394ab1fd3",
+      "chapter": null
+    },
+    {
+      "id": "sch-026",
+      "skill": "Scholarship",
+      "level": "B2",
+      "title": "Interview: evidence-based personal answers",
+      "prerequisite": "course-101",
+      "revision": "32641b8179b0df14f074c8d7956e553ee5a13fa33f9164608ce2b011038d617f",
+      "chapter": null
+    },
+    {
+      "id": "sch-027",
+      "skill": "Scholarship",
+      "level": "B2",
+      "title": "Research proposal: question, method and feasibility",
+      "prerequisite": "sch-001",
+      "revision": "b57c1baf7b1bcef94060a46bbc5d64f58f70d92d5d5e963bb21ad2803b940e54",
+      "chapter": null
+    },
+    {
+      "id": "sch-028",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Academic Reading: True, False and Not Given",
+      "prerequisite": "course-132",
+      "revision": "d8087832fd0ce90394bf4357cb72696e199940527be56b7250f6e05881461d4e",
+      "chapter": null
+    },
+    {
+      "id": "sch-029",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Academic Reading: matching headings and paragraph purpose",
+      "prerequisite": "course-133",
+      "revision": "636da6e5679f848b84df2c0f2a0296f6904a47017f9ab9abf97d4e5a401aa8bc",
+      "chapter": null
+    },
+    {
+      "id": "sch-030",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Academic Reading: matching information and summaries",
+      "prerequisite": "course-073",
+      "revision": "03d3c8aeccea55524b45e44ef9d180b1cb6e008c0c378b6e287ee274cb6ccd18",
+      "chapter": null
+    },
+    {
+      "id": "sch-031",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Listening: form completion and corrections",
+      "prerequisite": "course-080",
+      "revision": "131783e8fd1cec49ef18d36830cf922dbc80fc987700bec38b5cb4b1c191ad88",
+      "chapter": null
+    },
+    {
+      "id": "sch-032",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Listening: map and route language",
+      "prerequisite": "course-083",
+      "revision": "f4b823a087bf1ae780522a34620c1b35e27961b9712fb28cbe78e9925b03de4f",
+      "chapter": null
+    },
+    {
+      "id": "sch-033",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Academic Writing Task 1: compare stages in a process",
+      "prerequisite": "course-134",
+      "revision": "2c5f523adb55cfdbfb074cf626cfca2a01509db6b85e2bab65ddc7c75844cc7c",
+      "chapter": null
+    },
+    {
+      "id": "sch-034",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Academic Writing Task 2: discuss both views and give an opinion",
+      "prerequisite": "sch-008",
+      "revision": "dab6183557f161ba15ff2c66cb590c0038fe2a9a28db64c20883f898d2a41580",
+      "chapter": null
+    },
+    {
+      "id": "sch-035",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Speaking Part 2: organize a sustained response",
+      "prerequisite": "course-136",
+      "revision": "6648876e458ce99c9fc190ab4053aea9e0be33e8697e5b00b9665c68671ff1e7",
+      "chapter": null
+    },
+    {
+      "id": "sch-036",
+      "skill": "IELTS",
+      "level": "B2",
+      "title": "Speaking Part 3: abstract reasoning and qualification",
+      "prerequisite": "sch-011",
+      "revision": "b43ddf7d32dcb59e8e351128c12ace28716c17e5060a706f40f025e7ea86991f",
+      "chapter": null
     }
   ]
 }

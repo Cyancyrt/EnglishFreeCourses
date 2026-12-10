@@ -1,3 +1,23 @@
+# EnglishPro v2.3.0 — Examination & Score Evidence
+
+New 40-item IELTS Academic Reading section, experimental two-stage TOEFL Reading routing, diagnostic marks and Exam score lab with external benchmarks. No empirical score predictor is shipped. See [method, evidence and limitations](EXAM_SCORE_EVIDENCE.md).
+
+Open **Mock examinations** for the new forms and **Exam score lab** for score evidence. All existing lessons and optimized storage are retained.
+
+204 Python tests, 58 legacy and 10 new Chromium checks passed. See EXAM_SCORE_EVIDENCE.md. Native APK and validated score model not yet available.
+
+## Historical records
+
+# EnglishPro v2.2.0 — Scholarship Preparation & Mini Glossary
+
+36 additional original learning units, 58 new formative questions, 293 glossary definitions, contextual mini-dictionaries across 296 course and 63 legacy lessons. Goal-oriented progress for IELTS Academic 7.5+ / TOEFL iBT 5.5+ is not a score prediction. [Scope, evidence and limitations](SCHOLARSHIP_GLOSSARY.md).
+
+Open **English course** for the scholarship panel; choose IELTS or TOEFL in your profile. In each lesson, use **Mini kamus** to jump to concise Indonesian explanations at the bottom.
+
+197 Python regression tests and 20 Chromium checks passed. Native APK/device acceptance and full WordNet import not verified. See SCHOLARSHIP_GLOSSARY.md.
+
+## Historical records
+
 # Phase 8 test evidence — v1.0.0
 
 - Baseline v0.8.0: 147/147 (32.073 s) in output/phase8_baseline_tests.log. After initial fixes, 147/147 (33.566 s) in output/phase8_iteration_tests.log. Final suite **156/156** in test_results.txt (35.218 s; 147 prior +9 new); output/phase8_test_exit.txt = 0. Updated old fixture to use separate rights/pedagogy reviewer labels to exercise the stricter contract; no tests removed.

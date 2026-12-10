@@ -12,6 +12,7 @@ from .catalog import Catalog,TRACKS,KINDS,fingerprint,safe_item
 import governance
 from .security import BoundedBodyMiddleware
 from .lesson_plus import guide
+from .glossary import for_lesson
 from .dictionary import search as dictionary_search
 
 class Model(BaseModel): model_config=ConfigDict(extra='forbid')
@@ -39,7 +40,7 @@ def create_app(content_db=ROOT/'output/content.sqlite',app_db=ROOT/'runtime/app.
     content_db=Path(content_db);app_db=Path(app_db);migrate(app_db)
     with connect(content_db) as db: governance.setup(db)
     catalog=Catalog(content_db,mode)
-    app=FastAPI(title='EnglishPro',version='2.0.0',docs_url=None,redoc_url=None,openapi_url=None)
+    app=FastAPI(title='EnglishPro',version='2.4.0',docs_url=None,redoc_url=None,openapi_url=None)
     app.add_middleware(TrustedHostMiddleware,allowed_hosts=allowed_hosts or ['localhost','127.0.0.1','testserver'])
     web=ROOT/'englishpro/web';app.mount('/assets',StaticFiles(directory=web/'assets'),name='assets')
     app.add_middleware(BoundedBodyMiddleware)
@@ -76,7 +77,7 @@ def create_app(content_db=ROOT/'output/content.sqlite',app_db=ROOT/'runtime/app.
     @app.get('/')
     def home():return FileResponse(web/'index.html')
     @app.get('/api/config')
-    def config():return {'version':'2.0.0','mode':mode,'registration_open':mode=='preview' or catalog.counts()['total']>0,'official_exam':False}
+    def config():return {'version':'2.4.0','mode':mode,'registration_open':mode=='preview' or catalog.counts()['total']>0,'official_exam':False}
     @app.get('/api/health')
     def health():
         with connect(content_db,True) as c,connect(app_db) as a:c.execute('SELECT 1 FROM draft_items LIMIT 1').fetchone();a.execute('SELECT 1 FROM users LIMIT 1').fetchone()
@@ -136,6 +137,7 @@ def create_app(content_db=ROOT/'output/content.sqlite',app_db=ROOT/'runtime/app.
         r['progress']=dict(p) if p else {'completed':False,'saved':False}
         extra=guide(r,mode)
         if extra:r['lesson_guide']=extra
+        if r['kind']=='lesson':r['glossary']=for_lesson({**r['payload'],**(extra or {}),'skill':r['skill'].title()})
         return r
     @app.get('/api/vocabulary')
     def vocabulary(request:Request,q:str=Query('',max_length=120),offset:int=Query(0,ge=0,le=1000000),limit:int=Query(24,ge=1,le=100)):
@@ -277,4 +279,8 @@ def create_app(content_db=ROOT/'output/content.sqlite',app_db=ROOT/'runtime/app.
     mount_placement(app,auth,catalog,content_db,app_db,mode)
     from .course import mount as mount_course
     mount_course(app,auth,app_db,mode)
+    from .exam_readiness import mount as mount_exam_readiness
+    mount_exam_readiness(app,auth,app_db,mode)
+    from .reference import mount as mount_reference
+    mount_reference(app,auth,mode)
     return app

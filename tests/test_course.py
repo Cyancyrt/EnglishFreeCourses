@@ -15,7 +15,7 @@ class CourseTests(unittest.TestCase):
     def register(self,client,name):
         r=client.post('/api/register',headers={'X-EnglishPro':'1'},json={'username':name,'display_name':name,'password':'course-password-123'});self.assertEqual(r.status_code,201,r.text);return {'X-EnglishPro':'1','X-CSRF-Token':r.json()['csrf']}
     def test_content_inventory(self):
-        self.assertEqual(len(LESSONS),160);self.assertEqual(len(BY_ID),160);self.assertEqual(len(BY_TITLE),160);self.assertEqual(set(r['level'] for r in LESSONS),set(LEVELS));self.assertEqual(sum(len(r['questions']) for r in LESSONS),207);self.assertEqual(sum(len(r.get('lexical',[])) for r in LESSONS),150)
+        self.assertEqual(len(LESSONS),296);self.assertEqual(len(BY_ID),296);self.assertEqual(len(BY_TITLE),296);self.assertEqual(set(r['level'] for r in LESSONS),set(LEVELS));self.assertEqual(sum(len(r['questions']) for r in LESSONS),365);self.assertEqual(sum(len(r.get('lexical',[])) for r in LESSONS),180)
         seen=set()
         for r in LESSONS:
             self.assertEqual(r['revision'],hashlib.sha256(json.dumps({k:v for k,v in r.items() if k!='revision'},sort_keys=True,ensure_ascii=False).encode()).hexdigest())

@@ -1,0 +1,26 @@
+{
+  "passed": 20,
+  "checks": [
+    "Course catalogue and recommendation visible",
+    "Skill and text filter",
+    "Expanded core rules and examples",
+    "Incorrect answers show explanation",
+    "Correct answers also show explanation",
+    "Back and persisted completion",
+    "Thematic bilingual lexical entries",
+    "Long passage and multiple questions",
+    "Writing model and checklist",
+    "Reader responsive at five widths",
+    "Mobile vocabulary layout",
+    "Grammar chapter filter",
+    "Deep grammar rules and references",
+    "Grammar reader screenshots",
+    "Grammar responsive at four widths",
+    "Target dashboard and transparent evidence",
+    "Course contextual glossary and jump",
+    "Responsive glossary disclosure",
+    "Legacy lesson glossary",
+    "Long TTS text passed to mocked native bridge (not device audio)"
+  ],
+  "errors": []
+}

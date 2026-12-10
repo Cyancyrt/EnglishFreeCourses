@@ -1,6 +1,44 @@
-# EnglishPro v2.0.0 — Curriculum Expansion
+# EnglishPro v2.4.0 — Reference Library
 
-160 new original draft learning units; 207 new objective checks; placement-linked course recommendations. Existing library and exam bank retained. [Scope and validation](COURSE_EXPANSION.md).
+Additive update: 561 bilingual reference entries in 19 tables, recall mode, search, filters and browser-local memorization marks. See [REFERENCE_LIBRARY.md](REFERENCE_LIBRARY.md) for usage, upgrade steps and verification limits. The original v2.3.0 documentation follows below.
+
+# EnglishPro v2.3.0 — Examination & Score Evidence
+
+New 40-item IELTS Academic Reading section, experimental two-stage TOEFL Reading routing, diagnostic marks and Exam score lab with external benchmarks. No empirical score predictor is shipped. See [method, evidence and limitations](EXAM_SCORE_EVIDENCE.md).
+
+Open **Mock examinations** for the new forms and **Exam score lab** for score evidence. All existing lessons and optimized storage are retained.
+
+![Exam reader](docs/previews/exam-reader-desktop.png)
+
+![Score lab — simulated benchmark](docs/previews/exam-lab-desktop.png)
+
+| Mobile exam | Mobile score lab |
+|---|---|
+| ![Exam](docs/previews/exam-reader-mobile.png) | ![Lab](docs/previews/exam-lab-mobile.png) |
+
+## Historical documentation
+
+# EnglishPro v2.2.0 — Scholarship Preparation & Mini Glossary
+
+36 additional original learning units, 58 new formative questions, 293 glossary definitions, contextual mini-dictionaries across 296 course and 63 legacy lessons. Goal-oriented progress for IELTS Academic 7.5+ / TOEFL iBT 5.5+ is not a score prediction. [Scope, evidence and limitations](SCHOLARSHIP_GLOSSARY.md).
+
+Open **English course** for the scholarship panel; choose IELTS or TOEFL in your profile. In each lesson, use **Mini kamus** to jump to concise Indonesian explanations at the bottom.
+
+![Scholarship goal](docs/previews/scholarship-goal.png)
+
+| Desktop glossary | Mobile glossary |
+|---|---|
+| ![Desktop](docs/previews/glossary-desktop.png) | ![Mobile](docs/previews/glossary-mobile.png) |
+
+## Historical v2.1.0 and earlier documentation
+
+# EnglishPro v2.1.0 — Grammar Foundations & Advanced Reference
+
+166 grammar units across 14 chapters, including 100 new original lessons, 100 checks, 200 explained examples, and prerequisite links. Total 260 structured course units. Existing library and exam bank retained. [Grammar research, scope and validation](GRAMMAR_EXPANSION.md).
+
+![Grammar reference and lesson](docs/previews/grammar-deep.png)
+
+Previous curriculum expansion: [v2.0.0 scope](COURSE_EXPANSION.md).
 
 ### Course previews
 

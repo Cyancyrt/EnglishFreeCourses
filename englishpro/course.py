@@ -5,7 +5,10 @@ from pydantic import BaseModel,ConfigDict,Field
 from pydantic import StrictInt
 from .core import connect
 from .course_data import LESSONS
+from .grammar_data import CHAPTERS, LEGACY_CHAPTERS
 from .placement import estimate
+from .glossary import for_lesson
+from .scholarship_data import LESSONS as SCHOLARSHIP_LESSONS
 
 LEVELS=('Pre-A1','A1','A2','B1','B2','C1','C2')
 BY_ID={r['id']:r for r in LESSONS}
@@ -31,7 +34,7 @@ def mount(app,auth,app_db,mode):
     def progress(db,uid):
         return {x['lesson_id']:dict(x) for x in db.execute('SELECT lesson_id,revision,attempts,best,last_choices FROM course_progress WHERE user_id=?',(uid,)) if x['lesson_id'] in BY_ID and x['revision']==BY_ID[x['lesson_id']]['revision']}
     def card(r,p):
-        return {**{k:r[k] for k in ('id','title','skill','level','prerequisite')},'questions':len(r['questions']),'attempts':p.get('attempts',0),'best':p.get('best',0),'complete':p.get('best',-1)==len(r['questions'])}
+        return {**{k:r[k] for k in ('id','title','skill','level','prerequisite')},'chapter':r.get('chapter',LEGACY_CHAPTERS.get(r['id'])),'questions':len(r['questions']),'attempts':p.get('attempts',0),'best':p.get('best',0),'complete':p.get('best',-1)==len(r['questions']),'scholarship':r['id'].startswith('sch-')}
     def recommendations(db,uid,track,p):
         record=db.execute("SELECT items,answers FROM placement_attempts WHERE user_id=? AND mode=? AND state='finished'",(uid,mode)).fetchone()
         result=[];seen=set()
@@ -63,17 +66,48 @@ def mount(app,auth,app_db,mode):
             for r in sorted(LESSONS,key=lambda r:LEVELS.index(r['level'])):
                 if not card(r,p.get(r['id'],{}))['complete']:add(r,'Materi lanjutan yang belum diselesaikan');break
         return result[:18]
+    def scholarship_status(db,uid,track,p):
+        # Counts refer to distinct original teaching lessons, not official test scores.
+        selected=track if track in ('IELTS','TOEFL') else None
+        groups={k:[] for k in ('Vocabulary','Reading','Listening','Writing','Speaking','Scholarship','TOEFL','IELTS')}
+        for r in SCHOLARSHIP_LESSONS:
+            groups[r['skill']].append(r)
+        evidence=[]
+        for skill,rows in groups.items():
+            if selected and skill in ('IELTS','TOEFL') and skill!=selected:continue
+            done=[r for r in rows if card(r,p.get(r['id'],{}))['complete']]
+            tried=[r for r in rows if p.get(r['id'],{}).get('attempts',0)>0]
+            evidence.append({'skill':skill,'total':len(rows),'attempted':len(tried),'complete':len(done),'best_correct':sum(p.get(r['id'],{}).get('best',0) for r in rows),'question_total':sum(len(r['questions']) for r in rows)})
+        ordered=[];seen=set()
+        def add_target(r,reason):
+            if not r or r['id'] in seen or card(r,p.get(r['id'],{}))['complete']:return
+            seen.add(r['id'])
+            pre=BY_ID.get(r['prerequisite'])
+            if pre:add_target(pre,'Prasyarat sebelum '+r['title'])
+            ordered.append({**card(r,p.get(r['id'],{})),'reason':reason})
+        # Existing placement results guide which skills receive earlier practice.
+        record=db.execute("SELECT items,answers FROM placement_attempts WHERE user_id=? AND mode=? AND state='finished'",(uid,mode)).fetchone()
+        scores={}
+        if record:
+            for row in estimate(json.loads(record['items']),json.loads(record['answers'])):
+                if row['level'] is not None:scores[row['skill'].title()]=row['correct']/max(row['total'],1)
+        for group in sorted(evidence,key=lambda x:(x['skill'] not in scores,scores.get(x['skill'],0),x['complete']/max(1,x['total']))):
+            rows=groups[group['skill']]
+            rows=sorted(rows,key=lambda r:(p.get(r['id'],{}).get('attempts',0)==0, p.get(r['id'],{}).get('best',0)/max(1,len(r['questions']))))
+            first=next((r for r in rows if not card(r,p.get(r['id'],{}))['complete']),None)
+            if first:add_target(first,'Penguatan berdasarkan placement dan progres latihan; bukan estimasi skor')
+        return {'target':selected,'goals':{'IELTS':'7.5+','TOEFL':'5.5+'},'evidence':evidence,'recommended':ordered[:18],'official_score_estimate':None,'writing_speaking_evaluation':'self_review_only','calibrated':False}
     @app.get('/api/course')
     def index(request:Request):
         u=user(request)
         with connect(app_db) as db:
-            p=progress(db,u['id']);rec=recommendations(db,u['id'],u['track'],p)
-        return {'items':[card(r,p.get(r['id'],{})) for r in LESSONS],'recommended':rec,'levels':LEVELS,'status':'draft_preview'}
+            p=progress(db,u['id']);rec=recommendations(db,u['id'],u['track'],p);scholarship=scholarship_status(db,u['id'],u['track'],p)
+        return {'items':[card(r,p.get(r['id'],{})) for r in LESSONS],'recommended':rec,'levels':LEVELS,'chapters':CHAPTERS,'status':'draft_preview','scholarship':scholarship}
     @app.get('/api/course/{lesson_id}')
     def detail(lesson_id:str,request:Request):
         u=user(request);r=item(lesson_id)
         with connect(app_db) as db:p=progress(db,u['id']).get(lesson_id,{})
-        return {**{k:v for k,v in r.items() if k!='questions'},'questions':[{k:q[k] for k in ('stem','options')} for q in r['questions']],'progress':card(r,p),'prerequisite_title':BY_ID[r['prerequisite']]['title'] if r['prerequisite'] else None}
+        return {**{k:v for k,v in r.items() if k!='questions'},'questions':[{k:q[k] for k in ('stem','options')} for q in r['questions']],'progress':card(r,p),'glossary':for_lesson(r),'prerequisite_title':BY_ID[r['prerequisite']]['title'] if r['prerequisite'] else None}
     @app.post('/api/course/{lesson_id}/submit')
     def submit(lesson_id:str,data:Response,request:Request):
         u=user(request,True);r=item(lesson_id)

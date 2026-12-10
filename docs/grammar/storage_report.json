@@ -1,0 +1,70 @@
+{
+  "db": {
+    "before_bytes": 306180096,
+    "after_bytes": 110522368,
+    "tables": {
+      "content": {
+        "rows": 229284,
+        "sha256": "36a8d5deba9830911b657e3878f11707dfe25f6620f6cbec41400ca9cbf4f203"
+      },
+      "learning_catalog": {
+        "rows": 229284,
+        "sha256": "ef44f1f8093fdaeb22871b22d3632014b760186f570c134431686880f0e7175c"
+      },
+      "acquisition_history": {
+        "rows": 2,
+        "sha256": "5c655f359f7e6989dda702e890b6f13d7c3e3b6bb5677c4c2e2814ce3a6b9371"
+      },
+      "draft_items": {
+        "rows": 1445,
+        "sha256": "bb04a1f2dec508d1ab10e7d1c3d9dca3c1de4f5c8de2b3cb1fb86b68a008f3ea"
+      },
+      "review_events": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "starter_words": {
+        "rows": 1000,
+        "sha256": "2c77f6cebb4fc7f1f8057435569d2f69e9b1249052fa949b5ce165a4f95dca31"
+      },
+      "author_revisions": {
+        "rows": 1026,
+        "sha256": "749c004b4a0ef9247c3fa9f610cda36187830036b7155ef9b64c288c9be7642e"
+      },
+      "ep_dict_words": {
+        "rows": 153745,
+        "sha256": "64e8527501ad555034e59b6be51051d2966e421f8f5b504b37152ffa88de3da7"
+      },
+      "ep_dict_senses": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ep_dict_links": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ep_dict_order": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ep_dict_relations": {
+        "rows": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "ep_dict_meta": {
+        "rows": 7,
+        "sha256": "d34324f8eeabc7109a3e65c00adf7de1de2e33ca71bb742d810372267cce6fef"
+      }
+    }
+  },
+  "audio": {
+    "logical_audio": 1199,
+    "unique_audio": 1179,
+    "wav_bytes": 154793318,
+    "flac_bytes": 70224229,
+    "omitted_build_input_bytes": 12801366,
+    "pcm_verified": 1199
+  },
+  "payload_zip_bytes": 45780003,
+  "extracted_bytes": 112357495
+}

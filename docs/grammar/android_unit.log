@@ -1,0 +1,27 @@
+test_abis (test_release_signing.ReleaseTests.test_abis) ... ok
+test_badging (test_release_signing.ReleaseTests.test_badging) ... ok
+test_real_keystore (test_release_signing.ReleaseTests.test_real_keystore) ... Generating 3,072 bit RSA key pair and self-signed certificate (SHA384withRSA) with a validity of 10,000 days
+	for: CN=EnglishPro Release
+
+Warning:
+The JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using "keytool -importkeystore -srckeystore /tmp/tmp4nm6jc7w/release.jks -destkeystore /tmp/tmp4nm6jc7w/release.jks -deststoretype pkcs12".
+
+Warning:
+The JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using "keytool -importkeystore -srckeystore /tmp/tmp4nm6jc7w/release.jks -destkeystore /tmp/tmp4nm6jc7w/release.jks -deststoretype pkcs12".
+
+Warning:
+The JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using "keytool -importkeystore -srckeystore /tmp/tmp80_ozzxu/release.jks -destkeystore /tmp/tmp80_ozzxu/release.jks -deststoretype pkcs12".
+
+Warning:
+The JKS keystore uses a proprietary format. It is recommended to migrate to PKCS12 which is an industry standard format using "keytool -importkeystore -srckeystore /tmp/tmp80_ozzxu/release.jks -destkeystore /tmp/tmp80_ozzxu/release.jks -deststoretype pkcs12".
+ok
+test_signature (test_release_signing.ReleaseTests.test_signature) ... ok
+test_signing_env (test_release_signing.ReleaseTests.test_signing_env) ... ok
+test_bad_checksum (test_web_update.WebUpdate.test_bad_checksum) ... ok
+test_extra_entry_rejected (test_web_update.WebUpdate.test_extra_entry_rejected) ... ok
+test_refresh_and_preservation (test_web_update.WebUpdate.test_refresh_and_preservation) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.792s
+
+OK

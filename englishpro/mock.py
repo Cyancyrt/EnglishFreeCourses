@@ -10,6 +10,10 @@ from .core import ROOT,connect
 from .catalog import safe_item
 from .learning import check_response
 from . import toefl,ielts,toeic
+from .exam_forms import ITEMS as READING_B, ROUTING
+from .exam_readiness import points,form_hash
+# Specific remediation for the new independently authored forms; not a causal diagnosis.
+READING_LESSONS={'True / False / Not Given':'sch-028','Multiple choice':'course-076','Sentence completion':'sch-030','Complete the Words (mini)':'sch-013','Read in Daily Life':'sch-014','Read an Academic Passage':'sch-015'}
 BANK=json.loads((ROOT/'data/mock_tasks.json').read_text(encoding='utf8'))
 MODULES={'toefl':toefl,'ielts':ielts,'toeic':toeic}
 # Explicit per-task quotas, including the smaller ITP form and one IELTS prompt per part.
@@ -28,6 +32,8 @@ class Flag(BaseModel):
     item_id:str=Field(max_length=160);flagged:StrictBool
 
 def blueprint(exam,profile):
+    if (exam,profile)==('ielts','academic-reading-b'):return [dict(id='reading',name='Academic Reading B',seconds=3600,items=40,quota={'ac_reading_b':40})]
+    if (exam,profile)==('toefl','ibt-reading-routing'):return [dict(id='router',name='Reading · Router',seconds=480,items=6,quota={'routing_router':6}),dict(id='reading',name='Reading · Stage 2',seconds=480,items=6,quota={'routing_foundation':6})]
     p=MODULES[exam].PROFILES[profile];out=[]
     for sec,s in p['sections'].items():
         quota=QUOTAS.get((exam,profile,sec),{g:len(BANK[exam][g]) for g in s['task_groups']})
@@ -38,6 +44,9 @@ def blueprint(exam,profile):
 def mount(app,auth,catalog,content_db,app_db,mode):
     def fail(code,msg):raise HTTPException(code,msg)
     def resolve_item(db,exam,g,id,cache):
+        if g=='ac_reading_b':return READING_B.get(id) if exam=='ielts' and mode=='preview' else None
+        if g.startswith('routing_'):
+            item=ROUTING.get(id);return item if exam=='toefl' and mode=='preview' and item and item[0]['task']==g else None
         mod=MODULES[exam];r=catalog.get_row(db,id)
         if not r or r['kind']!='exercise' or r['exam_scope']!=exam.upper():return None
         p=json.loads(r['payload_json']);_,skill,typ=mod.TASKS[g]
@@ -50,19 +59,20 @@ def mount(app,auth,catalog,content_db,app_db,mode):
             pub['stimulus']=cache[sid]
         if (skill=='listening' or g in ('ibt_repeat','itp_integrated')) and pub.get('stimulus',{}).get('kind')!='transcript':return None
         return pub,p
-    def plan(exam,profile):
-        sections=[];cache={};missing=[]
+    def plan(exam,profile,cache=None):
+        sections=[];cache={} if cache is None else cache;missing=[]
         with connect(content_db,True) as db:
             for sec in blueprint(exam,profile):
                 slots=[]
                 for g,n in sec['quota'].items():
                     valid=[]
-                    for id in BANK[exam][g]:
+                    for id in (READING_B if g=='ac_reading_b' else [i for i,x in ROUTING.items() if x[0]['task']==g] if g.startswith('routing_') else BANK[exam][g]):
                         x=resolve_item(db,exam,g,id,cache)
                         if x:valid.append(x[0])
+                        if len(valid)>=n:break
                     if len(valid)<n:missing.append(dict(section=sec['id'],task=g,needed=n,available=len(valid)))
                     # Fixed form. Never fill quota with duplicates or a different task.
-                    slots.extend(dict(id=x['id'],revision=x['revision'],task=g) for x in valid[:n])
+                    slots.extend(dict(id=x['id'],revision=x['revision'],task=g,stimulus_revision=x.get('stimulus',{}).get('revision')) for x in valid[:n])
                 sections.append({**sec,'slots':slots})
         return sections,missing
     def owned(db,id,uid):
@@ -74,12 +84,12 @@ def mount(app,auth,catalog,content_db,app_db,mode):
         with connect(content_db,True) as db:
             for s in sec['slots']:
                 v=resolve_item(db,r['exam'],s['task'],s['id'],cache)
-                if not v or v[0]['revision']!=s['revision']:fail(409,'Content changed or withdrawn. Abandon this mock and start again.')
+                if not v or v[0]['revision']!=s['revision'] or ('stimulus_revision' in s and s['stimulus_revision']!=v[0].get('stimulus',{}).get('revision')):fail(409,'Content changed or withdrawn. Abandon this mock and start again.')
                 items.append(v)
         return items
     def close_section(db,r,reason):
         if r['state']!='active':return r
-        index=r['section_index'];sections=json.loads(r['sections']);sec=sections[index];answers=json.loads(r['answers']);results=json.loads(r['results']);feedback={};n=k=sub=submitted=answered=0
+        index=r['section_index'];sections=json.loads(r['sections']);sec=sections[index];answers=json.loads(r['answers']);results=json.loads(r['results']);feedback={};n=k=sub=submitted=answered=0;diagnostic_points=diagnostic_max=0;tasks={}
         for pub,p in resolve(r,index):
             id=pub['id'];v=answers.get(id);subject=p['exercise_type'] in ('essay','speaking');sub+=int(subject);n+=int(not subject)
             if v is None:f={'correct':None if subject else False,'unanswered':True,**({'rubric':p['rubric']} if subject else {'key':p['key'],'explanation':p['explanation']}),'official_score':False}
@@ -88,11 +98,19 @@ def mount(app,auth,catalog,content_db,app_db,mode):
                 if p['exercise_type']=='essay' and (r['exam']=='ielts' or (r['exam']=='toeic' and pub['task']=='wr_opinion')):
                     minimum=300 if r['exam']=='toeic' else 150 if pub['task'].endswith('_w1') else 250
                     f.update(word_count=len(v.split()),minimum_words=minimum,meets_word_target=len(v.split())>=minimum)
+            earned,possible=points(p,v);diagnostic_points+=earned;diagnostic_max+=possible
+            t=tasks.setdefault(pub['task_name'],dict(items=0,answered=0,points=0,maximum=0));t['items']+=1;t['answered']+=int(v is not None);t['points']+=earned;t['maximum']+=possible
+            if r['profile'] in ('academic-reading-b','ibt-reading-routing') and pub['task_name'] in READING_LESSONS:
+                f['related_course']=READING_LESSONS[pub['task_name']]
             feedback[id]=f
-        results.append(dict(section=sec['id'],reason=reason,objective_total=n,correct=k,accuracy=round(k/n*100,1) if n else None,subjective_total=sub,subjective_submitted=submitted,answered=answered,feedback=feedback))
+        results.append(dict(section=sec['id'],reason=reason,objective_total=n,correct=k,accuracy=round(k/n*100,1) if n else None,subjective_total=sub,subjective_submitted=submitted,answered=answered,feedback=feedback,diagnostic_points=diagnostic_points,diagnostic_max=diagnostic_max,tasks=tasks))
+        if r['profile']=='ibt-reading-routing' and index==0:
+            # Demonstration rule only; never treated as calibrated difficulty or official scoring.
+            route='advanced' if k>=4 else 'foundation';g='routing_'+route
+            sections[1].update(name='Reading · '+route.title()+' route',quota={g:6},slots=[dict(id=x[0]['id'],revision=x[0]['revision'],task=g,stimulus_revision=x[0].get('stimulus',{}).get('revision')) for x in ROUTING.values() if x[0]['task']==g])
         state='finished' if index==len(sections)-1 else 'between';now=int(time.time())
-        db.execute('UPDATE mock_attempts SET state=?,results=?,finished_at=?,deadline=NULL WHERE id=?',(state,json.dumps(results),now if state=='finished' else None,r['id']));return owned(db,r['id'],r['user_id'])
-    def payload(r,review=None):
+        db.execute('UPDATE mock_attempts SET state=?,results=?,sections=?,finished_at=?,deadline=NULL WHERE id=?',(state,json.dumps(results),json.dumps(sections),now if state=='finished' else None,r['id']));return owned(db,r['id'],r['user_id'])
+    def payload(r,review=None,compact=False):
         sections=json.loads(r['sections']);results=json.loads(r['results']);index=r['section_index'];state=r['state'];out=dict(id=r['id'],exam=r['exam'],profile=r['profile'],version=r['version'],state=state,section_index=index,sections=[{k:s[k] for k in ('id','name','seconds','items')} for s in sections],deadline=r['deadline'],server_now=int(time.time()),official_score=False,items=[],answers={},flags=[],feedback=None,summary=None)
         if state=='active' or state=='finished' and review is not None:
             j=index if state=='active' else review
@@ -101,19 +119,33 @@ def mount(app,auth,catalog,content_db,app_db,mode):
             if state=='finished':out['feedback']=results[j]['feedback']
         if state=='finished':
             total=sum(x['objective_total'] for x in results);correct=sum(x['correct'] for x in results)
-            out['summary']=dict(objective_total=total,correct=correct,accuracy=round(100*correct/total,1) if total else None,sections=[{k:v for k,v in x.items() if k!='feedback'} for x in results],subjective_total=sum(x['subjective_total'] for x in results),subjective_submitted=sum(x['subjective_submitted'] for x in results))
+            out['summary']=dict(form_hash=form_hash(sections),objective_total=total,correct=correct,accuracy=round(100*correct/total,1) if total else None,sections=[{k:v for k,v in x.items() if k!='feedback'} for x in results],subjective_total=sum(x['subjective_total'] for x in results),subjective_submitted=sum(x['subjective_submitted'] for x in results))
+        if compact and out['items']:
+            # Deduplicate repeated long passages/audio metadata in network responses.
+            stimuli={};items=[]
+            for item in out['items']:
+                item=dict(item);stim=item.pop('stimulus',None)
+                if stim:
+                    ref=stim['id']+':'+str(stim.get('revision',''));stimuli[ref]=stim;item['stimulus_ref']=ref
+                items.append(item)
+            out.update(items=items,stimuli=stimuli)
         return out
     @app.get('/api/mock/profiles')
     def profiles(request:Request):
-        auth(request);out=[]
+        auth(request);out=[];shared_stimuli={}
         for exam,mod in MODULES.items():
             for key,p in mod.PROFILES.items():
-                secs,missing=plan(exam,key);out.append(dict(exam=exam,profile=key,name=p['name'],version=p['version'],sections=[{k:s[k] for k in ('id','name','seconds','items')} for s in secs],available=not missing,missing=missing,adaptive=False))
-        return dict(profiles=out,notice='Fixed-count practice forms, not official or calibrated. Audio replay, pauses between sections and simplified question scoring are permitted.')
+                secs,missing=plan(exam,key,shared_stimuli);out.append(dict(exam=exam,profile=key,name=p['name'],version=p['version'],sections=[{k:s[k] for k in ('id','name','seconds','items')} for s in secs],available=not missing,missing=missing,adaptive=False))
+        extra=[]
+        if mode=='preview':
+            secs,missing=plan('ielts','academic-reading-b');extra.append(dict(exam='ielts',profile='academic-reading-b',name='IELTS Academic Reading · Form B',version='ep-reading-b-1',sections=[{k:s[k] for k in ('id','name','seconds','items')} for s in secs],available=not missing,missing=missing,adaptive=False))
+            secs,missing=plan('toefl','ibt-reading-routing');extra.append(dict(exam='toefl',profile='ibt-reading-routing',name='TOEFL Reading · Routing Pilot',version='ep-routing-1',sections=[{k:s[k] for k in ('id','name','seconds','items')} for s in secs],available=not missing,missing=missing,adaptive=True,experimental=True))
+        return dict(profiles=out,supplemental=extra,notice='Fixed-count forms and a small experimental routing pilot are not official or calibrated. Audio replay, pauses between sections and simplified question scoring are permitted.')
     @app.post('/api/mock/attempts',status_code=201)
     def start(data:Start,request:Request):
         u=auth(request,csrf=True)
-        if data.exam not in MODULES or data.profile not in MODULES[data.exam].PROFILES:fail(400,'Invalid mock profile.')
+        extra=(data.exam,data.profile) in (('ielts','academic-reading-b'),('toefl','ibt-reading-routing')) and mode=='preview'
+        if not extra and (data.exam not in MODULES or data.profile not in MODULES[data.exam].PROFILES):fail(400,'Invalid mock profile.')
         secs,missing=plan(data.exam,data.profile)
         if missing:fail(409,'Insufficient available content for this full-count form.')
         ids=[s['id'] for sec in secs for s in sec['slots']]
@@ -122,21 +154,21 @@ def mount(app,auth,catalog,content_db,app_db,mode):
         with connect(app_db) as db:
             db.execute('BEGIN IMMEDIATE')
             if db.execute("SELECT 1 FROM mock_attempts WHERE user_id=? AND mode=? AND state IN ('active','between')",(u['id'],mode)).fetchone():fail(409,'Resume or abandon the existing mock first.')
-            db.execute('INSERT INTO mock_attempts(id,user_id,mode,exam,profile,version,sections,section_index,answers,results,started_at,deadline,state) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)',(ident,u['id'],mode,data.exam,data.profile,MODULES[data.exam].PROFILES[data.profile]['version'],json.dumps(secs),0,'{}','[]',now,now+secs[0]['seconds'],'active'))
+            db.execute('INSERT INTO mock_attempts(id,user_id,mode,exam,profile,version,sections,section_index,answers,results,started_at,deadline,state) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)',(ident,u['id'],mode,data.exam,data.profile,('ep-reading-b-1' if data.profile=='academic-reading-b' else 'ep-routing-1' if extra else MODULES[data.exam].PROFILES[data.profile]['version']),json.dumps(secs),0,'{}','[]',now,now+secs[0]['seconds'],'active'))
             return payload(owned(db,ident,u['id']))
     @app.get('/api/mock/attempts')
     def history(request:Request):
         u=auth(request)
         with connect(app_db) as db:return {'items':[dict(r) for r in db.execute('SELECT id,exam,profile,state,section_index,started_at,finished_at FROM mock_attempts WHERE user_id=? AND mode=? ORDER BY started_at DESC,rowid DESC LIMIT 100',(u['id'],mode))]}
     @app.get('/api/mock/attempts/{id}')
-    def view(id:str,request:Request,review:int|None=None):
+    def view(id:str,request:Request,review:int|None=None,compact:bool=False):
         u=auth(request)
         with connect(app_db) as db:
             db.execute('BEGIN IMMEDIATE');r=owned(db,id,u['id'])
             if r['state']=='abandoned':fail(409,'Mock abandoned.')
             if r['state']=='active' and int(time.time())>=r['deadline']:r=close_section(db,r,'expired')
             if review is not None and r['state']!='finished':fail(409,'Review is available only after all sections finish.')
-            return payload(r,review)
+            return payload(r,review,compact)
     @app.put('/api/mock/attempts/{id}/response')
     def save(id:str,data:Answer,request:Request):
         u=auth(request,csrf=True)
@@ -146,7 +178,7 @@ def mount(app,auth,catalog,content_db,app_db,mode):
             sec=json.loads(r['sections'])[r['section_index']];slot=next((s for s in sec['slots'] if s['id']==data.item_id),None)
             if not slot:fail(400,'Question is outside the active section.')
             with connect(content_db,True) as c:x=resolve_item(c,r['exam'],slot['task'],slot['id'],{})
-            if not x or x[0]['revision']!=slot['revision']:fail(409,'Question or stimulus changed.')
+            if not x or x[0]['revision']!=slot['revision'] or ('stimulus_revision' in slot and slot['stimulus_revision']!=x[0].get('stimulus',{}).get('revision')):fail(409,'Question or stimulus changed.')
             answers=json.loads(r['answers'])
             if data.response is None:answers.pop(data.item_id,None)
             else:

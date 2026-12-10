@@ -1,3 +1,27 @@
+# EnglishPro v2.4.0 — Reference Library
+
+Additive update: 561 bilingual reference entries in 19 tables, recall mode, search, filters and browser-local memorization marks. See [REFERENCE_LIBRARY.md](REFERENCE_LIBRARY.md) for usage, upgrade steps and verification limits. The original v2.3.0 documentation follows below.
+
+# EnglishPro v2.3.0 — Examination & Score Evidence
+
+New 40-item IELTS Academic Reading section, experimental two-stage TOEFL Reading routing, diagnostic marks and Exam score lab with external benchmarks. No empirical score predictor is shipped. See [method, evidence and limitations](EXAM_SCORE_EVIDENCE.md).
+
+Open **Mock examinations** for the new forms and **Exam score lab** for score evidence. All existing lessons and optimized storage are retained.
+
+204 Python tests, 58 legacy and 10 new Chromium checks passed. See EXAM_SCORE_EVIDENCE.md. Native APK and validated score model not yet available.
+
+## Historical records
+
+# EnglishPro v2.2.0 — Scholarship Preparation & Mini Glossary
+
+36 additional original learning units, 58 new formative questions, 293 glossary definitions, contextual mini-dictionaries across 296 course and 63 legacy lessons. Goal-oriented progress for IELTS Academic 7.5+ / TOEFL iBT 5.5+ is not a score prediction. [Scope, evidence and limitations](SCHOLARSHIP_GLOSSARY.md).
+
+Open **English course** for the scholarship panel; choose IELTS or TOEFL in your profile. In each lesson, use **Mini kamus** to jump to concise Indonesian explanations at the bottom.
+
+197 Python regression tests and 20 Chromium checks passed. Native APK/device acceptance and full WordNet import not verified. See SCHOLARSHIP_GLOSSARY.md.
+
+## Historical records
+
 ## v1.6.0 — Placement and personalised learning path
 
 24-item screening, per-skill internal estimates, live personal study queue, additive schema v8. See PLACEMENT_PATH.md. Original learning archive unchanged. 185 Python tests and 67 Chromium checks/workflows passed locally. APK build and device testing pending.
@@ -52,3 +76,7 @@ See [EXAM_REVIEW.md](EXAM_REVIEW.md) for the cumulative timed exam navigation up
 
 ## v2.0.0 curriculum expansion
 See [COURSE_EXPANSION.md](COURSE_EXPANSION.md) for implemented scope, new module, validation and known gaps. New original draft course: 160 units; existing course retained.
+
+
+## v2.1.0 current baseline
+260 structured course units, 166 grammar units, 14 grammar chapters. 323 lessons including legacy library; 1306 objective questions excluding placement. See GRAMMAR_EXPANSION.md for current verification and limitations. Previous sections are historical.
